@@ -1,0 +1,36 @@
+{
+  "main_library": {
+    "exported_symbols": [
+      {
+        "text": {
+          "global": [
+            "_load_CheckoutiOSComponents_CheckoutiOSComponents_symbols",
+            "_load_CheckoutiOSComponents_CKOBridgeFacade_symbols",
+            "_extractNFICheckoutiOSComponentsStructArgument",
+            "_setNFICheckoutiOSComponentsStructReturnValue",
+            "_loadNFICheckoutiOSComponentsModules"
+          ]
+        }
+      }
+    ],
+    "flags": [
+      {
+        "attributes": [
+          "not_app_extension_safe"
+        ]
+      }
+    ],
+    "install_names": [
+      {
+        "name": "@rpath/NFICheckoutiOSComponents.framework/NFICheckoutiOSComponents"
+      }
+    ],
+    "target_info": [
+      {
+        "min_deployment": "15.6",
+        "target": "arm64-ios-simulator"
+      }
+    ]
+  },
+  "tapi_tbd_version": 5
+}

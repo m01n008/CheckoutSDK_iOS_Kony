@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'All' in project 'NFISimulator'
+➜ Explicit dependency on target 'NFIUtility' in project 'NFISimulator'
+➜ Explicit dependency on target 'NFICheckoutiOSComponents' in project 'NFISimulator'
+Target 'NFICheckoutiOSComponents' in project 'NFISimulator'
+➜ Explicit dependency on target 'NFIUtility' in project 'NFISimulator'
+Target 'NFIUtility' in project 'NFISimulator' (no dependencies)

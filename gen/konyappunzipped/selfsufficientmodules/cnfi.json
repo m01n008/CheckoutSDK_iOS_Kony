@@ -1,0 +1,92 @@
+{
+  "TP": [
+    "nativebinding/TP/Binary.xcframework",
+    "nativebinding/TP/Task.xcframework",
+    "nativebinding/TP/SDKCommons.xcframework",
+    "nativebinding/TP/FMDB.xcframework",
+    "nativebinding/TP/SQLCipher.xcframework",
+    "nativebinding/TP/Task.xcframework",
+    "nativebinding/TP/KonySyncV2.xcframework",
+    "nativebinding/TP/CheckoutiOSComponents.framework",
+    "nativebinding/TP/CheckoutiOSComponents.framework"
+  ],
+  "NFIs": [
+    {
+      "NFI_NAME": "NFICFNetwork.xcframework",
+      "PATH": "nativebinding/FWKS/NFICFNetwork.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIFoundation.xcframework",
+      "PATH": "nativebinding/FWKS/NFIFoundation.xcframework"
+    },
+    {
+      "NFI_NAME": "NFISecurity.xcframework",
+      "PATH": "nativebinding/FWKS/NFISecurity.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICoreFoundation.xcframework",
+      "PATH": "nativebinding/FWKS/NFICoreFoundation.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIBinary.xcframework",
+      "PATH": "nativebinding/FWKS/NFIBinary.xcframework"
+    },
+    {
+      "NFI_NAME": "NFISDKCommons.xcframework",
+      "PATH": "nativebinding/FWKS/NFISDKCommons.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIKonySyncV2.xcframework",
+      "PATH": "nativebinding/FWKS/NFIKonySyncV2.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIMetal.xcframework",
+      "PATH": "nativebinding/FWKS/NFIMetal.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICoreVideo.xcframework",
+      "PATH": "nativebinding/FWKS/NFICoreVideo.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIUserNotifications.xcframework",
+      "PATH": "nativebinding/FWKS/NFIUserNotifications.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICoreText.xcframework",
+      "PATH": "nativebinding/FWKS/NFICoreText.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIUIKit.xcframework",
+      "PATH": "nativebinding/FWKS/NFIUIKit.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICheckoutiOSComponents.xcframework",
+      "PATH": "nativebinding/FWKS/NFICheckoutiOSComponents.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIOpenGLES.xcframework",
+      "PATH": "nativebinding/FWKS/NFIOpenGLES.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICoreGraphics.xcframework",
+      "PATH": "nativebinding/FWKS/NFICoreGraphics.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIImageIO.xcframework",
+      "PATH": "nativebinding/FWKS/NFIImageIO.xcframework"
+    },
+    {
+      "NFI_NAME": "NFISymbols.xcframework",
+      "PATH": "nativebinding/FWKS/NFISymbols.xcframework"
+    },
+    {
+      "NFI_NAME": "NFICoreImage.xcframework",
+      "PATH": "nativebinding/FWKS/NFICoreImage.xcframework"
+    },
+    {
+      "NFI_NAME": "NFIQuartzCore.xcframework",
+      "PATH": "nativebinding/FWKS/NFIQuartzCore.xcframework"
+    }
+  ],
+  "SOURCEs": []
+}

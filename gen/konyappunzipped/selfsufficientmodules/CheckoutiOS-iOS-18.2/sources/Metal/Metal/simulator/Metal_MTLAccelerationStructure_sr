@@ -1,0 +1,9 @@
+if (strcmp(type, @encode(MTLAccelerationStructureMotionInstanceDescriptor)) == 0) {
+		MTLAccelerationStructureMotionInstanceDescriptor returnValue = value.toMTLAccelerationStructureMotionInstanceDescriptor;
+		[invocation setReturnValue: &returnValue];
+		return YES;
+	} else if (strcmp(type, @encode(MTLIndirectAccelerationStructureMotionInstanceDescriptor)) == 0) {
+		MTLIndirectAccelerationStructureMotionInstanceDescriptor returnValue = value.toMTLIndirectAccelerationStructureMotionInstanceDescriptor;
+		[invocation setReturnValue: &returnValue];
+		return YES;
+	}

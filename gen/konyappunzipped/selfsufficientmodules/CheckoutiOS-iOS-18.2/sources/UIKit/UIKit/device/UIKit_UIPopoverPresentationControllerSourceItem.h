@@ -1,0 +1,30 @@
+#import <JavaScriptCore/JavaScriptCore.h>
+#import "allheaders.h"
+#import "allprotos.h"
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+#pragma clang diagnostic ignored "-Wobjc-property-no-attribute"
+#pragma clang diagnostic ignored "-Wnullability-completeness"
+void load_UIKit_UIPopoverPresentationControllerSourceItem_symbols(JSContext*);
+@protocol UIViewUIPopoverPresentationControllerSourceItemCategoryInstanceExports<JSExport, UIPopoverPresentationControllerSourceItemInstanceExports_>
+@end
+@protocol UIViewUIPopoverPresentationControllerSourceItemCategoryClassExports<JSExport, UIPopoverPresentationControllerSourceItemClassExports_>
+@end
+@protocol UILayoutGuideUIPopoverPresentationControllerSourceItemCategoryInstanceExports<JSExport, UIPopoverPresentationControllerSourceItemInstanceExports_>
+@end
+@protocol UILayoutGuideUIPopoverPresentationControllerSourceItemCategoryClassExports<JSExport, UIPopoverPresentationControllerSourceItemClassExports_>
+@end
+@protocol UIBarButtonItemUIPopoverPresentationControllerSourceItemCategoryInstanceExports<JSExport, UIPopoverPresentationControllerSourceItemInstanceExports_>
+@end
+@protocol UIBarButtonItemUIPopoverPresentationControllerSourceItemCategoryClassExports<JSExport, UIPopoverPresentationControllerSourceItemClassExports_>
+@end
+@protocol UITabBarItemUIPopoverPresentationControllerSourceItemCategoryInstanceExports<JSExport, UIPopoverPresentationControllerSourceItemInstanceExports_>
+@end
+@protocol UITabBarItemUIPopoverPresentationControllerSourceItemCategoryClassExports<JSExport, UIPopoverPresentationControllerSourceItemClassExports_>
+@end
+@protocol UIPopoverPresentationControllerSourceItemInstanceExports_<JSExport, NSObjectInstanceExports_>
+-(CGRect) frameInView: (UIView *) referenceView ;
+@end
+@protocol UIPopoverPresentationControllerSourceItemClassExports_<JSExport, NSObjectClassExports_>
+@end
+#pragma clang diagnostic pop

@@ -1,0 +1,5 @@
+if (strcmp(type, @encode(CGColorBufferFormat)) == 0) {
+		CGColorBufferFormat argument;
+		[invocation getArgument: &argument atIndex: index];
+		return [JSValue valueWithCGColorBufferFormat: argument inContext: context];
+	}

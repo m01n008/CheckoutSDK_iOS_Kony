@@ -1,0 +1,16 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/muhammadmoin/Kony/NFITool_xcode16_python3.9.6_pyarmor9.1.81/gen-src/build/Default-iphonesimulator/NFIUtility.framework/NFIUtility'
+relocations:
+  - { offset: 0x349D6, size: 0x8, addend: 0x0, symName: _callJSFunction, symObjAddr: 0x0, symBinAddr: 0x37F4, symSize: 0x244 }
+  - { offset: 0x349E8, size: 0x8, addend: 0x0, symName: _callJSFunction, symObjAddr: 0x0, symBinAddr: 0x37F4, symSize: 0x244 }
+  - { offset: 0x34B42, size: 0x8, addend: 0x0, symName: '-[BoolPointer initWithPtr:]', symObjAddr: 0x0, symBinAddr: 0x3A38, symSize: 0x28 }
+  - { offset: 0x34BCD, size: 0x8, addend: 0x0, symName: '-[BoolPointer initWithPtr:]', symObjAddr: 0x0, symBinAddr: 0x3A38, symSize: 0x28 }
+  - { offset: 0x34C12, size: 0x8, addend: 0x0, symName: '+[BoolPointer boolPointerWithPtr:]', symObjAddr: 0x28, symBinAddr: 0x3A60, symSize: 0x3C }
+  - { offset: 0x34C57, size: 0x8, addend: 0x0, symName: '-[BoolPointer getContents]', symObjAddr: 0x64, symBinAddr: 0x3A9C, symSize: 0x64 }
+  - { offset: 0x34C8E, size: 0x8, addend: 0x0, symName: '-[BoolPointer setContents:]', symObjAddr: 0xC8, symBinAddr: 0x3B00, symSize: 0x50 }
+  - { offset: 0x34CCF, size: 0x8, addend: 0x0, symName: '-[IdPointer initWithPtr:]', symObjAddr: 0x118, symBinAddr: 0x3B50, symSize: 0x28 }
+  - { offset: 0x34D14, size: 0x8, addend: 0x0, symName: '+[IdPointer idPointerWithPtr:]', symObjAddr: 0x140, symBinAddr: 0x3B78, symSize: 0x3C }
+  - { offset: 0x34D58, size: 0x8, addend: 0x0, symName: '-[IdPointer getContents]', symObjAddr: 0x17C, symBinAddr: 0x3BB4, symSize: 0x4C }
+  - { offset: 0x34D8F, size: 0x8, addend: 0x0, symName: '-[IdPointer setContents:]', symObjAddr: 0x1C8, symBinAddr: 0x3C00, symSize: 0x44 }
+...

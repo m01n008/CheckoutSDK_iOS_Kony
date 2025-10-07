@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		C764A808488C77627CCC822E /* All */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 95DB00CE994EC607C5F2F4A5 /* Build configuration list for PBXAggregateTarget "All" */;
+			buildPhases = (
+			);
+			dependencies = (
+				F17BCB2155F862E69F9125FE /* PBXTargetDependency */,
+				E9214433BC8F27A8DE7B1BF7 /* PBXTargetDependency */,
+			);
+			name = All;
+			productName = All;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0B928B96AB9876FFA4BF873A /* PointerSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = AB9002AE8A95B090064245AC /* PointerSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0FC0B7661A03E3CACDED1A3F /* CoreGraphics_CGITUToneMapping.m in Sources */ = {isa = PBXBuildFile; fileRef = 121956A33C5A6138F8D02174 /* CoreGraphics_CGITUToneMapping.m */; };
+		138BA0A317E67A0F767EA5D9 /* CoreGraphics_CGColor.m in Sources */ = {isa = PBXBuildFile; fileRef = E91B72DBC18A7BAEBCD0214E /* CoreGraphics_CGColor.m */; };
+		141DEB358DC51CD6AC68DA65 /* CoreGraphics_CGDataConsumer.m in Sources */ = {isa = PBXBuildFile; fileRef = 835F61DFE188C76F4A5EE16B /* CoreGraphics_CGDataConsumer.m */; };
+		1600E9C24543F654B15C4071 /* CoreGraphics_CGPattern.m in Sources */ = {isa = PBXBuildFile; fileRef = F750F931CAC7D7D5808FA236 /* CoreGraphics_CGPattern.m */; };
+		1AEF94E5D196FA158C24496C /* CoreGraphics_CGError.m in Sources */ = {isa = PBXBuildFile; fileRef = D380290DE41BEDDD27F795AA /* CoreGraphics_CGError.m */; };
+		2194782D97CF862E05FCEACC /* CoreGraphics_CGPDFContext.m in Sources */ = {isa = PBXBuildFile; fileRef = 291599F19445F3C8EB9E839D /* CoreGraphics_CGPDFContext.m */; };
+		229CE75A4EBCEE6733B4EE73 /* CoreGraphics_CGImage.m in Sources */ = {isa = PBXBuildFile; fileRef = EC2DD1AB2C7DA3B6F1A6BAAE /* CoreGraphics_CGImage.m */; };
+		3077BA86ED794CECAF65294C /* CoreGraphics_CGPDFArray.m in Sources */ = {isa = PBXBuildFile; fileRef = 53FB0AAD7BEB646853ED7781 /* CoreGraphics_CGPDFArray.m */; };
+		32CB82178AA710BF5D141AB4 /* CoreGraphics_CGPDFScanner.m in Sources */ = {isa = PBXBuildFile; fileRef = B6E9071D173E7872514A2136 /* CoreGraphics_CGPDFScanner.m */; };
+		3E811FDE5D71864A0ECD7188 /* CoreGraphics_CGBitmapContext.m in Sources */ = {isa = PBXBuildFile; fileRef = 6F9B7C47C8FC08D403DBB65B /* CoreGraphics_CGBitmapContext.m */; };
+		439242F85B668A6859B91C58 /* CoreGraphics_CGPDFDocument.m in Sources */ = {isa = PBXBuildFile; fileRef = D83E2DBFD2AB1E34A992AF46 /* CoreGraphics_CGPDFDocument.m */; };
+		4DE84B2FBB0B970739236612 /* CoreGraphics_CGGradient.m in Sources */ = {isa = PBXBuildFile; fileRef = B8669E8CDE84DEAE11724A31 /* CoreGraphics_CGGradient.m */; };
+		4EE0D745576C138B2AD1E585 /* NFICoreGraphics.h in Headers */ = {isa = PBXBuildFile; fileRef = 38BACE19AE19BE5C0A43D134 /* NFICoreGraphics.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5F5691BEBD6F450BA0A5874A /* CoreGraphics_CGPDFStream.m in Sources */ = {isa = PBXBuildFile; fileRef = D3DE290D15F93550C122F569 /* CoreGraphics_CGPDFStream.m */; };
+		6B67B293E4F9D8559ECC35E1 /* CoreGraphics_CGPDFString.m in Sources */ = {isa = PBXBuildFile; fileRef = 99550811B28A3729F4DFB743 /* CoreGraphics_CGPDFString.m */; };
+		73FDA33ADA2910EDA6CF171A /* CallbackSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 84F39AD2D3ADECCFD10225AC /* CallbackSupport.m */; };
+		7643EE09F91AE1154C18E7AC /* CoreGraphics_CGLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = A27E0EC7253FB8E5013CC70E /* CoreGraphics_CGLayer.m */; };
+		76EF0170300D12EE393D3D5F /* CoreGraphics_CGEXRToneMappingGamma.m in Sources */ = {isa = PBXBuildFile; fileRef = 276B3ACC709294BCE5B6FA77 /* CoreGraphics_CGEXRToneMappingGamma.m */; };
+		7CADE8F089CFB3F74336DA88 /* CoreGraphics_CGColorSpace.m in Sources */ = {isa = PBXBuildFile; fileRef = E5A47013F0AF28C220DA25D8 /* CoreGraphics_CGColorSpace.m */; };
+		8484E1D1749ABF1687625B34 /* CoreGraphics_CGShading.m in Sources */ = {isa = PBXBuildFile; fileRef = A994F8DA802427F173617F93 /* CoreGraphics_CGShading.m */; };
+		84B153F51E9070A6C74B73E0 /* CoreGraphics_CGFunction.m in Sources */ = {isa = PBXBuildFile; fileRef = 1008934AE8D42F4DE0CDACE2 /* CoreGraphics_CGFunction.m */; };
+		9C789126DE15F10AC1816AE0 /* CoreGraphics_CGToneMapping.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D43CF04544DE58574D29A66 /* CoreGraphics_CGToneMapping.m */; };
+		A284760C9F32CA7338A81AA4 /* CallbackSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = D38231D0DE33EAFD8C574891 /* CallbackSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AABA8F48608C6276BE0D090A /* CoreGraphics_CGFont.m in Sources */ = {isa = PBXBuildFile; fileRef = 0E6C9A01A2B2AA29E51E1280 /* CoreGraphics_CGFont.m */; };
+		AB0B0A09BEE454A0B151A96D /* CoreGraphics_CGPDFDictionary.m in Sources */ = {isa = PBXBuildFile; fileRef = 4006AEA05DC47E04321C4547 /* CoreGraphics_CGPDFDictionary.m */; };
+		ADBE664F5A6D84313B2D3388 /* CoreGraphics_CGAffineTransform.m in Sources */ = {isa = PBXBuildFile; fileRef = A8473B531CAA90B257E6A65C /* CoreGraphics_CGAffineTransform.m */; };
+		ADF40FAE487875947059A68A /* CoreGraphics_CGDataProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = B56381D8902394084AD083D3 /* CoreGraphics_CGDataProvider.m */; };
+		C13BF5CB31A0E87C7952C900 /* CoreGraphics_CGPDFContentStream.m in Sources */ = {isa = PBXBuildFile; fileRef = 5F440ED4C7106A0A3A812E85 /* CoreGraphics_CGPDFContentStream.m */; };
+		C27ABEC76ADD96457971B1F4 /* CoreGraphics_CGContext.m in Sources */ = {isa = PBXBuildFile; fileRef = A877C55DC2FFD33A8C7410B4 /* CoreGraphics_CGContext.m */; };
+		C448DE01C5C41D046403447B /* CoreGraphics_CGPath.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D113CF0ED114E5823100F2C /* CoreGraphics_CGPath.m */; };
+		C917249FB205E3CFBD32A42D /* CoreGraphics_CGGeometry.m in Sources */ = {isa = PBXBuildFile; fileRef = 4B48D50EE7D4ED897FE212F8 /* CoreGraphics_CGGeometry.m */; };
+		C95EBEEA9E3BD506C39F3275 /* CoreGraphics_CGPDFObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 1EC1359B322A5EC39E117FA7 /* CoreGraphics_CGPDFObject.m */; };
+		CB5A70F3426A39AA52755B6A /* CoreGraphics_CGConvertColorDataWithFormat.m in Sources */ = {isa = PBXBuildFile; fileRef = 549042F81A24D4EFB327A3E9 /* CoreGraphics_CGConvertColorDataWithFormat.m */; };
+		D4BE402DE95BD96E7486BEF2 /* CoreGraphics_CGPDFPage.m in Sources */ = {isa = PBXBuildFile; fileRef = 943E5CAC828089F25E58F610 /* CoreGraphics_CGPDFPage.m */; };
+		D9BD49D3D22D89256172D495 /* CoreGraphics_CGPDFOperatorTable.m in Sources */ = {isa = PBXBuildFile; fileRef = E66B5F165110AD42392031C6 /* CoreGraphics_CGPDFOperatorTable.m */; };
+		DDFC72EB5320D1BA5758E5DA /* CoreGraphics_CGColorConversionInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 891159788C95C8EABD85BA84 /* CoreGraphics_CGColorConversionInfo.m */; };
+		EF1B8978CB00A0A4EFB9F8CC /* NFIUtility.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AEF7B5ABF9BB5CFEF01D4477 /* NFIUtility.framework */; };
+		F0129EF136250872F0A61165 /* PointerSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B10BB9C033D4338C717B2A0 /* PointerSupport.m */; };
+		F3DBCD7CB9D6378571594368 /* NFICoreGraphicsLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = F26FB9FD89C80521524BFE1C /* NFICoreGraphicsLoader.m */; };
+		F8142453E042AA9742A284BD /* NFIUtility.h in Headers */ = {isa = PBXBuildFile; fileRef = F9597E92125B418E78B2316A /* NFIUtility.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F896E2C95265E1D9987863E4 /* NFICoreGraphicsLoader.h in Headers */ = {isa = PBXBuildFile; fileRef = AF7E9C3AF8E9B235F00429B6 /* NFICoreGraphicsLoader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3308388E460D9187C96B0622 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78CF65CBBBB125367E89804F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C478656A382488D1EB6BD2F;
+			remoteInfo = NFIUtility;
+		};
+		3939A090828D59FAB476A91C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78CF65CBBBB125367E89804F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5B49B757F9D46785658DEF60;
+			remoteInfo = NFICoreGraphics;
+		};
+		949EA8E4DBF747E433AD41F3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 78CF65CBBBB125367E89804F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7C478656A382488D1EB6BD2F;
+			remoteInfo = NFIUtility;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00AE8B00759B5AC5087C5835 /* CoreFoundation_CFCGTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCGTypes.h; sourceTree = "<group>"; };
+		00BF1B057A889CB9EAA1387A /* CoreFoundation_CFPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPreferences.h; sourceTree = "<group>"; };
+		0A15C2E8CA7FA27A06007D92 /* CoreGraphics_CGPDFDocument.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFDocument.h; sourceTree = "<group>"; };
+		0E6C9A01A2B2AA29E51E1280 /* CoreGraphics_CGFont.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGFont.m; sourceTree = "<group>"; };
+		1008934AE8D42F4DE0CDACE2 /* CoreGraphics_CGFunction.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGFunction.m; sourceTree = "<group>"; };
+		121956A33C5A6138F8D02174 /* CoreGraphics_CGITUToneMapping.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGITUToneMapping.m; sourceTree = "<group>"; };
+		166531602357DCDD2DCF17CA /* CoreGraphics_CGPDFStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFStream.h; sourceTree = "<group>"; };
+		181D3E6F530A753E915D109C /* CoreFoundation_CFBag.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBag.h; sourceTree = "<group>"; };
+		1D43CF04544DE58574D29A66 /* CoreGraphics_CGToneMapping.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGToneMapping.m; sourceTree = "<group>"; };
+		1EC1359B322A5EC39E117FA7 /* CoreGraphics_CGPDFObject.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFObject.m; sourceTree = "<group>"; };
+		1F48E19525A7BCC37B707C47 /* CoreGraphics_CGGradient.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGGradient.h; sourceTree = "<group>"; };
+		2125536643D8B7445D23980B /* CoreGraphics_CGColorSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColorSpace.h; sourceTree = "<group>"; };
+		225ACE168D0E90135E39DCDF /* CoreGraphics_CGPDFArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFArray.h; sourceTree = "<group>"; };
+		22EC9CFED2BA31C17B2E8BDA /* allincludes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allincludes.h; sourceTree = "<group>"; };
+		2317E3ECA1529F14E01AC35A /* CoreFoundation_CFMachPort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMachPort.h; sourceTree = "<group>"; };
+		26207F1D0C294697A89377DA /* CoreGraphics_CGError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGError.h; sourceTree = "<group>"; };
+		276B3ACC709294BCE5B6FA77 /* CoreGraphics_CGEXRToneMappingGamma.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGEXRToneMappingGamma.m; sourceTree = "<group>"; };
+		28B9DEFE5D0FF498C3031BF3 /* CoreGraphics_CGColorConversionInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColorConversionInfo.h; sourceTree = "<group>"; };
+		291599F19445F3C8EB9E839D /* CoreGraphics_CGPDFContext.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFContext.m; sourceTree = "<group>"; };
+		2D20CE94B6FACC7B559A8B6A /* allprotos.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allprotos.h; sourceTree = "<group>"; };
+		3094F515CA5119CB00899BE8 /* CoreGraphics_CGImage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGImage.h; sourceTree = "<group>"; };
+		31C876D6451F7D90215392CC /* CoreGraphics_CGGeometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGGeometry.h; sourceTree = "<group>"; };
+		32560720BD79AF7D37571B39 /* CoreFoundation_CFStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStream.h; sourceTree = "<group>"; };
+		3483C64D4F19C7B26044AB44 /* CoreGraphics_CGShading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGShading.h; sourceTree = "<group>"; };
+		378998EBF943430CEFFFD117 /* CoreGraphics_CGColorConversionInfo_sa */ = {isa = PBXFileReference; lastKnownFileType = text; path = CoreGraphics_CGColorConversionInfo_sa; sourceTree = "<group>"; };
+		38BACE19AE19BE5C0A43D134 /* NFICoreGraphics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFICoreGraphics.h; sourceTree = "<group>"; };
+		393525184D0B65B78C6234A0 /* CoreFoundation_CFNotificationCenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNotificationCenter.h; sourceTree = "<group>"; };
+		3957388AEE630A23D4A18E3B /* parts */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts; sourceTree = "<group>"; };
+		3F17675EF0EBE8113493C8FC /* CoreFoundation_CFAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFAttributedString.h; sourceTree = "<group>"; };
+		3F4D3C2E7FADD78D272BF293 /* CoreFoundation_CFFileSecurity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileSecurity.h; sourceTree = "<group>"; };
+		4006AEA05DC47E04321C4547 /* CoreGraphics_CGPDFDictionary.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFDictionary.m; sourceTree = "<group>"; };
+		41A85AB3C59EB84A1FA124FF /* parts_sr */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sr; sourceTree = "<group>"; };
+		4211FDAB741B08E35775F2F3 /* parts_sa */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sa; sourceTree = "<group>"; };
+		431618FF5B8AD0BBE1696976 /* CoreFoundation_CFUserNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUserNotification.h; sourceTree = "<group>"; };
+		43DE3525FA3D69D5627A2200 /* CoreGraphics_CGColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColor.h; sourceTree = "<group>"; };
+		48FBFEC31040F6DB1C1FE141 /* CoreFoundation_CFSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSet.h; sourceTree = "<group>"; };
+		49AFD55D93005D109F400B26 /* CoreGraphics_CGPDFContentStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFContentStream.h; sourceTree = "<group>"; };
+		4B48D50EE7D4ED897FE212F8 /* CoreGraphics_CGGeometry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGGeometry.m; sourceTree = "<group>"; };
+		4C0C34DD3FD749DD22295A4A /* allheaders.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allheaders.h; sourceTree = "<group>"; };
+		4EAA7D7D6AB1C173B306CBA0 /* CoreGraphics_CGConvertColorDataWithFormat.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGConvertColorDataWithFormat.h; sourceTree = "<group>"; };
+		4F141DDD128191EB73856F9D /* CoreFoundation_CFNumber.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumber.h; sourceTree = "<group>"; };
+		5206761AEBA246700545DCE4 /* CoreFoundation_CFError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFError.h; sourceTree = "<group>"; };
+		53FB0AAD7BEB646853ED7781 /* CoreGraphics_CGPDFArray.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFArray.m; sourceTree = "<group>"; };
+		549042F81A24D4EFB327A3E9 /* CoreGraphics_CGConvertColorDataWithFormat.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGConvertColorDataWithFormat.m; sourceTree = "<group>"; };
+		56784C0591E39E8387EE7E18 /* CoreFoundation_CFUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUtilities.h; sourceTree = "<group>"; };
+		5892C92B2AAE18C4F2BCAAAB /* CoreGraphics_CGPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPath.h; sourceTree = "<group>"; };
+		5B10BB9C033D4338C717B2A0 /* PointerSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PointerSupport.m; sourceTree = "<group>"; };
+		5CCCA4BE6DB2958DE4BB9FE9 /* CoreFoundation_CFSocket.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSocket.h; sourceTree = "<group>"; };
+		5F440ED4C7106A0A3A812E85 /* CoreGraphics_CGPDFContentStream.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFContentStream.m; sourceTree = "<group>"; };
+		67AC8119098F62CE01C93E29 /* CoreGraphics_CGPDFPage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFPage.h; sourceTree = "<group>"; };
+		695F594A878C2A4F93BB41D0 /* Foundation_NSObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSObject.h; sourceTree = "<group>"; };
+		6C30BFACC4611D0EB9B377BE /* CoreFoundation_CFStringTokenizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringTokenizer.h; sourceTree = "<group>"; };
+		6E6FFCD593458160B34F77D8 /* CoreGraphics_CGPDFOperatorTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFOperatorTable.h; sourceTree = "<group>"; };
+		6F9B7C47C8FC08D403DBB65B /* CoreGraphics_CGBitmapContext.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGBitmapContext.m; sourceTree = "<group>"; };
+		7331EC8F3CFB7DD21E3BFA27 /* NFICoreGraphics.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFICoreGraphics.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		73FF212AA8DD3D81A6E37FEB /* CoreGraphics_CGFunction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGFunction.h; sourceTree = "<group>"; };
+		759949CE4F19AC3D6FF1B673 /* CoreFoundation_CFTree.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTree.h; sourceTree = "<group>"; };
+		766EAF57CD34D11581DCAA07 /* CoreFoundation_CFStringEncodingExt.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringEncodingExt.h; sourceTree = "<group>"; };
+		773A4A2450A2DC35BB5A580B /* CoreFoundation_CFMessagePort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMessagePort.h; sourceTree = "<group>"; };
+		7BAA3411E91EF73633D2F319 /* CoreGraphics_CGToneMapping.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGToneMapping.h; sourceTree = "<group>"; };
+		7D233DD7DEF5EC933B750CED /* CoreFoundation_CFTimeZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTimeZone.h; sourceTree = "<group>"; };
+		7EB7F3255D5A7A02E43A720D /* CoreFoundation_CFPlugIn.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPlugIn.h; sourceTree = "<group>"; };
+		7EDE58E9A6FA4659AF947003 /* CoreFoundation_CFLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFLocale.h; sourceTree = "<group>"; };
+		81A6A160A917829B40AA4C98 /* CoreFoundation_CFNumberFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumberFormatter.h; sourceTree = "<group>"; };
+		835327A46FDE2C92FDE45DF8 /* CoreFoundation_CFArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFArray.h; sourceTree = "<group>"; };
+		835F61DFE188C76F4A5EE16B /* CoreGraphics_CGDataConsumer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGDataConsumer.m; sourceTree = "<group>"; };
+		84973CAF630871BD6A443C0B /* CoreGraphics_CGPattern.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPattern.h; sourceTree = "<group>"; };
+		84F39AD2D3ADECCFD10225AC /* CallbackSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CallbackSupport.m; sourceTree = "<group>"; };
+		8538883766CD1B544D17C33E /* CoreGraphics_CGDataConsumer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGDataConsumer.h; sourceTree = "<group>"; };
+		88160FC444A7C9BE2224EB73 /* CoreFoundation_CFURL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURL.h; sourceTree = "<group>"; };
+		891159788C95C8EABD85BA84 /* CoreGraphics_CGColorConversionInfo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGColorConversionInfo.m; sourceTree = "<group>"; };
+		8D113CF0ED114E5823100F2C /* CoreGraphics_CGPath.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPath.m; sourceTree = "<group>"; };
+		8EF804713014D6F02C18A3D1 /* CoreFoundation_CFBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBundle.h; sourceTree = "<group>"; };
+		92100228E9F0E65E3642172E /* CoreGraphics_CGPDFString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFString.h; sourceTree = "<group>"; };
+		943E5CAC828089F25E58F610 /* CoreGraphics_CGPDFPage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFPage.m; sourceTree = "<group>"; };
+		950C920A54A7E3BC47CA6820 /* classes */ = {isa = PBXFileReference; lastKnownFileType = text; path = classes; sourceTree = "<group>"; };
+		98C5AB2658D569E35CF7B9F1 /* protocols */ = {isa = PBXFileReference; lastKnownFileType = text; path = protocols; sourceTree = "<group>"; };
+		98E391176CEBD31CCDB1A5A0 /* CoreGraphics_CGPDFContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFContext.h; sourceTree = "<group>"; };
+		99332007173C9954E5F8A4C6 /* CoreFoundation_CFUUID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUUID.h; sourceTree = "<group>"; };
+		99550811B28A3729F4DFB743 /* CoreGraphics_CGPDFString.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFString.m; sourceTree = "<group>"; };
+		9C801DA26EAD3BA9FCAAF533 /* CoreGraphics_CGBitmapContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGBitmapContext.h; sourceTree = "<group>"; };
+		A174A4746C8F146940BCE23E /* CoreFoundation_CFBitVector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBitVector.h; sourceTree = "<group>"; };
+		A27E0EC7253FB8E5013CC70E /* CoreGraphics_CGLayer.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGLayer.m; sourceTree = "<group>"; };
+		A3C26D4BDD898DCBCBBC547A /* CoreGraphics_CGPDFObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFObject.h; sourceTree = "<group>"; };
+		A54CA584A7191F572F7B245A /* CoreFoundation_CFBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBase.h; sourceTree = "<group>"; };
+		A6230C88DAC558F6A08744EF /* CoreGraphics_CGContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGContext.h; sourceTree = "<group>"; };
+		A76221143BFD6200B1B9091C /* CoreFoundation_CFDateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDateFormatter.h; sourceTree = "<group>"; };
+		A77FE2A4B2F38BECF4B8B9DB /* CoreGraphics_CGDataProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGDataProvider.h; sourceTree = "<group>"; };
+		A8473B531CAA90B257E6A65C /* CoreGraphics_CGAffineTransform.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGAffineTransform.m; sourceTree = "<group>"; };
+		A877C55DC2FFD33A8C7410B4 /* CoreGraphics_CGContext.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGContext.m; sourceTree = "<group>"; };
+		A994F8DA802427F173617F93 /* CoreGraphics_CGShading.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGShading.m; sourceTree = "<group>"; };
+		AAD9E4FAB724313567A4F5DB /* CoreFoundation_CFBinaryHeap.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBinaryHeap.h; sourceTree = "<group>"; };
+		AB9002AE8A95B090064245AC /* PointerSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PointerSupport.h; sourceTree = "<group>"; };
+		ADB02530DBAC87C16A62E9B6 /* CoreGraphics_CGPDFDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFDictionary.h; sourceTree = "<group>"; };
+		AE6BA3A57492FA2A412EB4AA /* CoreFoundation_CFFileDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileDescriptor.h; sourceTree = "<group>"; };
+		AEF7B5ABF9BB5CFEF01D4477 /* NFIUtility.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFIUtility.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF7E9C3AF8E9B235F00429B6 /* NFICoreGraphicsLoader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFICoreGraphicsLoader.h; sourceTree = "<group>"; };
+		B1C67CADD9D0AD27CBAAEB01 /* CoreFoundation_CFDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDictionary.h; sourceTree = "<group>"; };
+		B56381D8902394084AD083D3 /* CoreGraphics_CGDataProvider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGDataProvider.m; sourceTree = "<group>"; };
+		B5CBD3361BC1B275F82A998E /* CoreGraphics_CGAffineTransform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGAffineTransform.h; sourceTree = "<group>"; };
+		B6E9071D173E7872514A2136 /* CoreGraphics_CGPDFScanner.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFScanner.m; sourceTree = "<group>"; };
+		B8669E8CDE84DEAE11724A31 /* CoreGraphics_CGGradient.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGGradient.m; sourceTree = "<group>"; };
+		BD83FCE98478DDE04A2A7F41 /* CoreFoundation_CFCharacterSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCharacterSet.h; sourceTree = "<group>"; };
+		C17595F7C2CD2210198820CE /* CoreGraphics_CGLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGLayer.h; sourceTree = "<group>"; };
+		C38BA12057FFB3C50160E976 /* CoreFoundation_CFRunLoop.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFRunLoop.h; sourceTree = "<group>"; };
+		CB411B0CF16AF479C9B009F2 /* NFISimulator.gyp */ = {isa = PBXFileReference; explicitFileType = sourcecode; path = NFISimulator.gyp; sourceTree = "<group>"; };
+		CCF3D0CE323CE72BFFC7C0D1 /* CoreFoundation_CFDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDate.h; sourceTree = "<group>"; };
+		D31E7F43409329314BD4F34C /* CoreFoundation_CFByteOrder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFByteOrder.h; sourceTree = "<group>"; };
+		D380290DE41BEDDD27F795AA /* CoreGraphics_CGError.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGError.m; sourceTree = "<group>"; };
+		D38231D0DE33EAFD8C574891 /* CallbackSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CallbackSupport.h; sourceTree = "<group>"; };
+		D3DE290D15F93550C122F569 /* CoreGraphics_CGPDFStream.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFStream.m; sourceTree = "<group>"; };
+		D7A07AC07EDF3373122EED2B /* CoreFoundation_CFString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFString.h; sourceTree = "<group>"; };
+		D83E2DBFD2AB1E34A992AF46 /* CoreGraphics_CGPDFDocument.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFDocument.m; sourceTree = "<group>"; };
+		DA0E76EF3BF6D524E1732691 /* CoreFoundation_CFCalendar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCalendar.h; sourceTree = "<group>"; };
+		DFCA926F462E6557E9CCF8ED /* CoreGraphics_CGColorConversionInfo_sr */ = {isa = PBXFileReference; lastKnownFileType = text; path = CoreGraphics_CGColorConversionInfo_sr; sourceTree = "<group>"; };
+		E5A47013F0AF28C220DA25D8 /* CoreGraphics_CGColorSpace.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGColorSpace.m; sourceTree = "<group>"; };
+		E66B5F165110AD42392031C6 /* CoreGraphics_CGPDFOperatorTable.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPDFOperatorTable.m; sourceTree = "<group>"; };
+		E91B72DBC18A7BAEBCD0214E /* CoreGraphics_CGColor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGColor.m; sourceTree = "<group>"; };
+		E952AE7AF3D71AEE5120DC8B /* CoreFoundation_CFPropertyList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPropertyList.h; sourceTree = "<group>"; };
+		EA05A03C43D59BFEFD148143 /* CoreGraphics_CGPDFScanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFScanner.h; sourceTree = "<group>"; };
+		EC2DD1AB2C7DA3B6F1A6BAAE /* CoreGraphics_CGImage.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGImage.m; sourceTree = "<group>"; };
+		F13F8F0DB7D2AC1682E61BC6 /* CoreGraphics_CGFont.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGFont.h; sourceTree = "<group>"; };
+		F26FB9FD89C80521524BFE1C /* NFICoreGraphicsLoader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NFICoreGraphicsLoader.m; sourceTree = "<group>"; };
+		F3EA61951474AE1068AD02C7 /* CoreGraphics_CGITUToneMapping.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGITUToneMapping.h; sourceTree = "<group>"; };
+		F5717CC87D3AA25AA1ACEE4D /* CoreFoundation_CFData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFData.h; sourceTree = "<group>"; };
+		F58F886A435225564895B719 /* CoreFoundation_CFURLEnumerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLEnumerator.h; sourceTree = "<group>"; };
+		F699B859EA48941C92394751 /* CoreFoundation_CFURLAccess.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLAccess.h; sourceTree = "<group>"; };
+		F750F931CAC7D7D5808FA236 /* CoreGraphics_CGPattern.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CoreGraphics_CGPattern.m; sourceTree = "<group>"; };
+		F9597E92125B418E78B2316A /* NFIUtility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFIUtility.h; sourceTree = "<group>"; };
+		F9A7D0024DADE1F610C5DACD /* CoreGraphics_CGEXRToneMappingGamma.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGEXRToneMappingGamma.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		794ED06E31B4DAA9934E3B34 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF1B8978CB00A0A4EFB9F8CC /* NFIUtility.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BAD57A533763DFA1B0D4B878 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		184E53332F8B7AC0FF38AE56 = {
+			isa = PBXGroup;
+			children = (
+				3ECDF2C99765D2661806FBE9 /* Source */,
+				31425B3F4347E6DBCFCAB7D9 /* Products */,
+				A161E65C41EEBF05DB6A2874 /* Build */,
+			);
+			sourceTree = "<group>";
+		};
+		31425B3F4347E6DBCFCAB7D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AEF7B5ABF9BB5CFEF01D4477 /* NFIUtility.framework */,
+				7331EC8F3CFB7DD21E3BFA27 /* NFICoreGraphics.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3ECDF2C99765D2661806FBE9 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				DFF48FC583D3EA802FDD6893 /* ../src/NFIUtility */,
+				9AB468250B38F69EBB7761A4 /* CoreGraphics/simulator */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		9AB468250B38F69EBB7761A4 /* CoreGraphics/simulator */ = {
+			isa = PBXGroup;
+			children = (
+				835327A46FDE2C92FDE45DF8 /* CoreFoundation_CFArray.h */,
+				3F17675EF0EBE8113493C8FC /* CoreFoundation_CFAttributedString.h */,
+				181D3E6F530A753E915D109C /* CoreFoundation_CFBag.h */,
+				A54CA584A7191F572F7B245A /* CoreFoundation_CFBase.h */,
+				AAD9E4FAB724313567A4F5DB /* CoreFoundation_CFBinaryHeap.h */,
+				A174A4746C8F146940BCE23E /* CoreFoundation_CFBitVector.h */,
+				8EF804713014D6F02C18A3D1 /* CoreFoundation_CFBundle.h */,
+				D31E7F43409329314BD4F34C /* CoreFoundation_CFByteOrder.h */,
+				00AE8B00759B5AC5087C5835 /* CoreFoundation_CFCGTypes.h */,
+				DA0E76EF3BF6D524E1732691 /* CoreFoundation_CFCalendar.h */,
+				BD83FCE98478DDE04A2A7F41 /* CoreFoundation_CFCharacterSet.h */,
+				F5717CC87D3AA25AA1ACEE4D /* CoreFoundation_CFData.h */,
+				CCF3D0CE323CE72BFFC7C0D1 /* CoreFoundation_CFDate.h */,
+				A76221143BFD6200B1B9091C /* CoreFoundation_CFDateFormatter.h */,
+				B1C67CADD9D0AD27CBAAEB01 /* CoreFoundation_CFDictionary.h */,
+				5206761AEBA246700545DCE4 /* CoreFoundation_CFError.h */,
+				AE6BA3A57492FA2A412EB4AA /* CoreFoundation_CFFileDescriptor.h */,
+				3F4D3C2E7FADD78D272BF293 /* CoreFoundation_CFFileSecurity.h */,
+				7EDE58E9A6FA4659AF947003 /* CoreFoundation_CFLocale.h */,
+				2317E3ECA1529F14E01AC35A /* CoreFoundation_CFMachPort.h */,
+				773A4A2450A2DC35BB5A580B /* CoreFoundation_CFMessagePort.h */,
+				393525184D0B65B78C6234A0 /* CoreFoundation_CFNotificationCenter.h */,
+				4F141DDD128191EB73856F9D /* CoreFoundation_CFNumber.h */,
+				81A6A160A917829B40AA4C98 /* CoreFoundation_CFNumberFormatter.h */,
+				7EB7F3255D5A7A02E43A720D /* CoreFoundation_CFPlugIn.h */,
+				00BF1B057A889CB9EAA1387A /* CoreFoundation_CFPreferences.h */,
+				E952AE7AF3D71AEE5120DC8B /* CoreFoundation_CFPropertyList.h */,
+				C38BA12057FFB3C50160E976 /* CoreFoundation_CFRunLoop.h */,
+				48FBFEC31040F6DB1C1FE141 /* CoreFoundation_CFSet.h */,
+				5CCCA4BE6DB2958DE4BB9FE9 /* CoreFoundation_CFSocket.h */,
+				32560720BD79AF7D37571B39 /* CoreFoundation_CFStream.h */,
+				D7A07AC07EDF3373122EED2B /* CoreFoundation_CFString.h */,
+				766EAF57CD34D11581DCAA07 /* CoreFoundation_CFStringEncodingExt.h */,
+				6C30BFACC4611D0EB9B377BE /* CoreFoundation_CFStringTokenizer.h */,
+				7D233DD7DEF5EC933B750CED /* CoreFoundation_CFTimeZone.h */,
+				759949CE4F19AC3D6FF1B673 /* CoreFoundation_CFTree.h */,
+				88160FC444A7C9BE2224EB73 /* CoreFoundation_CFURL.h */,
+				F699B859EA48941C92394751 /* CoreFoundation_CFURLAccess.h */,
+				F58F886A435225564895B719 /* CoreFoundation_CFURLEnumerator.h */,
+				99332007173C9954E5F8A4C6 /* CoreFoundation_CFUUID.h */,
+				431618FF5B8AD0BBE1696976 /* CoreFoundation_CFUserNotification.h */,
+				56784C0591E39E8387EE7E18 /* CoreFoundation_CFUtilities.h */,
+				B5CBD3361BC1B275F82A998E /* CoreGraphics_CGAffineTransform.h */,
+				A8473B531CAA90B257E6A65C /* CoreGraphics_CGAffineTransform.m */,
+				9C801DA26EAD3BA9FCAAF533 /* CoreGraphics_CGBitmapContext.h */,
+				6F9B7C47C8FC08D403DBB65B /* CoreGraphics_CGBitmapContext.m */,
+				43DE3525FA3D69D5627A2200 /* CoreGraphics_CGColor.h */,
+				E91B72DBC18A7BAEBCD0214E /* CoreGraphics_CGColor.m */,
+				28B9DEFE5D0FF498C3031BF3 /* CoreGraphics_CGColorConversionInfo.h */,
+				891159788C95C8EABD85BA84 /* CoreGraphics_CGColorConversionInfo.m */,
+				378998EBF943430CEFFFD117 /* CoreGraphics_CGColorConversionInfo_sa */,
+				DFCA926F462E6557E9CCF8ED /* CoreGraphics_CGColorConversionInfo_sr */,
+				2125536643D8B7445D23980B /* CoreGraphics_CGColorSpace.h */,
+				E5A47013F0AF28C220DA25D8 /* CoreGraphics_CGColorSpace.m */,
+				A6230C88DAC558F6A08744EF /* CoreGraphics_CGContext.h */,
+				A877C55DC2FFD33A8C7410B4 /* CoreGraphics_CGContext.m */,
+				4EAA7D7D6AB1C173B306CBA0 /* CoreGraphics_CGConvertColorDataWithFormat.h */,
+				549042F81A24D4EFB327A3E9 /* CoreGraphics_CGConvertColorDataWithFormat.m */,
+				8538883766CD1B544D17C33E /* CoreGraphics_CGDataConsumer.h */,
+				835F61DFE188C76F4A5EE16B /* CoreGraphics_CGDataConsumer.m */,
+				A77FE2A4B2F38BECF4B8B9DB /* CoreGraphics_CGDataProvider.h */,
+				B56381D8902394084AD083D3 /* CoreGraphics_CGDataProvider.m */,
+				F9A7D0024DADE1F610C5DACD /* CoreGraphics_CGEXRToneMappingGamma.h */,
+				276B3ACC709294BCE5B6FA77 /* CoreGraphics_CGEXRToneMappingGamma.m */,
+				26207F1D0C294697A89377DA /* CoreGraphics_CGError.h */,
+				D380290DE41BEDDD27F795AA /* CoreGraphics_CGError.m */,
+				F13F8F0DB7D2AC1682E61BC6 /* CoreGraphics_CGFont.h */,
+				0E6C9A01A2B2AA29E51E1280 /* CoreGraphics_CGFont.m */,
+				73FF212AA8DD3D81A6E37FEB /* CoreGraphics_CGFunction.h */,
+				1008934AE8D42F4DE0CDACE2 /* CoreGraphics_CGFunction.m */,
+				31C876D6451F7D90215392CC /* CoreGraphics_CGGeometry.h */,
+				4B48D50EE7D4ED897FE212F8 /* CoreGraphics_CGGeometry.m */,
+				1F48E19525A7BCC37B707C47 /* CoreGraphics_CGGradient.h */,
+				B8669E8CDE84DEAE11724A31 /* CoreGraphics_CGGradient.m */,
+				F3EA61951474AE1068AD02C7 /* CoreGraphics_CGITUToneMapping.h */,
+				121956A33C5A6138F8D02174 /* CoreGraphics_CGITUToneMapping.m */,
+				3094F515CA5119CB00899BE8 /* CoreGraphics_CGImage.h */,
+				EC2DD1AB2C7DA3B6F1A6BAAE /* CoreGraphics_CGImage.m */,
+				C17595F7C2CD2210198820CE /* CoreGraphics_CGLayer.h */,
+				A27E0EC7253FB8E5013CC70E /* CoreGraphics_CGLayer.m */,
+				225ACE168D0E90135E39DCDF /* CoreGraphics_CGPDFArray.h */,
+				53FB0AAD7BEB646853ED7781 /* CoreGraphics_CGPDFArray.m */,
+				49AFD55D93005D109F400B26 /* CoreGraphics_CGPDFContentStream.h */,
+				5F440ED4C7106A0A3A812E85 /* CoreGraphics_CGPDFContentStream.m */,
+				98E391176CEBD31CCDB1A5A0 /* CoreGraphics_CGPDFContext.h */,
+				291599F19445F3C8EB9E839D /* CoreGraphics_CGPDFContext.m */,
+				ADB02530DBAC87C16A62E9B6 /* CoreGraphics_CGPDFDictionary.h */,
+				4006AEA05DC47E04321C4547 /* CoreGraphics_CGPDFDictionary.m */,
+				0A15C2E8CA7FA27A06007D92 /* CoreGraphics_CGPDFDocument.h */,
+				D83E2DBFD2AB1E34A992AF46 /* CoreGraphics_CGPDFDocument.m */,
+				A3C26D4BDD898DCBCBBC547A /* CoreGraphics_CGPDFObject.h */,
+				1EC1359B322A5EC39E117FA7 /* CoreGraphics_CGPDFObject.m */,
+				6E6FFCD593458160B34F77D8 /* CoreGraphics_CGPDFOperatorTable.h */,
+				E66B5F165110AD42392031C6 /* CoreGraphics_CGPDFOperatorTable.m */,
+				67AC8119098F62CE01C93E29 /* CoreGraphics_CGPDFPage.h */,
+				943E5CAC828089F25E58F610 /* CoreGraphics_CGPDFPage.m */,
+				EA05A03C43D59BFEFD148143 /* CoreGraphics_CGPDFScanner.h */,
+				B6E9071D173E7872514A2136 /* CoreGraphics_CGPDFScanner.m */,
+				166531602357DCDD2DCF17CA /* CoreGraphics_CGPDFStream.h */,
+				D3DE290D15F93550C122F569 /* CoreGraphics_CGPDFStream.m */,
+				92100228E9F0E65E3642172E /* CoreGraphics_CGPDFString.h */,
+				99550811B28A3729F4DFB743 /* CoreGraphics_CGPDFString.m */,
+				5892C92B2AAE18C4F2BCAAAB /* CoreGraphics_CGPath.h */,
+				8D113CF0ED114E5823100F2C /* CoreGraphics_CGPath.m */,
+				84973CAF630871BD6A443C0B /* CoreGraphics_CGPattern.h */,
+				F750F931CAC7D7D5808FA236 /* CoreGraphics_CGPattern.m */,
+				3483C64D4F19C7B26044AB44 /* CoreGraphics_CGShading.h */,
+				A994F8DA802427F173617F93 /* CoreGraphics_CGShading.m */,
+				7BAA3411E91EF73633D2F319 /* CoreGraphics_CGToneMapping.h */,
+				1D43CF04544DE58574D29A66 /* CoreGraphics_CGToneMapping.m */,
+				695F594A878C2A4F93BB41D0 /* Foundation_NSObject.h */,
+				38BACE19AE19BE5C0A43D134 /* NFICoreGraphics.h */,
+				AF7E9C3AF8E9B235F00429B6 /* NFICoreGraphicsLoader.h */,
+				F26FB9FD89C80521524BFE1C /* NFICoreGraphicsLoader.m */,
+				4C0C34DD3FD749DD22295A4A /* allheaders.h */,
+				22EC9CFED2BA31C17B2E8BDA /* allincludes.h */,
+				2D20CE94B6FACC7B559A8B6A /* allprotos.h */,
+				950C920A54A7E3BC47CA6820 /* classes */,
+				3957388AEE630A23D4A18E3B /* parts */,
+				4211FDAB741B08E35775F2F3 /* parts_sa */,
+				41A85AB3C59EB84A1FA124FF /* parts_sr */,
+				98C5AB2658D569E35CF7B9F1 /* protocols */,
+			);
+			path = CoreGraphics/simulator;
+			sourceTree = "<group>";
+		};
+		A161E65C41EEBF05DB6A2874 /* Build */ = {
+			isa = PBXGroup;
+			children = (
+				CB411B0CF16AF479C9B009F2 /* NFISimulator.gyp */,
+			);
+			name = Build;
+			sourceTree = "<group>";
+		};
+		DFF48FC583D3EA802FDD6893 /* ../src/NFIUtility */ = {
+			isa = PBXGroup;
+			children = (
+				D38231D0DE33EAFD8C574891 /* CallbackSupport.h */,
+				84F39AD2D3ADECCFD10225AC /* CallbackSupport.m */,
+				F9597E92125B418E78B2316A /* NFIUtility.h */,
+				AB9002AE8A95B090064245AC /* PointerSupport.h */,
+				5B10BB9C033D4338C717B2A0 /* PointerSupport.m */,
+			);
+			path = ../src/NFIUtility;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0563B62F34322992CE4E1C37 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F896E2C95265E1D9987863E4 /* NFICoreGraphicsLoader.h in Headers */,
+				4EE0D745576C138B2AD1E585 /* NFICoreGraphics.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		28DB18D2B7B8BA8983EE4863 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A284760C9F32CA7338A81AA4 /* CallbackSupport.h in Headers */,
+				F8142453E042AA9742A284BD /* NFIUtility.h in Headers */,
+				0B928B96AB9876FFA4BF873A /* PointerSupport.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		5B49B757F9D46785658DEF60 /* NFICoreGraphics */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 566140E11090FE81F8721D1D /* Build configuration list for PBXNativeTarget "NFICoreGraphics" */;
+			buildPhases = (
+				0563B62F34322992CE4E1C37 /* Headers */,
+				167C93D5BEDB67115FAAE192 /* Sources */,
+				794ED06E31B4DAA9934E3B34 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A9F4B9744B5772B5E4EE6242 /* PBXTargetDependency */,
+			);
+			name = NFICoreGraphics;
+			productName = NFICoreGraphics;
+			productReference = 7331EC8F3CFB7DD21E3BFA27 /* NFICoreGraphics.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		7C478656A382488D1EB6BD2F /* NFIUtility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C334771F0ADD50B757FAB8B /* Build configuration list for PBXNativeTarget "NFIUtility" */;
+			buildPhases = (
+				28DB18D2B7B8BA8983EE4863 /* Headers */,
+				1C841735A99CAE009CBE1BA9 /* Sources */,
+				BAD57A533763DFA1B0D4B878 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NFIUtility;
+			productName = NFIUtility;
+			productReference = AEF7B5ABF9BB5CFEF01D4477 /* NFIUtility.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		78CF65CBBBB125367E89804F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = 9F5564CAE6B92DD64C95FD91 /* Build configuration list for PBXProject "NFISimulator" */;
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 1;
+			mainGroup = 184E53332F8B7AC0FF38AE56;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C764A808488C77627CCC822E /* All */,
+				7C478656A382488D1EB6BD2F /* NFIUtility */,
+				5B49B757F9D46785658DEF60 /* NFICoreGraphics */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		167C93D5BEDB67115FAAE192 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADBE664F5A6D84313B2D3388 /* CoreGraphics_CGAffineTransform.m in Sources */,
+				3E811FDE5D71864A0ECD7188 /* CoreGraphics_CGBitmapContext.m in Sources */,
+				138BA0A317E67A0F767EA5D9 /* CoreGraphics_CGColor.m in Sources */,
+				DDFC72EB5320D1BA5758E5DA /* CoreGraphics_CGColorConversionInfo.m in Sources */,
+				7CADE8F089CFB3F74336DA88 /* CoreGraphics_CGColorSpace.m in Sources */,
+				C27ABEC76ADD96457971B1F4 /* CoreGraphics_CGContext.m in Sources */,
+				CB5A70F3426A39AA52755B6A /* CoreGraphics_CGConvertColorDataWithFormat.m in Sources */,
+				141DEB358DC51CD6AC68DA65 /* CoreGraphics_CGDataConsumer.m in Sources */,
+				ADF40FAE487875947059A68A /* CoreGraphics_CGDataProvider.m in Sources */,
+				1AEF94E5D196FA158C24496C /* CoreGraphics_CGError.m in Sources */,
+				76EF0170300D12EE393D3D5F /* CoreGraphics_CGEXRToneMappingGamma.m in Sources */,
+				AABA8F48608C6276BE0D090A /* CoreGraphics_CGFont.m in Sources */,
+				84B153F51E9070A6C74B73E0 /* CoreGraphics_CGFunction.m in Sources */,
+				C917249FB205E3CFBD32A42D /* CoreGraphics_CGGeometry.m in Sources */,
+				4DE84B2FBB0B970739236612 /* CoreGraphics_CGGradient.m in Sources */,
+				229CE75A4EBCEE6733B4EE73 /* CoreGraphics_CGImage.m in Sources */,
+				0FC0B7661A03E3CACDED1A3F /* CoreGraphics_CGITUToneMapping.m in Sources */,
+				7643EE09F91AE1154C18E7AC /* CoreGraphics_CGLayer.m in Sources */,
+				C448DE01C5C41D046403447B /* CoreGraphics_CGPath.m in Sources */,
+				1600E9C24543F654B15C4071 /* CoreGraphics_CGPattern.m in Sources */,
+				3077BA86ED794CECAF65294C /* CoreGraphics_CGPDFArray.m in Sources */,
+				C13BF5CB31A0E87C7952C900 /* CoreGraphics_CGPDFContentStream.m in Sources */,
+				2194782D97CF862E05FCEACC /* CoreGraphics_CGPDFContext.m in Sources */,
+				AB0B0A09BEE454A0B151A96D /* CoreGraphics_CGPDFDictionary.m in Sources */,
+				439242F85B668A6859B91C58 /* CoreGraphics_CGPDFDocument.m in Sources */,
+				C95EBEEA9E3BD506C39F3275 /* CoreGraphics_CGPDFObject.m in Sources */,
+				D9BD49D3D22D89256172D495 /* CoreGraphics_CGPDFOperatorTable.m in Sources */,
+				D4BE402DE95BD96E7486BEF2 /* CoreGraphics_CGPDFPage.m in Sources */,
+				32CB82178AA710BF5D141AB4 /* CoreGraphics_CGPDFScanner.m in Sources */,
+				5F5691BEBD6F450BA0A5874A /* CoreGraphics_CGPDFStream.m in Sources */,
+				6B67B293E4F9D8559ECC35E1 /* CoreGraphics_CGPDFString.m in Sources */,
+				8484E1D1749ABF1687625B34 /* CoreGraphics_CGShading.m in Sources */,
+				9C789126DE15F10AC1816AE0 /* CoreGraphics_CGToneMapping.m in Sources */,
+				F3DBCD7CB9D6378571594368 /* NFICoreGraphicsLoader.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C841735A99CAE009CBE1BA9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73FDA33ADA2910EDA6CF171A /* CallbackSupport.m in Sources */,
+				F0129EF136250872F0A61165 /* PointerSupport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A9F4B9744B5772B5E4EE6242 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C478656A382488D1EB6BD2F /* NFIUtility */;
+			targetProxy = 949EA8E4DBF747E433AD41F3 /* PBXContainerItemProxy */;
+		};
+		E9214433BC8F27A8DE7B1BF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5B49B757F9D46785658DEF60 /* NFICoreGraphics */;
+			targetProxy = 3939A090828D59FAB476A91C /* PBXContainerItemProxy */;
+		};
+		F17BCB2155F862E69F9125FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7C478656A382488D1EB6BD2F /* NFIUtility */;
+			targetProxy = 3308388E460D9187C96B0622 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		401EAB3DA3F11FC40896D06F /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INTERMEDIATE_DIR = "$(PROJECT_DERIVED_FILE_DIR)/$(CONFIGURATION)";
+				SHARED_INTERMEDIATE_DIR = "$(SYMROOT)/DerivedSources/$(CONFIGURATION)";
+			};
+			name = Default;
+		};
+		B2B90B89403B3513D44E4284 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = All;
+			};
+			name = Default;
+		};
+		C063BCF634847F4A2168AAEF /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = ../src/NFIUtility/Info.plist;
+				OTHER_LDFLAGS = "-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFIUtility;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+		DCBFA43728405552A221D11E /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = CoreGraphics/Info.plist;
+				OTHER_LDFLAGS = (
+					"-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork",
+					"-weak_framework CoreGraphics",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFICoreGraphics;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		566140E11090FE81F8721D1D /* Build configuration list for PBXNativeTarget "NFICoreGraphics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCBFA43728405552A221D11E /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		6C334771F0ADD50B757FAB8B /* Build configuration list for PBXNativeTarget "NFIUtility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C063BCF634847F4A2168AAEF /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		95DB00CE994EC607C5F2F4A5 /* Build configuration list for PBXAggregateTarget "All" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2B90B89403B3513D44E4284 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		9F5564CAE6B92DD64C95FD91 /* Build configuration list for PBXProject "NFISimulator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				401EAB3DA3F11FC40896D06F /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 78CF65CBBBB125367E89804F /* Project object */;
+}

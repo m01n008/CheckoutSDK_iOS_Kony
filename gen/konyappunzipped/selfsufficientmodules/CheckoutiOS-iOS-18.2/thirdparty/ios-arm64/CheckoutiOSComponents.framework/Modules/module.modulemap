@@ -1,0 +1,6 @@
+framework module CheckoutiOSComponents {
+  umbrella header "CheckoutiOSComponents.h"
+  export *
+
+  module * { export * }
+}

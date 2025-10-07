@@ -1,0 +1,21 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/muhammadmoin/Kony/NFITool_xcode16_python3.9.6_pyarmor9.1.81/gen-src/build/Default-iphonesimulator/NFICheckoutiOSComponents.framework/NFICheckoutiOSComponents'
+relocations:
+  - { offset: 0x59F13, size: 0x8, addend: 0x0, symName: _load_CheckoutiOSComponents_CheckoutiOSComponents_symbols, symObjAddr: 0x0, symBinAddr: 0x3B10, symSize: 0x38 }
+  - { offset: 0x59F22, size: 0x8, addend: 0x0, symName: _load_CheckoutiOSComponents_CheckoutiOSComponents_symbols, symObjAddr: 0x0, symBinAddr: 0x3B10, symSize: 0x38 }
+  - { offset: 0x59F48, size: 0x8, addend: 0x0, symName: _registerEnumConstants, symObjAddr: 0x38, symBinAddr: 0x3B48, symSize: 0x10 }
+  - { offset: 0x59F6E, size: 0x8, addend: 0x0, symName: _registerCFunctions, symObjAddr: 0x48, symBinAddr: 0x3B58, symSize: 0x10 }
+  - { offset: 0x59F94, size: 0x8, addend: 0x0, symName: _registerGlobalConstants, symObjAddr: 0x58, symBinAddr: 0x3B68, symSize: 0x78 }
+  - { offset: 0x59FC9, size: 0x8, addend: 0x0, symName: _addProtocols, symObjAddr: 0xD0, symBinAddr: 0x3BE0, symSize: 0x4 }
+  - { offset: 0x5A035, size: 0x8, addend: 0x0, symName: _load_CheckoutiOSComponents_CKOBridgeFacade_symbols, symObjAddr: 0x0, symBinAddr: 0x3BE4, symSize: 0x38 }
+  - { offset: 0x5A044, size: 0x8, addend: 0x0, symName: _load_CheckoutiOSComponents_CKOBridgeFacade_symbols, symObjAddr: 0x0, symBinAddr: 0x3BE4, symSize: 0x38 }
+  - { offset: 0x5A06A, size: 0x8, addend: 0x0, symName: _registerEnumConstants, symObjAddr: 0x38, symBinAddr: 0x3C1C, symSize: 0x10 }
+  - { offset: 0x5A090, size: 0x8, addend: 0x0, symName: _registerCFunctions, symObjAddr: 0x48, symBinAddr: 0x3C2C, symSize: 0x10 }
+  - { offset: 0x5A0B6, size: 0x8, addend: 0x0, symName: _registerGlobalConstants, symObjAddr: 0x58, symBinAddr: 0x3C3C, symSize: 0x14 }
+  - { offset: 0x5A0EB, size: 0x8, addend: 0x0, symName: _addProtocols, symObjAddr: 0x6C, symBinAddr: 0x3C50, symSize: 0x4C }
+  - { offset: 0x5A157, size: 0x8, addend: 0x0, symName: _loadNFICheckoutiOSComponentsModules, symObjAddr: 0x0, symBinAddr: 0x3C9C, symSize: 0x2C }
+  - { offset: 0x5A165, size: 0x8, addend: 0x0, symName: _loadNFICheckoutiOSComponentsModules, symObjAddr: 0x0, symBinAddr: 0x3C9C, symSize: 0x2C }
+  - { offset: 0x5A18B, size: 0x8, addend: 0x0, symName: _extractNFICheckoutiOSComponentsStructArgument, symObjAddr: 0x2C, symBinAddr: 0x3CC8, symSize: 0x20 }
+  - { offset: 0x5A1E2, size: 0x8, addend: 0x0, symName: _setNFICheckoutiOSComponentsStructReturnValue, symObjAddr: 0x4C, symBinAddr: 0x3CE8, symSize: 0x20 }
+...

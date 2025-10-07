@@ -1,0 +1,42 @@
+{
+  "main_library": {
+    "exported_symbols": [
+      {
+        "data": {
+          "objc_class": [
+            "BoolPointer",
+            "IdPointer"
+          ],
+          "objc_ivar": [
+            "BoolPointer.ptr",
+            "IdPointer.ptr"
+          ]
+        },
+        "text": {
+          "global": [
+            "_callJSFunction"
+          ]
+        }
+      }
+    ],
+    "flags": [
+      {
+        "attributes": [
+          "not_app_extension_safe"
+        ]
+      }
+    ],
+    "install_names": [
+      {
+        "name": "@rpath/NFIUtility.framework/NFIUtility"
+      }
+    ],
+    "target_info": [
+      {
+        "min_deployment": "15.6",
+        "target": "arm64-ios-simulator"
+      }
+    ]
+  },
+  "tapi_tbd_version": 5
+}

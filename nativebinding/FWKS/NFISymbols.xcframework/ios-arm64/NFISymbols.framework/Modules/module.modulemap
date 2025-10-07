@@ -1,0 +1,6 @@
+framework module NFISymbols {
+  umbrella header "NFISymbols.h"
+  export *
+
+  module * { export * }
+}

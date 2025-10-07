@@ -1,0 +1,6 @@
+framework module NFICheckoutiOSComponents {
+  umbrella header "NFICheckoutiOSComponents.h"
+  export *
+
+  module * { export * }
+}

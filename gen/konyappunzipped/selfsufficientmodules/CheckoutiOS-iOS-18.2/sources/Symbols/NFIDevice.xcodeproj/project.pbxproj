@@ -1,0 +1,779 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		BFE125855F5E3D4B09923B95 /* All */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = C1E33EE0CE69CE2A1E7BF85A /* Build configuration list for PBXAggregateTarget "All" */;
+			buildPhases = (
+			);
+			dependencies = (
+				7E13621736B1C8ADDAF10706 /* PBXTargetDependency */,
+				101CE1A7E66D7F95FF8B8E8F /* PBXTargetDependency */,
+			);
+			name = All;
+			productName = All;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		24D0941F284B7766EE048A50 /* NFIUtility.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E9842BE6505547806A3F5C6 /* NFIUtility.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7A035784A2B858CDC556AC5B /* CallbackSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = 00332D41D163AA58D64A5AD6 /* CallbackSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9A04D966E00009ABB56ABE00 /* PointerSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = A761855A8FC3C6BADED07EEA /* PointerSupport.m */; };
+		B891BFC6B1024F9FC75C46C9 /* CallbackSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = ED195B0E26581E4056DC1120 /* CallbackSupport.m */; };
+		C2BA07FD679F34CA9F63FA3F /* Symbols_NSSymbolEffect.m in Sources */ = {isa = PBXBuildFile; fileRef = 4735B93715FADFB37D1345FD /* Symbols_NSSymbolEffect.m */; };
+		CD77227D0EACAE20A90A521D /* NFISymbolsLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = F704A577AF8E033C8BD65F17 /* NFISymbolsLoader.m */; };
+		D7B50C634DD505B03E2C256B /* NFIUtility.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1CCEF422C6EF086D09899952 /* NFIUtility.framework */; };
+		EF4649A49B76848B04415551 /* NFISymbols.h in Headers */ = {isa = PBXBuildFile; fileRef = 22F1BFBC14F2F81F67504C6C /* NFISymbols.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EFA32CAC98B016196DFAC7D2 /* NFISymbolsLoader.h in Headers */ = {isa = PBXBuildFile; fileRef = F7ED368131F7A1DC41AEE32F /* NFISymbolsLoader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F5AC4974FFF276B0A0BE2C61 /* PointerSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9517C95CDC073A97B506E0E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE806A700A0157FA9952D415;
+			remoteInfo = NFIUtility;
+		};
+		A9BC0A8C18D1EAA750A64122 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56C4F28FA1FE21AFC230645C;
+			remoteInfo = NFISymbols;
+		};
+		DF5818BE7D3E3D0EFC09CBA2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE806A700A0157FA9952D415;
+			remoteInfo = NFIUtility;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0024529DD176961C92568D62 /* CFNetwork_CFFTPStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFFTPStream.h; sourceTree = "<group>"; };
+		00332D41D163AA58D64A5AD6 /* CallbackSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CallbackSupport.h; sourceTree = "<group>"; };
+		013F649F4B078468038AF317 /* Foundation_NSObjCRuntime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSObjCRuntime.h; sourceTree = "<group>"; };
+		04565C935D0DF79288E62BB6 /* Security_SecureTransport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecureTransport.h; sourceTree = "<group>"; };
+		05A9EB2802CB5D31855A7CA6 /* CoreFoundation_CFBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBase.h; sourceTree = "<group>"; };
+		066378E50DF963849B82E6F8 /* Foundation_NSLinguisticTagger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLinguisticTagger.h; sourceTree = "<group>"; };
+		077576C46F37A1915B0BC6A5 /* Foundation_NSMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMetadata.h; sourceTree = "<group>"; };
+		092B0E3809B76C2A9D7CF4BC /* Security_CipherSuite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_CipherSuite.h; sourceTree = "<group>"; };
+		0962D2E8132761E59843F9CF /* CoreFoundation_CFMachPort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMachPort.h; sourceTree = "<group>"; };
+		0A3A1772DF9995BC1C0FADA1 /* Foundation_NSISO8601DateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSISO8601DateFormatter.h; sourceTree = "<group>"; };
+		0B1BF4BBC27797A194D8776F /* Foundation_NSThread.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSThread.h; sourceTree = "<group>"; };
+		0CC67037863DECD4B1ECA821 /* CoreFoundation_CFDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDate.h; sourceTree = "<group>"; };
+		0D5CCD91929D9EEC2666E309 /* Foundation_NSScanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSScanner.h; sourceTree = "<group>"; };
+		0E9842BE6505547806A3F5C6 /* NFIUtility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFIUtility.h; sourceTree = "<group>"; };
+		0ED11815FC8DB7C080FECDEE /* Security_SecAccessControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecAccessControl.h; sourceTree = "<group>"; };
+		0FB5B3A7E0560D4284456068 /* Foundation_NSMetadataAttributes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMetadataAttributes.h; sourceTree = "<group>"; };
+		107B0C18F9E70AA59E1DC442 /* parts_sa */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sa; sourceTree = "<group>"; };
+		11AD7CAE78733D929C597361 /* Foundation_NSZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSZone.h; sourceTree = "<group>"; };
+		157CF34533633DA5D7428C73 /* CoreFoundation_CFStringEncodingExt.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringEncodingExt.h; sourceTree = "<group>"; };
+		17E3F8E264B71E0020610598 /* Foundation_NSDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDictionary.h; sourceTree = "<group>"; };
+		1906D997B661B8D8DBCAE3F6 /* Foundation_NSLocalizedNumberFormatRule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLocalizedNumberFormatRule.h; sourceTree = "<group>"; };
+		19E7F059FF4D0676AA0FA832 /* CFNetwork_CFHTTPStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPStream.h; sourceTree = "<group>"; };
+		1A19F5D13CC00656DE51DFE7 /* Foundation_NSTimeZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTimeZone.h; sourceTree = "<group>"; };
+		1A671B176B2E1F4C3DF80DA8 /* CFNetwork_CFHTTPAuthentication.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPAuthentication.h; sourceTree = "<group>"; };
+		1CCEF422C6EF086D09899952 /* NFIUtility.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFIUtility.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1E184B1536059CFC89C77329 /* CoreFoundation_CFURLAccess.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLAccess.h; sourceTree = "<group>"; };
+		22F1BFBC14F2F81F67504C6C /* NFISymbols.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFISymbols.h; sourceTree = "<group>"; };
+		231892CBC72180BA185157F1 /* CFNetwork_CFHTTPMessage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPMessage.h; sourceTree = "<group>"; };
+		24A02866CEDBD0FA2DDC234F /* Foundation_NSURLRequest.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLRequest.h; sourceTree = "<group>"; };
+		251EA100DF10BF332BC29790 /* Security_SecCertificate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecCertificate.h; sourceTree = "<group>"; };
+		28373DBEFFED9801E91F61E6 /* Foundation_FoundationErrors.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_FoundationErrors.h; sourceTree = "<group>"; };
+		2844C3484F4981418005D0D3 /* Foundation_NSSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSSet.h; sourceTree = "<group>"; };
+		285129A76E4FB5BC6F0FDFDF /* parts */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts; sourceTree = "<group>"; };
+		28FA708AFCEB67E85BE29DCA /* Foundation_NSURL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURL.h; sourceTree = "<group>"; };
+		2945D00307731B68C2355D17 /* Foundation_NSArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSArray.h; sourceTree = "<group>"; };
+		30AD9188ECF413D3E9C1DF92 /* CoreFoundation_CFUUID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUUID.h; sourceTree = "<group>"; };
+		32CE28BF7357F889438BDF33 /* Foundation_NSRunLoop.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRunLoop.h; sourceTree = "<group>"; };
+		3514E0455106668E196A3383 /* Security_SecProtocolOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolOptions.h; sourceTree = "<group>"; };
+		368D4009B2BC4A3DBEEC5BB6 /* CoreFoundation_CFBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBundle.h; sourceTree = "<group>"; };
+		368F327D42272ECE016E5480 /* CFNetwork_CFSocketStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFSocketStream.h; sourceTree = "<group>"; };
+		38CA49093E71868DF876B0FA /* Foundation_NSValueTransformer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSValueTransformer.h; sourceTree = "<group>"; };
+		39A1891FC9CD7930843B14EA /* Foundation_NSUnit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUnit.h; sourceTree = "<group>"; };
+		3A00080CDE01430D6F623E69 /* Foundation_NSByteCountFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSByteCountFormatter.h; sourceTree = "<group>"; };
+		3AE11F0EC3C7C7976647F72B /* Foundation_NSHashTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHashTable.h; sourceTree = "<group>"; };
+		3BE3650F41AF95BF938733BA /* Foundation_NSRelativeDateTimeFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRelativeDateTimeFormatter.h; sourceTree = "<group>"; };
+		3C75C978ADF6E3DDB2AC6FA9 /* Security_SecProtocolTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolTypes.h; sourceTree = "<group>"; };
+		3D3D66170C86D8C6760E8C46 /* Foundation_NSDateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateFormatter.h; sourceTree = "<group>"; };
+		3E922C75B19FEC33E846CB8D /* Foundation_NSKeyValueObserving.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueObserving.h; sourceTree = "<group>"; };
+		3F251596D53A3AB6AB0452AA /* Foundation_NSAutoreleasePool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSAutoreleasePool.h; sourceTree = "<group>"; };
+		3F2A68AB53C5048C7557192C /* Foundation_NSFileWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileWrapper.h; sourceTree = "<group>"; };
+		401C4493151B2373D744E507 /* CoreFoundation_CFCalendar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCalendar.h; sourceTree = "<group>"; };
+		42ED2AB0E842D705020DE110 /* Foundation_NSUndoManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUndoManager.h; sourceTree = "<group>"; };
+		449B1BE73505275D680BB1AD /* CoreFoundation_CFMessagePort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMessagePort.h; sourceTree = "<group>"; };
+		4735B93715FADFB37D1345FD /* Symbols_NSSymbolEffect.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Symbols_NSSymbolEffect.m; sourceTree = "<group>"; };
+		4807F8368D8EBD720E300382 /* CoreFoundation_CFURLEnumerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLEnumerator.h; sourceTree = "<group>"; };
+		4DB27AD29BC0F8EDCDC9E73B /* Foundation_NSSortDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSSortDescriptor.h; sourceTree = "<group>"; };
+		4F6A00895D9C2B5003B12D3B /* Foundation_NSMassFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMassFormatter.h; sourceTree = "<group>"; };
+		50FE5539ABA991203DE200A1 /* Foundation_NSMeasurement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMeasurement.h; sourceTree = "<group>"; };
+		520B8DE7019F01962ED44F7B /* CoreFoundation_CFLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFLocale.h; sourceTree = "<group>"; };
+		52E53E5B3355020F5A9C2A13 /* Symbols_NSSymbolEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Symbols_NSSymbolEffect.h; sourceTree = "<group>"; };
+		539906FAF03E67614930E0A6 /* CFNetwork_CFHost.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHost.h; sourceTree = "<group>"; };
+		53B06F05693CB9005EC6190D /* Foundation_NSMorphology.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMorphology.h; sourceTree = "<group>"; };
+		54ACA8A7B2B38C0079D071A7 /* CFNetwork_CFNetDiagnostics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetDiagnostics.h; sourceTree = "<group>"; };
+		54F2C3A04ABB93AC75F214A2 /* Foundation_NSDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDate.h; sourceTree = "<group>"; };
+		568FB8719B814480E7E743B9 /* Security_SecPolicy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecPolicy.h; sourceTree = "<group>"; };
+		578263356E450962E9FA0DD7 /* Foundation_NSExtensionRequestHandling.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionRequestHandling.h; sourceTree = "<group>"; };
+		58FE40B40BAB4C9284FF09FF /* Foundation_NSComparisonPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSComparisonPredicate.h; sourceTree = "<group>"; };
+		5E6A03E1607D1A749C3CD829 /* Foundation_NSFileVersion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileVersion.h; sourceTree = "<group>"; };
+		5F3691D0286A3CBE122BBCB0 /* Foundation_NSPort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPort.h; sourceTree = "<group>"; };
+		5F7C1033762E1E9A2E94116C /* Foundation_NSDecimal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDecimal.h; sourceTree = "<group>"; };
+		607585DDEEA8564093B3F2A3 /* Foundation_NSFilePresenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFilePresenter.h; sourceTree = "<group>"; };
+		610E78B0BAE770EBFC4B3D72 /* Foundation_NSDateComponentsFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateComponentsFormatter.h; sourceTree = "<group>"; };
+		61C0F8A80EFB9E55DAC43F6C /* Foundation_NSURLAuthenticationChallenge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLAuthenticationChallenge.h; sourceTree = "<group>"; };
+		634171FFF06A717AFDFA9CE6 /* Foundation_NSCoder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCoder.h; sourceTree = "<group>"; };
+		65063F71FE5031D474E966CC /* Foundation_NSIndexSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSIndexSet.h; sourceTree = "<group>"; };
+		663BD6A2D6CF4ED13DED59A3 /* CFNetwork_CFNetServices.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetServices.h; sourceTree = "<group>"; };
+		6797069AC86A9F9F2C09B0D2 /* Foundation_NSURLProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLProtocol.h; sourceTree = "<group>"; };
+		6AD435F70C481E01240DEDC0 /* Foundation_NSPointerFunctions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPointerFunctions.h; sourceTree = "<group>"; };
+		6D27555E742B81B319E5E9F0 /* Security_SecSharedCredential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecSharedCredential.h; sourceTree = "<group>"; };
+		6E3E54C97DD0706274957470 /* Foundation_NSKeyedArchiver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyedArchiver.h; sourceTree = "<group>"; };
+		70CB0A10D6E62BE12A4CA73F /* Security_SecKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecKey.h; sourceTree = "<group>"; };
+		715E0C0B886FA5545BDA5DBD /* Foundation_NSProcessInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProcessInfo.h; sourceTree = "<group>"; };
+		72D7569A40038A14D4737953 /* Foundation_NSOrderedCollectionDifference.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedCollectionDifference.h; sourceTree = "<group>"; };
+		737EB0B87D2B90B264499EA5 /* Foundation_NSRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRange.h; sourceTree = "<group>"; };
+		7446113D1F719FA97D97D8C8 /* Security_SecTrust.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecTrust.h; sourceTree = "<group>"; };
+		74A34997B2EE7F4B1F04D75D /* Foundation_NSCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCache.h; sourceTree = "<group>"; };
+		74DFE8A8C06E69AAFD78E02E /* Foundation_NSKeyValueSharedObservers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueSharedObservers.h; sourceTree = "<group>"; };
+		77488600783D416B107F3465 /* Foundation_NSAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSAttributedString.h; sourceTree = "<group>"; };
+		780E3CB1CE03C3B338E57021 /* CoreFoundation_CFString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFString.h; sourceTree = "<group>"; };
+		78E596517B486E499C941F41 /* Foundation_NSInflectionRule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSInflectionRule.h; sourceTree = "<group>"; };
+		795A57F157E712DDB0CA8115 /* CoreFoundation_CFCharacterSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCharacterSet.h; sourceTree = "<group>"; };
+		7A7DCC21624B60AFF38A3861 /* Foundation_NSByteOrder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSByteOrder.h; sourceTree = "<group>"; };
+		7B227CF776DBB8EEEA0BBC36 /* Foundation_NSOrthography.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrthography.h; sourceTree = "<group>"; };
+		7B5912F7690B8DC04504203C /* Foundation_NSURLResponse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLResponse.h; sourceTree = "<group>"; };
+		7B774EF4BDF94E401DE20BC9 /* Foundation_NSExtensionItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionItem.h; sourceTree = "<group>"; };
+		7BB5A0B243175B73F019E6EB /* Foundation_NSListFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSListFormatter.h; sourceTree = "<group>"; };
+		7DB60FCABBAA7482318A3B6E /* CoreFoundation_CFNotificationCenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNotificationCenter.h; sourceTree = "<group>"; };
+		7EF660352B64C3339F77F978 /* CoreFoundation_CFTimeZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTimeZone.h; sourceTree = "<group>"; };
+		7F2DEDDAE52A737D9110F4E4 /* Foundation_NSCompoundPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCompoundPredicate.h; sourceTree = "<group>"; };
+		8020B8B7899E767F3B175E19 /* Foundation_NSNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNotification.h; sourceTree = "<group>"; };
+		8048E2163EAB0D6C8E386335 /* Foundation_NSTermOfAddress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTermOfAddress.h; sourceTree = "<group>"; };
+		81575DDCD9110E56DB141F52 /* Foundation_NSFileManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileManager.h; sourceTree = "<group>"; };
+		833B5C573E5C59162F2D5446 /* Security_SecProtocolObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolObject.h; sourceTree = "<group>"; };
+		847DD5B5D905007E3DA1C862 /* CFNetwork_CFNetworkErrors.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetworkErrors.h; sourceTree = "<group>"; };
+		86340D9FEFD9E02AFC754BA6 /* Security_SecProtocolMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolMetadata.h; sourceTree = "<group>"; };
+		867C08AB671CAB21DE6CD9BA /* CoreFoundation_CFBag.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBag.h; sourceTree = "<group>"; };
+		8802454822D1713172A951C9 /* Foundation_NSURLConnection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLConnection.h; sourceTree = "<group>"; };
+		888F5375804A54BAD366C122 /* Foundation_NSExtensionContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionContext.h; sourceTree = "<group>"; };
+		88CF120141BCDA1E64C9D2B9 /* Foundation_NSLock.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLock.h; sourceTree = "<group>"; };
+		8A9418833F3C35189A5A00DD /* CoreFoundation_CFByteOrder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFByteOrder.h; sourceTree = "<group>"; };
+		8B76E8C2DF3B11081D0B6D45 /* Foundation_NSString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSString.h; sourceTree = "<group>"; };
+		8CB358830B59B4679B285321 /* Foundation_NSIndexPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSIndexPath.h; sourceTree = "<group>"; };
+		8CC5E27D31D452813E6A1A97 /* Foundation_NSURLError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLError.h; sourceTree = "<group>"; };
+		8E0EAB5E2206C3237BA5C32D /* classes */ = {isa = PBXFileReference; lastKnownFileType = text; path = classes; sourceTree = "<group>"; };
+		8E3F0F9142CBF9895FB3744C /* Foundation_NSException.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSException.h; sourceTree = "<group>"; };
+		90614FFAC3CF0FF6B98EA6B5 /* Foundation_NSStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSStream.h; sourceTree = "<group>"; };
+		907DC3471D970938B29B9EC6 /* Foundation_NSProgress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProgress.h; sourceTree = "<group>"; };
+		90BB7FA842DE96C858AF16E0 /* Foundation_NSData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSData.h; sourceTree = "<group>"; };
+		927486CE8AF1D4660D9EE44B /* Foundation_NSPathUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPathUtilities.h; sourceTree = "<group>"; };
+		93D66017859AE7167ED5DE87 /* Foundation_NSOrderedCollectionChange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedCollectionChange.h; sourceTree = "<group>"; };
+		940C37D7DBDEB7CF27F6F644 /* Foundation_NSXPCConnection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSXPCConnection.h; sourceTree = "<group>"; };
+		96D836C7D5551F9AE6F81B8F /* Security_SecBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecBase.h; sourceTree = "<group>"; };
+		97A42FF72D0EAADBC109ADCF /* Foundation_NSURLCredentialStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCredentialStorage.h; sourceTree = "<group>"; };
+		98728F52AEBAA8ABD1560907 /* CoreFoundation_CFNumberFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumberFormatter.h; sourceTree = "<group>"; };
+		98911362A62874F84175F6FB /* Foundation_NSPointerArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPointerArray.h; sourceTree = "<group>"; };
+		9A583225B9FD857E746DF05B /* Foundation_NSURLCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCache.h; sourceTree = "<group>"; };
+		9AF5685AC47D6ACB1AE3E450 /* Foundation_NSDecimalNumber.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDecimalNumber.h; sourceTree = "<group>"; };
+		9C20F955CC153B50E13D7BCB /* Foundation_NSValue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSValue.h; sourceTree = "<group>"; };
+		9C5A49D6909011A29E81AA95 /* CoreFoundation_CFDateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDateFormatter.h; sourceTree = "<group>"; };
+		9CDBE8F29FF1E56F27FDCC80 /* Foundation_NSObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSObject.h; sourceTree = "<group>"; };
+		9DB1697FB63D5C8F6E854FCD /* Foundation_NSLengthFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLengthFormatter.h; sourceTree = "<group>"; };
+		A004A8FA67D1FA1001E0FBFD /* Foundation_NSNull.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNull.h; sourceTree = "<group>"; };
+		A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PointerSupport.h; sourceTree = "<group>"; };
+		A44D802F2DFB22D3CD1ED289 /* CoreFoundation_CFPlugIn.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPlugIn.h; sourceTree = "<group>"; };
+		A609AAA7A08470B9C93D4BD5 /* CoreFoundation_CFStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStream.h; sourceTree = "<group>"; };
+		A761855A8FC3C6BADED07EEA /* PointerSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PointerSupport.m; sourceTree = "<group>"; };
+		A968D8297663B81D79278306 /* Foundation_NSPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPredicate.h; sourceTree = "<group>"; };
+		A9D261B970D432824043D12C /* Foundation_NSURLSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLSession.h; sourceTree = "<group>"; };
+		AE2A9BDD684A4619BE581BD8 /* CoreFoundation_CFURL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURL.h; sourceTree = "<group>"; };
+		AEBEA8DCF8939115133813B5 /* Foundation_NSHTTPCookie.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHTTPCookie.h; sourceTree = "<group>"; };
+		B0ACB341EDACC3D3F1F4DA41 /* CoreFoundation_CFTree.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTree.h; sourceTree = "<group>"; };
+		B0BE1483AD6D79FD1A7823FB /* CoreFoundation_CFData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFData.h; sourceTree = "<group>"; };
+		B12C7F81747FB09192998D0A /* Foundation_NSUserActivity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUserActivity.h; sourceTree = "<group>"; };
+		B21FD6FA01A1EEDE6DCD5A21 /* Foundation_NSDateInterval.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateInterval.h; sourceTree = "<group>"; };
+		B22B8D3A0B5ED54C67AF090F /* CoreFoundation_CFArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFArray.h; sourceTree = "<group>"; };
+		B512C0D8F62C265A07EF5F4E /* CoreFoundation_CFSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSet.h; sourceTree = "<group>"; };
+		B6102085CB6C8BB2667E2061 /* Foundation_NSTimer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTimer.h; sourceTree = "<group>"; };
+		B63FCEF755A69D2774899951 /* NFISymbols.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFISymbols.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B69B424971B80ADE91F3898A /* Foundation_NSJSONSerialization.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSJSONSerialization.h; sourceTree = "<group>"; };
+		B6BEFEF2BDB888903F06DC9F /* CoreFoundation_CFBitVector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBitVector.h; sourceTree = "<group>"; };
+		B75C588C4C804E0A473638FA /* Foundation_NSEnumerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSEnumerator.h; sourceTree = "<group>"; };
+		B95D47B73B054205C621F422 /* CoreFoundation_CFBinaryHeap.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBinaryHeap.h; sourceTree = "<group>"; };
+		BAD478F6961C72916A9F3942 /* CoreFoundation_CFDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDictionary.h; sourceTree = "<group>"; };
+		BB38E533DC193FF65F0B0539 /* CoreFoundation_CFUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUtilities.h; sourceTree = "<group>"; };
+		BE65755ABE0A69EA87EBB1D5 /* Foundation_NSURLProtectionSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLProtectionSpace.h; sourceTree = "<group>"; };
+		C046A997825AE14C9EEDB079 /* Foundation_NSError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSError.h; sourceTree = "<group>"; };
+		C42F6CFF3043E5B2436882FB /* CoreFoundation_CFPropertyList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPropertyList.h; sourceTree = "<group>"; };
+		C4DB89CEFEEAD02372F12D62 /* Foundation_NSNotificationQueue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNotificationQueue.h; sourceTree = "<group>"; };
+		C67376072F3263BA8BCD8515 /* Foundation_NSFileHandle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileHandle.h; sourceTree = "<group>"; };
+		C9CCFA5D646F098D746C99EC /* CoreFoundation_CFError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFError.h; sourceTree = "<group>"; };
+		CA888401FF92CED4098D65C3 /* Security_SecIdentity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecIdentity.h; sourceTree = "<group>"; };
+		CB572116FF484C6E5F4AC203 /* Security_SecRandom.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecRandom.h; sourceTree = "<group>"; };
+		CB64465A08232C521542AAA4 /* Foundation_NSInvocation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSInvocation.h; sourceTree = "<group>"; };
+		CB744087BD8FC2CA8EDE74DD /* Foundation_NSBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSBundle.h; sourceTree = "<group>"; };
+		CCAD050C54E89EB24AF83D5D /* Foundation_NSURLCredential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCredential.h; sourceTree = "<group>"; };
+		CDB9847D0050C5A263ED3847 /* parts_sr */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sr; sourceTree = "<group>"; };
+		CDB9C139A29F9ABA47ED9392 /* Foundation_NSCharacterSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCharacterSet.h; sourceTree = "<group>"; };
+		CEC4E9BA7FF889FDC7D89A5E /* Security_SecItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecItem.h; sourceTree = "<group>"; };
+		CFE708F0F9BDE2245E431EE9 /* Foundation_NSUUID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUUID.h; sourceTree = "<group>"; };
+		D0820D1E6FF23B92CADCD099 /* CoreFoundation_CFAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFAttributedString.h; sourceTree = "<group>"; };
+		D0C2EC49161B02D1F0234AF1 /* Foundation_NSDateIntervalFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateIntervalFormatter.h; sourceTree = "<group>"; };
+		D122D281931E56EED7434D34 /* CoreFoundation_CFPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPreferences.h; sourceTree = "<group>"; };
+		D238941E95E79D40505EF1BE /* CoreFoundation_CFCGTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCGTypes.h; sourceTree = "<group>"; };
+		D2550F53330CFC0495185706 /* Foundation_NSMeasurementFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMeasurementFormatter.h; sourceTree = "<group>"; };
+		D288A85C207A81E69C895302 /* Foundation_NSMethodSignature.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMethodSignature.h; sourceTree = "<group>"; };
+		D3D8E35C24E980A71B9DE67B /* allprotos.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allprotos.h; sourceTree = "<group>"; };
+		D43C1943F0B0AAB2F07A2800 /* CoreFoundation_CFFileDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileDescriptor.h; sourceTree = "<group>"; };
+		D4626916C63C68FD9ECAC27F /* CoreFoundation_CFSocket.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSocket.h; sourceTree = "<group>"; };
+		D63D44FCFE2D144011573F81 /* Foundation_NSExpression.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExpression.h; sourceTree = "<group>"; };
+		D75C98BFBB05D52A035F3CE3 /* Foundation_NSFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFormatter.h; sourceTree = "<group>"; };
+		D7BB1CC5DB972AF9752B55D5 /* Foundation_NSNetServices.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNetServices.h; sourceTree = "<group>"; };
+		D94887D57DDFFB5BEC081EAB /* protocols */ = {isa = PBXFileReference; lastKnownFileType = text; path = protocols; sourceTree = "<group>"; };
+		D979F03084C46D4C2DBE8BA3 /* CoreFoundation_CFUserNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUserNotification.h; sourceTree = "<group>"; };
+		D9A6F0D1876EE1ECC9D94569 /* Security_SecImportExport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecImportExport.h; sourceTree = "<group>"; };
+		DBC7D4832E106FE85FA78B90 /* Foundation_NSFileCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileCoordinator.h; sourceTree = "<group>"; };
+		DC7D6F76FE2D96947195E62F /* Foundation_NSEnergyFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSEnergyFormatter.h; sourceTree = "<group>"; };
+		DCBCF0885B367A14262A31BA /* Foundation_NSHTTPCookieStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHTTPCookieStorage.h; sourceTree = "<group>"; };
+		DCC60938BA741585D5B83843 /* Foundation_NSPersonNameComponents.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPersonNameComponents.h; sourceTree = "<group>"; };
+		DE4704873E209917ED3768C8 /* Foundation_NSItemProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSItemProvider.h; sourceTree = "<group>"; };
+		DE95CD9BE92C3138C1D10DBC /* Foundation_NSProxy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProxy.h; sourceTree = "<group>"; };
+		DF2505DE3263CC54149D7CCD /* Foundation_NSXMLParser.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSXMLParser.h; sourceTree = "<group>"; };
+		E030139D1A88F3794564BE1B /* CoreFoundation_CFRunLoop.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFRunLoop.h; sourceTree = "<group>"; };
+		E0503436BF2CECC62F117FA2 /* Foundation_NSUbiquitousKeyValueStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUbiquitousKeyValueStore.h; sourceTree = "<group>"; };
+		E18B0672E067B18952E7DA7A /* Foundation_NSLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLocale.h; sourceTree = "<group>"; };
+		E2551E8E4A346F2D69A72F16 /* CoreFoundation_CFNumber.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumber.h; sourceTree = "<group>"; };
+		E4A8AB0BC0696C9A62F23D70 /* Foundation_NSUserDefaults.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUserDefaults.h; sourceTree = "<group>"; };
+		E4B70A232BAA43EBEC1697EB /* NFIDevice.gyp */ = {isa = PBXFileReference; explicitFileType = sourcecode; path = NFIDevice.gyp; sourceTree = "<group>"; };
+		E59AAD49CF7FB5814E80AC09 /* Foundation_NSNumberFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNumberFormatter.h; sourceTree = "<group>"; };
+		E6362B96D45B212FEDC937DE /* Foundation_NSTextCheckingResult.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTextCheckingResult.h; sourceTree = "<group>"; };
+		E7171F6E1E44E1549C61BDBD /* allincludes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allincludes.h; sourceTree = "<group>"; };
+		E83BE0544A922FF90CBC6439 /* Foundation_NSOperation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOperation.h; sourceTree = "<group>"; };
+		EAE5769727C3DE78C441495B /* Foundation_NSCalendar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCalendar.h; sourceTree = "<group>"; };
+		ED195B0E26581E4056DC1120 /* CallbackSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CallbackSupport.m; sourceTree = "<group>"; };
+		F14AF005A63FA251C2B84573 /* allheaders.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allheaders.h; sourceTree = "<group>"; };
+		F2F1C2BE0EC3F79DC0625286 /* Foundation_NSPropertyList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPropertyList.h; sourceTree = "<group>"; };
+		F3F62F541DCC1BBB0103ED81 /* Foundation_NSRegularExpression.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRegularExpression.h; sourceTree = "<group>"; };
+		F4BD103413DE14A2A4FF9473 /* CoreFoundation_CFStringTokenizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringTokenizer.h; sourceTree = "<group>"; };
+		F4CAECBD62B108D3D98472AB /* Foundation_NSPersonNameComponentsFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPersonNameComponentsFormatter.h; sourceTree = "<group>"; };
+		F704A577AF8E033C8BD65F17 /* NFISymbolsLoader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NFISymbolsLoader.m; sourceTree = "<group>"; };
+		F792717896B041FC173072AE /* Foundation_NSKeyValueCoding.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueCoding.h; sourceTree = "<group>"; };
+		F7ED368131F7A1DC41AEE32F /* NFISymbolsLoader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFISymbolsLoader.h; sourceTree = "<group>"; };
+		F8980D977A1A09C3D9103B37 /* CoreFoundation_CFFileSecurity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileSecurity.h; sourceTree = "<group>"; };
+		F9B2A34EC19A32B078B1FFEA /* Foundation_NSMapTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMapTable.h; sourceTree = "<group>"; };
+		FB20D331FB2616598ECD66AC /* Foundation_NSOrderedSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedSet.h; sourceTree = "<group>"; };
+		FB98F991E9825DF153B83689 /* CFNetwork_CFProxySupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFProxySupport.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		889F3D01629FBA3868708A1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A1EDC225BC4197AF22E6D84 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7B50C634DD505B03E2C256B /* NFIUtility.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B46C276DD85B0ED1C17C77E /* ../src/NFIUtility */ = {
+			isa = PBXGroup;
+			children = (
+				00332D41D163AA58D64A5AD6 /* CallbackSupport.h */,
+				ED195B0E26581E4056DC1120 /* CallbackSupport.m */,
+				0E9842BE6505547806A3F5C6 /* NFIUtility.h */,
+				A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */,
+				A761855A8FC3C6BADED07EEA /* PointerSupport.m */,
+			);
+			path = ../src/NFIUtility;
+			sourceTree = "<group>";
+		};
+		32D13263FA8FCE5CCD2C9AB5 /* Symbols/device */ = {
+			isa = PBXGroup;
+			children = (
+				0024529DD176961C92568D62 /* CFNetwork_CFFTPStream.h */,
+				1A671B176B2E1F4C3DF80DA8 /* CFNetwork_CFHTTPAuthentication.h */,
+				231892CBC72180BA185157F1 /* CFNetwork_CFHTTPMessage.h */,
+				19E7F059FF4D0676AA0FA832 /* CFNetwork_CFHTTPStream.h */,
+				539906FAF03E67614930E0A6 /* CFNetwork_CFHost.h */,
+				54ACA8A7B2B38C0079D071A7 /* CFNetwork_CFNetDiagnostics.h */,
+				663BD6A2D6CF4ED13DED59A3 /* CFNetwork_CFNetServices.h */,
+				847DD5B5D905007E3DA1C862 /* CFNetwork_CFNetworkErrors.h */,
+				FB98F991E9825DF153B83689 /* CFNetwork_CFProxySupport.h */,
+				368F327D42272ECE016E5480 /* CFNetwork_CFSocketStream.h */,
+				B22B8D3A0B5ED54C67AF090F /* CoreFoundation_CFArray.h */,
+				D0820D1E6FF23B92CADCD099 /* CoreFoundation_CFAttributedString.h */,
+				867C08AB671CAB21DE6CD9BA /* CoreFoundation_CFBag.h */,
+				05A9EB2802CB5D31855A7CA6 /* CoreFoundation_CFBase.h */,
+				B95D47B73B054205C621F422 /* CoreFoundation_CFBinaryHeap.h */,
+				B6BEFEF2BDB888903F06DC9F /* CoreFoundation_CFBitVector.h */,
+				368D4009B2BC4A3DBEEC5BB6 /* CoreFoundation_CFBundle.h */,
+				8A9418833F3C35189A5A00DD /* CoreFoundation_CFByteOrder.h */,
+				D238941E95E79D40505EF1BE /* CoreFoundation_CFCGTypes.h */,
+				401C4493151B2373D744E507 /* CoreFoundation_CFCalendar.h */,
+				795A57F157E712DDB0CA8115 /* CoreFoundation_CFCharacterSet.h */,
+				B0BE1483AD6D79FD1A7823FB /* CoreFoundation_CFData.h */,
+				0CC67037863DECD4B1ECA821 /* CoreFoundation_CFDate.h */,
+				9C5A49D6909011A29E81AA95 /* CoreFoundation_CFDateFormatter.h */,
+				BAD478F6961C72916A9F3942 /* CoreFoundation_CFDictionary.h */,
+				C9CCFA5D646F098D746C99EC /* CoreFoundation_CFError.h */,
+				D43C1943F0B0AAB2F07A2800 /* CoreFoundation_CFFileDescriptor.h */,
+				F8980D977A1A09C3D9103B37 /* CoreFoundation_CFFileSecurity.h */,
+				520B8DE7019F01962ED44F7B /* CoreFoundation_CFLocale.h */,
+				0962D2E8132761E59843F9CF /* CoreFoundation_CFMachPort.h */,
+				449B1BE73505275D680BB1AD /* CoreFoundation_CFMessagePort.h */,
+				7DB60FCABBAA7482318A3B6E /* CoreFoundation_CFNotificationCenter.h */,
+				E2551E8E4A346F2D69A72F16 /* CoreFoundation_CFNumber.h */,
+				98728F52AEBAA8ABD1560907 /* CoreFoundation_CFNumberFormatter.h */,
+				A44D802F2DFB22D3CD1ED289 /* CoreFoundation_CFPlugIn.h */,
+				D122D281931E56EED7434D34 /* CoreFoundation_CFPreferences.h */,
+				C42F6CFF3043E5B2436882FB /* CoreFoundation_CFPropertyList.h */,
+				E030139D1A88F3794564BE1B /* CoreFoundation_CFRunLoop.h */,
+				B512C0D8F62C265A07EF5F4E /* CoreFoundation_CFSet.h */,
+				D4626916C63C68FD9ECAC27F /* CoreFoundation_CFSocket.h */,
+				A609AAA7A08470B9C93D4BD5 /* CoreFoundation_CFStream.h */,
+				780E3CB1CE03C3B338E57021 /* CoreFoundation_CFString.h */,
+				157CF34533633DA5D7428C73 /* CoreFoundation_CFStringEncodingExt.h */,
+				F4BD103413DE14A2A4FF9473 /* CoreFoundation_CFStringTokenizer.h */,
+				7EF660352B64C3339F77F978 /* CoreFoundation_CFTimeZone.h */,
+				B0ACB341EDACC3D3F1F4DA41 /* CoreFoundation_CFTree.h */,
+				AE2A9BDD684A4619BE581BD8 /* CoreFoundation_CFURL.h */,
+				1E184B1536059CFC89C77329 /* CoreFoundation_CFURLAccess.h */,
+				4807F8368D8EBD720E300382 /* CoreFoundation_CFURLEnumerator.h */,
+				30AD9188ECF413D3E9C1DF92 /* CoreFoundation_CFUUID.h */,
+				D979F03084C46D4C2DBE8BA3 /* CoreFoundation_CFUserNotification.h */,
+				BB38E533DC193FF65F0B0539 /* CoreFoundation_CFUtilities.h */,
+				28373DBEFFED9801E91F61E6 /* Foundation_FoundationErrors.h */,
+				2945D00307731B68C2355D17 /* Foundation_NSArray.h */,
+				77488600783D416B107F3465 /* Foundation_NSAttributedString.h */,
+				3F251596D53A3AB6AB0452AA /* Foundation_NSAutoreleasePool.h */,
+				CB744087BD8FC2CA8EDE74DD /* Foundation_NSBundle.h */,
+				3A00080CDE01430D6F623E69 /* Foundation_NSByteCountFormatter.h */,
+				7A7DCC21624B60AFF38A3861 /* Foundation_NSByteOrder.h */,
+				74A34997B2EE7F4B1F04D75D /* Foundation_NSCache.h */,
+				EAE5769727C3DE78C441495B /* Foundation_NSCalendar.h */,
+				CDB9C139A29F9ABA47ED9392 /* Foundation_NSCharacterSet.h */,
+				634171FFF06A717AFDFA9CE6 /* Foundation_NSCoder.h */,
+				58FE40B40BAB4C9284FF09FF /* Foundation_NSComparisonPredicate.h */,
+				7F2DEDDAE52A737D9110F4E4 /* Foundation_NSCompoundPredicate.h */,
+				90BB7FA842DE96C858AF16E0 /* Foundation_NSData.h */,
+				54F2C3A04ABB93AC75F214A2 /* Foundation_NSDate.h */,
+				610E78B0BAE770EBFC4B3D72 /* Foundation_NSDateComponentsFormatter.h */,
+				3D3D66170C86D8C6760E8C46 /* Foundation_NSDateFormatter.h */,
+				B21FD6FA01A1EEDE6DCD5A21 /* Foundation_NSDateInterval.h */,
+				D0C2EC49161B02D1F0234AF1 /* Foundation_NSDateIntervalFormatter.h */,
+				5F7C1033762E1E9A2E94116C /* Foundation_NSDecimal.h */,
+				9AF5685AC47D6ACB1AE3E450 /* Foundation_NSDecimalNumber.h */,
+				17E3F8E264B71E0020610598 /* Foundation_NSDictionary.h */,
+				DC7D6F76FE2D96947195E62F /* Foundation_NSEnergyFormatter.h */,
+				B75C588C4C804E0A473638FA /* Foundation_NSEnumerator.h */,
+				C046A997825AE14C9EEDB079 /* Foundation_NSError.h */,
+				8E3F0F9142CBF9895FB3744C /* Foundation_NSException.h */,
+				D63D44FCFE2D144011573F81 /* Foundation_NSExpression.h */,
+				888F5375804A54BAD366C122 /* Foundation_NSExtensionContext.h */,
+				7B774EF4BDF94E401DE20BC9 /* Foundation_NSExtensionItem.h */,
+				578263356E450962E9FA0DD7 /* Foundation_NSExtensionRequestHandling.h */,
+				DBC7D4832E106FE85FA78B90 /* Foundation_NSFileCoordinator.h */,
+				C67376072F3263BA8BCD8515 /* Foundation_NSFileHandle.h */,
+				81575DDCD9110E56DB141F52 /* Foundation_NSFileManager.h */,
+				607585DDEEA8564093B3F2A3 /* Foundation_NSFilePresenter.h */,
+				5E6A03E1607D1A749C3CD829 /* Foundation_NSFileVersion.h */,
+				3F2A68AB53C5048C7557192C /* Foundation_NSFileWrapper.h */,
+				D75C98BFBB05D52A035F3CE3 /* Foundation_NSFormatter.h */,
+				AEBEA8DCF8939115133813B5 /* Foundation_NSHTTPCookie.h */,
+				DCBCF0885B367A14262A31BA /* Foundation_NSHTTPCookieStorage.h */,
+				3AE11F0EC3C7C7976647F72B /* Foundation_NSHashTable.h */,
+				0A3A1772DF9995BC1C0FADA1 /* Foundation_NSISO8601DateFormatter.h */,
+				8CB358830B59B4679B285321 /* Foundation_NSIndexPath.h */,
+				65063F71FE5031D474E966CC /* Foundation_NSIndexSet.h */,
+				78E596517B486E499C941F41 /* Foundation_NSInflectionRule.h */,
+				CB64465A08232C521542AAA4 /* Foundation_NSInvocation.h */,
+				DE4704873E209917ED3768C8 /* Foundation_NSItemProvider.h */,
+				B69B424971B80ADE91F3898A /* Foundation_NSJSONSerialization.h */,
+				F792717896B041FC173072AE /* Foundation_NSKeyValueCoding.h */,
+				3E922C75B19FEC33E846CB8D /* Foundation_NSKeyValueObserving.h */,
+				74DFE8A8C06E69AAFD78E02E /* Foundation_NSKeyValueSharedObservers.h */,
+				6E3E54C97DD0706274957470 /* Foundation_NSKeyedArchiver.h */,
+				9DB1697FB63D5C8F6E854FCD /* Foundation_NSLengthFormatter.h */,
+				066378E50DF963849B82E6F8 /* Foundation_NSLinguisticTagger.h */,
+				7BB5A0B243175B73F019E6EB /* Foundation_NSListFormatter.h */,
+				E18B0672E067B18952E7DA7A /* Foundation_NSLocale.h */,
+				1906D997B661B8D8DBCAE3F6 /* Foundation_NSLocalizedNumberFormatRule.h */,
+				88CF120141BCDA1E64C9D2B9 /* Foundation_NSLock.h */,
+				F9B2A34EC19A32B078B1FFEA /* Foundation_NSMapTable.h */,
+				4F6A00895D9C2B5003B12D3B /* Foundation_NSMassFormatter.h */,
+				50FE5539ABA991203DE200A1 /* Foundation_NSMeasurement.h */,
+				D2550F53330CFC0495185706 /* Foundation_NSMeasurementFormatter.h */,
+				077576C46F37A1915B0BC6A5 /* Foundation_NSMetadata.h */,
+				0FB5B3A7E0560D4284456068 /* Foundation_NSMetadataAttributes.h */,
+				D288A85C207A81E69C895302 /* Foundation_NSMethodSignature.h */,
+				53B06F05693CB9005EC6190D /* Foundation_NSMorphology.h */,
+				D7BB1CC5DB972AF9752B55D5 /* Foundation_NSNetServices.h */,
+				8020B8B7899E767F3B175E19 /* Foundation_NSNotification.h */,
+				C4DB89CEFEEAD02372F12D62 /* Foundation_NSNotificationQueue.h */,
+				A004A8FA67D1FA1001E0FBFD /* Foundation_NSNull.h */,
+				E59AAD49CF7FB5814E80AC09 /* Foundation_NSNumberFormatter.h */,
+				013F649F4B078468038AF317 /* Foundation_NSObjCRuntime.h */,
+				9CDBE8F29FF1E56F27FDCC80 /* Foundation_NSObject.h */,
+				E83BE0544A922FF90CBC6439 /* Foundation_NSOperation.h */,
+				93D66017859AE7167ED5DE87 /* Foundation_NSOrderedCollectionChange.h */,
+				72D7569A40038A14D4737953 /* Foundation_NSOrderedCollectionDifference.h */,
+				FB20D331FB2616598ECD66AC /* Foundation_NSOrderedSet.h */,
+				7B227CF776DBB8EEEA0BBC36 /* Foundation_NSOrthography.h */,
+				927486CE8AF1D4660D9EE44B /* Foundation_NSPathUtilities.h */,
+				DCC60938BA741585D5B83843 /* Foundation_NSPersonNameComponents.h */,
+				F4CAECBD62B108D3D98472AB /* Foundation_NSPersonNameComponentsFormatter.h */,
+				98911362A62874F84175F6FB /* Foundation_NSPointerArray.h */,
+				6AD435F70C481E01240DEDC0 /* Foundation_NSPointerFunctions.h */,
+				5F3691D0286A3CBE122BBCB0 /* Foundation_NSPort.h */,
+				A968D8297663B81D79278306 /* Foundation_NSPredicate.h */,
+				715E0C0B886FA5545BDA5DBD /* Foundation_NSProcessInfo.h */,
+				907DC3471D970938B29B9EC6 /* Foundation_NSProgress.h */,
+				F2F1C2BE0EC3F79DC0625286 /* Foundation_NSPropertyList.h */,
+				DE95CD9BE92C3138C1D10DBC /* Foundation_NSProxy.h */,
+				737EB0B87D2B90B264499EA5 /* Foundation_NSRange.h */,
+				F3F62F541DCC1BBB0103ED81 /* Foundation_NSRegularExpression.h */,
+				3BE3650F41AF95BF938733BA /* Foundation_NSRelativeDateTimeFormatter.h */,
+				32CE28BF7357F889438BDF33 /* Foundation_NSRunLoop.h */,
+				0D5CCD91929D9EEC2666E309 /* Foundation_NSScanner.h */,
+				2844C3484F4981418005D0D3 /* Foundation_NSSet.h */,
+				4DB27AD29BC0F8EDCDC9E73B /* Foundation_NSSortDescriptor.h */,
+				90614FFAC3CF0FF6B98EA6B5 /* Foundation_NSStream.h */,
+				8B76E8C2DF3B11081D0B6D45 /* Foundation_NSString.h */,
+				8048E2163EAB0D6C8E386335 /* Foundation_NSTermOfAddress.h */,
+				E6362B96D45B212FEDC937DE /* Foundation_NSTextCheckingResult.h */,
+				0B1BF4BBC27797A194D8776F /* Foundation_NSThread.h */,
+				1A19F5D13CC00656DE51DFE7 /* Foundation_NSTimeZone.h */,
+				B6102085CB6C8BB2667E2061 /* Foundation_NSTimer.h */,
+				28FA708AFCEB67E85BE29DCA /* Foundation_NSURL.h */,
+				61C0F8A80EFB9E55DAC43F6C /* Foundation_NSURLAuthenticationChallenge.h */,
+				9A583225B9FD857E746DF05B /* Foundation_NSURLCache.h */,
+				8802454822D1713172A951C9 /* Foundation_NSURLConnection.h */,
+				CCAD050C54E89EB24AF83D5D /* Foundation_NSURLCredential.h */,
+				97A42FF72D0EAADBC109ADCF /* Foundation_NSURLCredentialStorage.h */,
+				8CC5E27D31D452813E6A1A97 /* Foundation_NSURLError.h */,
+				BE65755ABE0A69EA87EBB1D5 /* Foundation_NSURLProtectionSpace.h */,
+				6797069AC86A9F9F2C09B0D2 /* Foundation_NSURLProtocol.h */,
+				24A02866CEDBD0FA2DDC234F /* Foundation_NSURLRequest.h */,
+				7B5912F7690B8DC04504203C /* Foundation_NSURLResponse.h */,
+				A9D261B970D432824043D12C /* Foundation_NSURLSession.h */,
+				CFE708F0F9BDE2245E431EE9 /* Foundation_NSUUID.h */,
+				E0503436BF2CECC62F117FA2 /* Foundation_NSUbiquitousKeyValueStore.h */,
+				42ED2AB0E842D705020DE110 /* Foundation_NSUndoManager.h */,
+				39A1891FC9CD7930843B14EA /* Foundation_NSUnit.h */,
+				B12C7F81747FB09192998D0A /* Foundation_NSUserActivity.h */,
+				E4A8AB0BC0696C9A62F23D70 /* Foundation_NSUserDefaults.h */,
+				9C20F955CC153B50E13D7BCB /* Foundation_NSValue.h */,
+				38CA49093E71868DF876B0FA /* Foundation_NSValueTransformer.h */,
+				DF2505DE3263CC54149D7CCD /* Foundation_NSXMLParser.h */,
+				940C37D7DBDEB7CF27F6F644 /* Foundation_NSXPCConnection.h */,
+				11AD7CAE78733D929C597361 /* Foundation_NSZone.h */,
+				22F1BFBC14F2F81F67504C6C /* NFISymbols.h */,
+				F7ED368131F7A1DC41AEE32F /* NFISymbolsLoader.h */,
+				F704A577AF8E033C8BD65F17 /* NFISymbolsLoader.m */,
+				092B0E3809B76C2A9D7CF4BC /* Security_CipherSuite.h */,
+				0ED11815FC8DB7C080FECDEE /* Security_SecAccessControl.h */,
+				96D836C7D5551F9AE6F81B8F /* Security_SecBase.h */,
+				251EA100DF10BF332BC29790 /* Security_SecCertificate.h */,
+				CA888401FF92CED4098D65C3 /* Security_SecIdentity.h */,
+				D9A6F0D1876EE1ECC9D94569 /* Security_SecImportExport.h */,
+				CEC4E9BA7FF889FDC7D89A5E /* Security_SecItem.h */,
+				70CB0A10D6E62BE12A4CA73F /* Security_SecKey.h */,
+				568FB8719B814480E7E743B9 /* Security_SecPolicy.h */,
+				86340D9FEFD9E02AFC754BA6 /* Security_SecProtocolMetadata.h */,
+				833B5C573E5C59162F2D5446 /* Security_SecProtocolObject.h */,
+				3514E0455106668E196A3383 /* Security_SecProtocolOptions.h */,
+				3C75C978ADF6E3DDB2AC6FA9 /* Security_SecProtocolTypes.h */,
+				CB572116FF484C6E5F4AC203 /* Security_SecRandom.h */,
+				6D27555E742B81B319E5E9F0 /* Security_SecSharedCredential.h */,
+				7446113D1F719FA97D97D8C8 /* Security_SecTrust.h */,
+				04565C935D0DF79288E62BB6 /* Security_SecureTransport.h */,
+				52E53E5B3355020F5A9C2A13 /* Symbols_NSSymbolEffect.h */,
+				4735B93715FADFB37D1345FD /* Symbols_NSSymbolEffect.m */,
+				F14AF005A63FA251C2B84573 /* allheaders.h */,
+				E7171F6E1E44E1549C61BDBD /* allincludes.h */,
+				D3D8E35C24E980A71B9DE67B /* allprotos.h */,
+				8E0EAB5E2206C3237BA5C32D /* classes */,
+				285129A76E4FB5BC6F0FDFDF /* parts */,
+				107B0C18F9E70AA59E1DC442 /* parts_sa */,
+				CDB9847D0050C5A263ED3847 /* parts_sr */,
+				D94887D57DDFFB5BEC081EAB /* protocols */,
+			);
+			path = Symbols/device;
+			sourceTree = "<group>";
+		};
+		3B364F5F39DD873E04E8C788 = {
+			isa = PBXGroup;
+			children = (
+				ECFA3A4D21B0CE45A1798E3B /* Source */,
+				45286DF57F17F70A92DA0F60 /* Products */,
+				420E4108158F6B50F0058685 /* Build */,
+			);
+			sourceTree = "<group>";
+		};
+		420E4108158F6B50F0058685 /* Build */ = {
+			isa = PBXGroup;
+			children = (
+				E4B70A232BAA43EBEC1697EB /* NFIDevice.gyp */,
+			);
+			name = Build;
+			sourceTree = "<group>";
+		};
+		45286DF57F17F70A92DA0F60 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CCEF422C6EF086D09899952 /* NFIUtility.framework */,
+				B63FCEF755A69D2774899951 /* NFISymbols.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ECFA3A4D21B0CE45A1798E3B /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				0B46C276DD85B0ED1C17C77E /* ../src/NFIUtility */,
+				32D13263FA8FCE5CCD2C9AB5 /* Symbols/device */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		C52D12E32FBB930D532067CF /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFA32CAC98B016196DFAC7D2 /* NFISymbolsLoader.h in Headers */,
+				EF4649A49B76848B04415551 /* NFISymbols.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1F7D03F0B387FF39A730411 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A035784A2B858CDC556AC5B /* CallbackSupport.h in Headers */,
+				24D0941F284B7766EE048A50 /* NFIUtility.h in Headers */,
+				F5AC4974FFF276B0A0BE2C61 /* PointerSupport.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		56C4F28FA1FE21AFC230645C /* NFISymbols */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 26B79E68B21B57F98E4E6943 /* Build configuration list for PBXNativeTarget "NFISymbols" */;
+			buildPhases = (
+				C52D12E32FBB930D532067CF /* Headers */,
+				9A3F2375DD9EBA7C4C2004D0 /* Sources */,
+				9A1EDC225BC4197AF22E6D84 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				58F223FD8083A1DCA5A997F8 /* PBXTargetDependency */,
+			);
+			name = NFISymbols;
+			productName = NFISymbols;
+			productReference = B63FCEF755A69D2774899951 /* NFISymbols.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		CE806A700A0157FA9952D415 /* NFIUtility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD6A72A4307AB7D23D3F5691 /* Build configuration list for PBXNativeTarget "NFIUtility" */;
+			buildPhases = (
+				F1F7D03F0B387FF39A730411 /* Headers */,
+				FA333A036DFC20DE9F5D03ED /* Sources */,
+				889F3D01629FBA3868708A1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NFIUtility;
+			productName = NFIUtility;
+			productReference = 1CCEF422C6EF086D09899952 /* NFIUtility.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C8BCA38932B16ACDBB00B655 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = 26E19333D590B828614467CB /* Build configuration list for PBXProject "NFIDevice" */;
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 1;
+			mainGroup = 3B364F5F39DD873E04E8C788;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BFE125855F5E3D4B09923B95 /* All */,
+				CE806A700A0157FA9952D415 /* NFIUtility */,
+				56C4F28FA1FE21AFC230645C /* NFISymbols */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9A3F2375DD9EBA7C4C2004D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD77227D0EACAE20A90A521D /* NFISymbolsLoader.m in Sources */,
+				C2BA07FD679F34CA9F63FA3F /* Symbols_NSSymbolEffect.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA333A036DFC20DE9F5D03ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B891BFC6B1024F9FC75C46C9 /* CallbackSupport.m in Sources */,
+				9A04D966E00009ABB56ABE00 /* PointerSupport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		101CE1A7E66D7F95FF8B8E8F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 56C4F28FA1FE21AFC230645C /* NFISymbols */;
+			targetProxy = A9BC0A8C18D1EAA750A64122 /* PBXContainerItemProxy */;
+		};
+		58F223FD8083A1DCA5A997F8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE806A700A0157FA9952D415 /* NFIUtility */;
+			targetProxy = DF5818BE7D3E3D0EFC09CBA2 /* PBXContainerItemProxy */;
+		};
+		7E13621736B1C8ADDAF10706 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE806A700A0157FA9952D415 /* NFIUtility */;
+			targetProxy = 9517C95CDC073A97B506E0E9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0EE5382F11CAF34225D577C3 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = Symbols/Info.plist;
+				OTHER_LDFLAGS = (
+					"-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork",
+					"-weak_framework Symbols",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFISymbols;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+		33C0C418E4CF2EE83BB75CEE /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INTERMEDIATE_DIR = "$(PROJECT_DERIVED_FILE_DIR)/$(CONFIGURATION)";
+				SHARED_INTERMEDIATE_DIR = "$(SYMROOT)/DerivedSources/$(CONFIGURATION)";
+			};
+			name = Default;
+		};
+		555A98CBC0536E3EF96C0524 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = ../src/NFIUtility/Info.plist;
+				OTHER_LDFLAGS = "-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFIUtility;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+		BAB0CC95DF8F6A3106F36518 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = All;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		26B79E68B21B57F98E4E6943 /* Build configuration list for PBXNativeTarget "NFISymbols" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0EE5382F11CAF34225D577C3 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		26E19333D590B828614467CB /* Build configuration list for PBXProject "NFIDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33C0C418E4CF2EE83BB75CEE /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		C1E33EE0CE69CE2A1E7BF85A /* Build configuration list for PBXAggregateTarget "All" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BAB0CC95DF8F6A3106F36518 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		FD6A72A4307AB7D23D3F5691 /* Build configuration list for PBXNativeTarget "NFIUtility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				555A98CBC0536E3EF96C0524 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C8BCA38932B16ACDBB00B655 /* Project object */;
+}

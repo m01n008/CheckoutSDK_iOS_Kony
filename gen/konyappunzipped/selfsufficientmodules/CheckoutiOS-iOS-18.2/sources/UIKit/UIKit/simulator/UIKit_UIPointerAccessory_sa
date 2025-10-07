@@ -1,0 +1,5 @@
+if (strcmp(type, @encode(UIPointerAccessoryPosition)) == 0) {
+		UIPointerAccessoryPosition argument;
+		[invocation getArgument: &argument atIndex: index];
+		return [JSValue valueWithUIPointerAccessoryPosition: argument inContext: context];
+	}

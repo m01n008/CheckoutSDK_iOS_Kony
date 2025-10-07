@@ -1,0 +1,1793 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		BFE125855F5E3D4B09923B95 /* All */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = C1E33EE0CE69CE2A1E7BF85A /* Build configuration list for PBXAggregateTarget "All" */;
+			buildPhases = (
+			);
+			dependencies = (
+				7E13621736B1C8ADDAF10706 /* PBXTargetDependency */,
+				BD62A10C5C0B732986F23577 /* PBXTargetDependency */,
+			);
+			name = All;
+			productName = All;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0DE2283C4439D1F20090AA55 /* NFIUtility.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E9842BE6505547806A3F5C6 /* NFIUtility.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0F420D8C6DFE1C998DC3C01E /* CallbackSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = ED195B0E26581E4056DC1120 /* CallbackSupport.m */; };
+		2F6790314D335FE598F493AE /* NFICheckoutiOSComponents.h in Headers */ = {isa = PBXBuildFile; fileRef = F6280EF12B447C043D0C394D /* NFICheckoutiOSComponents.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3BFBEECE1A434FBB937AFB44 /* PointerSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = A761855A8FC3C6BADED07EEA /* PointerSupport.m */; };
+		40BA349449DE95707ED52BE9 /* NFIUtility.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1CCEF422C6EF086D09899952 /* NFIUtility.framework */; };
+		6388C32064864475BECD5624 /* CheckoutiOSComponents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAFA84F7F83AD4C088B6F6C1 /* CheckoutiOSComponents.framework */; };
+		6BF5DDCE21EFD7D178191210 /* CheckoutiOSComponents_CheckoutiOSComponents.m in Sources */ = {isa = PBXBuildFile; fileRef = EF7D5F8020035E6F55C21344 /* CheckoutiOSComponents_CheckoutiOSComponents.m */; };
+		85211CB23CA101E15F9FA26A /* CheckoutiOSComponents_CKOBridgeFacade.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C6815C4ECC857A34893F47D /* CheckoutiOSComponents_CKOBridgeFacade.m */; };
+		C8843D6774FF160A97E8A9DF /* NFICheckoutiOSComponentsLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = 529AD8309EC059ECDFFA5403 /* NFICheckoutiOSComponentsLoader.m */; };
+		D8AC7DDCBEE9A3FC89A8803D /* PointerSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E97D6B1D64DABB453964FFBF /* NFICheckoutiOSComponentsLoader.h in Headers */ = {isa = PBXBuildFile; fileRef = 4683ABC36706A810D43A1A1A /* NFICheckoutiOSComponentsLoader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9D9B9D2E66F8B88CDA6EC02 /* CallbackSupport.h in Headers */ = {isa = PBXBuildFile; fileRef = 00332D41D163AA58D64A5AD6 /* CallbackSupport.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0F342A44B35E078D47D847AD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 88860AB5F62AF1D84A62E99E;
+			remoteInfo = NFICheckoutiOSComponents;
+		};
+		232679AAE5950E577AB99B14 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE806A700A0157FA9952D415;
+			remoteInfo = NFIUtility;
+		};
+		9517C95CDC073A97B506E0E9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C8BCA38932B16ACDBB00B655 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CE806A700A0157FA9952D415;
+			remoteInfo = NFIUtility;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		001C9537495DC24945D45EF0 /* UIKit_UIToolbarAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIToolbarAppearance.h; sourceTree = "<group>"; };
+		00332D41D163AA58D64A5AD6 /* CallbackSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CallbackSupport.h; sourceTree = "<group>"; };
+		00BEF80F48B90EB517CF340A /* UIKit_UIActivityViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityViewController.h; sourceTree = "<group>"; };
+		00C00A0F27554BBE9A7D71B5 /* Foundation_NSEnergyFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSEnergyFormatter.h; sourceTree = "<group>"; };
+		014E0B082B8ED7A559C18B1F /* UIKit_UIViewAnimating.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewAnimating.h; sourceTree = "<group>"; };
+		0170C7493EE11A8C39EBF0CD /* UIKit_UIFocusDebugger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusDebugger.h; sourceTree = "<group>"; };
+		017C63558F78D93BC4459FF8 /* UIKit_UIFocusAnimationCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusAnimationCoordinator.h; sourceTree = "<group>"; };
+		0182F568587DAFDFB494CD82 /* CoreImage_CIFilterConstructor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIFilterConstructor.h; sourceTree = "<group>"; };
+		0298EA353305B3E3EE1615BD /* UIKit_UITextSelectionDisplayInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextSelectionDisplayInteraction.h; sourceTree = "<group>"; };
+		02CF474C8440F687A18643AB /* NFICheckoutiOSComponents.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFICheckoutiOSComponents.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		03438E1752E5EB60CF9B28AA /* OpenGLES_EAGLDrawable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenGLES_EAGLDrawable.h; sourceTree = "<group>"; };
+		038FF850DB024F70D9978190 /* UIKit_UIPreviewParameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPreviewParameters.h; sourceTree = "<group>"; };
+		048FD428E11940B5B0E20BD8 /* UIKit_UIGraphicsImageRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGraphicsImageRenderer.h; sourceTree = "<group>"; };
+		04ED7F7E7C45E0392372FC71 /* UIKit_UIAccessibilityCustomAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityCustomAction.h; sourceTree = "<group>"; };
+		04F27497B54F89C2A8B4A9CE /* Foundation_NSException.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSException.h; sourceTree = "<group>"; };
+		053E26C1F69DEDEA6AD50949 /* UIKit_UIKeyCommand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIKeyCommand.h; sourceTree = "<group>"; };
+		05F0059516E098C90A7808B0 /* UIKit_UIPageControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPageControl.h; sourceTree = "<group>"; };
+		06093460AD9A1C271F0F6881 /* CoreVideo_CVPixelBufferPool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVPixelBufferPool.h; sourceTree = "<group>"; };
+		06555F79FDED5B165FDF366F /* CoreGraphics_CGPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPath.h; sourceTree = "<group>"; };
+		06BF2DD4F10BD5056CBC7C71 /* UIKit_UIDynamicAnimator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDynamicAnimator.h; sourceTree = "<group>"; };
+		080A48FA65D88C82215216CE /* CoreImage_CIContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIContext.h; sourceTree = "<group>"; };
+		086F15B29DF7A6B03AF92A74 /* CoreImage_CIFilterShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIFilterShape.h; sourceTree = "<group>"; };
+		08B95C35AD98FD32F9EB7FE5 /* Foundation_NSProxy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProxy.h; sourceTree = "<group>"; };
+		08C580282A918643BB795CD1 /* UIKit_UISearchContainerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchContainerViewController.h; sourceTree = "<group>"; };
+		0938C3543AB94914591437AD /* UIKit_UITraitCollection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITraitCollection.h; sourceTree = "<group>"; };
+		09BD8577520F4AAADE181C9A /* Foundation_NSPort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPort.h; sourceTree = "<group>"; };
+		09C7C184186699D6ED9AAA31 /* UIKit_UIDynamicBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDynamicBehavior.h; sourceTree = "<group>"; };
+		0A236AD6A684D864EE6BEEAF /* UIKit_UIReferenceLibraryViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIReferenceLibraryViewController.h; sourceTree = "<group>"; };
+		0A456917FAF23A1CC7DC2BCE /* CoreFoundation_CFBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBundle.h; sourceTree = "<group>"; };
+		0A5751C94C33E8FBF854B923 /* UIKit_UITextFormattingViewControllerFormattingStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewControllerFormattingStyle.h; sourceTree = "<group>"; };
+		0A7436D049BC34031A3D1DAF /* Foundation_NSValueTransformer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSValueTransformer.h; sourceTree = "<group>"; };
+		0A82BC0EB46639770A97A910 /* UIKit_UIConfigurationColorTransformer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIConfigurationColorTransformer.h; sourceTree = "<group>"; };
+		0AB767104A9B5A1B0CD931AC /* CoreGraphics_CGGeometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGGeometry.h; sourceTree = "<group>"; };
+		0AC56B1D8F3EE2C04BD94B01 /* UIKit_UIPointerLockState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPointerLockState.h; sourceTree = "<group>"; };
+		0AC8537F31582086B82F78E1 /* Foundation_NSPersonNameComponentsFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPersonNameComponentsFormatter.h; sourceTree = "<group>"; };
+		0AF86B625C247124F9AAB1CB /* CoreFoundation_CFBinaryHeap.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBinaryHeap.h; sourceTree = "<group>"; };
+		0B5A5A5A471392AA0DCA5D66 /* UIKit_UIMenuSystem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuSystem.h; sourceTree = "<group>"; };
+		0B5A5C9FA87459580057D410 /* Foundation_NSURLAuthenticationChallenge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLAuthenticationChallenge.h; sourceTree = "<group>"; };
+		0BC27D618BB1B49FE7FA10C1 /* CoreFoundation_CFUUID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUUID.h; sourceTree = "<group>"; };
+		0C6815C4ECC857A34893F47D /* CheckoutiOSComponents_CKOBridgeFacade.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CheckoutiOSComponents_CKOBridgeFacade.m; sourceTree = "<group>"; };
+		0C8763A77C9BB135CE5A15DD /* UIKit_UILocalNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILocalNotification.h; sourceTree = "<group>"; };
+		0C88FEDAB96073277FACBF95 /* UIKit_UIContentSizeCategory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentSizeCategory.h; sourceTree = "<group>"; };
+		0CC4F5F70453246F9A5C4E77 /* UIKit_UITextLoupeSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextLoupeSession.h; sourceTree = "<group>"; };
+		0CFC2BFCA8E8C80133AA7451 /* CFNetwork_CFNetworkErrors.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetworkErrors.h; sourceTree = "<group>"; };
+		0D0BF203F7C291FD3F78DF84 /* Foundation_NSNumberFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNumberFormatter.h; sourceTree = "<group>"; };
+		0D41170A2495FBCF523F1A7E /* Foundation_NSTimeZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTimeZone.h; sourceTree = "<group>"; };
+		0DC9AB7F4E5343BFDE453F03 /* UIKit_UIFeedbackGenerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFeedbackGenerator.h; sourceTree = "<group>"; };
+		0E00691E0E6DF98246A26D16 /* UIKit_UIEditMenuInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIEditMenuInteraction.h; sourceTree = "<group>"; };
+		0E01B093B03A4BFD58B16B06 /* UIKit_UIViewControllerTransitionCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewControllerTransitionCoordinator.h; sourceTree = "<group>"; };
+		0E270F6646D07F93F5D74A71 /* Foundation_NSObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSObject.h; sourceTree = "<group>"; };
+		0E888379067853201E754B2C /* UIKit_UICollectionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewController.h; sourceTree = "<group>"; };
+		0E8E5A8FCC439B61AAFF9B0A /* CoreText_CTParagraphStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreText_CTParagraphStyle.h; sourceTree = "<group>"; };
+		0E9842BE6505547806A3F5C6 /* NFIUtility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFIUtility.h; sourceTree = "<group>"; };
+		0EA4831FA4D6B50957CE21E7 /* QuartzCore_CATransform3D.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CATransform3D.h; sourceTree = "<group>"; };
+		0EC37AAF8A3268FD8D691464 /* UIKit_UICalendarView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarView.h; sourceTree = "<group>"; };
+		0F52B8DFDC485C048AEA9F82 /* Foundation_NSSortDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSSortDescriptor.h; sourceTree = "<group>"; };
+		0F76CAD9F75B4DB8B2591068 /* QuartzCore_CAGradientLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAGradientLayer.h; sourceTree = "<group>"; };
+		0F85E5B8424BFD4613BE68E6 /* CoreVideo_CVPixelFormatDescription.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVPixelFormatDescription.h; sourceTree = "<group>"; };
+		0FB53A5806634C5495A38E52 /* QuartzCore_CATextLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CATextLayer.h; sourceTree = "<group>"; };
+		0FC4F4424F21C63B7D92EC6A /* CoreGraphics_CGDataConsumer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGDataConsumer.h; sourceTree = "<group>"; };
+		0FECEB85DD21E1B6E3EAE73F /* UIKit_UIImpactFeedbackGenerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImpactFeedbackGenerator.h; sourceTree = "<group>"; };
+		10D84B3BAD27A597922FBA49 /* UIKit_UICellAccessory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICellAccessory.h; sourceTree = "<group>"; };
+		114227FA7AF784C2CD61A2E5 /* ImageIO_CGImageSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageIO_CGImageSource.h; sourceTree = "<group>"; };
+		117F4780EB813BDE07E7F945 /* CoreVideo_CVPixelBufferIOSurface.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVPixelBufferIOSurface.h; sourceTree = "<group>"; };
+		11DF7E5D65B71635CCC8AB3C /* UIKit_UIConfigurationState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIConfigurationState.h; sourceTree = "<group>"; };
+		12765205C816EC9E8A3D5545 /* UIKit_UIMenuController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuController.h; sourceTree = "<group>"; };
+		128037BCFEA911FD7FB6CF4A /* UIKit_UIGravityBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGravityBehavior.h; sourceTree = "<group>"; };
+		12B4733E23043B08D3E3E38C /* CoreVideo_CVBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVBase.h; sourceTree = "<group>"; };
+		12E6321C466E76BE05B3E79F /* UIKit_UIControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIControl.h; sourceTree = "<group>"; };
+		1300EEC4278A748470EC9D3E /* UIKit_UIPrintFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintFormatter.h; sourceTree = "<group>"; };
+		132B54827FB17011978369E0 /* UIKit_UIActivity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivity.h; sourceTree = "<group>"; };
+		143B68055FF201F372F580A3 /* UIKit_UITextFormattingViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewController.h; sourceTree = "<group>"; };
+		1466E57A49A00BF8A1F88701 /* UIKit_UIDragPreviewParameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDragPreviewParameters.h; sourceTree = "<group>"; };
+		1503D8068ED2C76B98CF6978 /* UIKit_UIUpdateLink.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIUpdateLink.h; sourceTree = "<group>"; };
+		1530732CC2C7AE3370174691 /* Foundation_NSDateComponentsFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateComponentsFormatter.h; sourceTree = "<group>"; };
+		15C308757860AD7107FCA9E3 /* Foundation_NSHashTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHashTable.h; sourceTree = "<group>"; };
+		160DA6E960EADA4140232A79 /* CoreFoundation_CFFileSecurity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileSecurity.h; sourceTree = "<group>"; };
+		17B07A395C8DCEBF0D92FA2B /* Foundation_NSURLError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLError.h; sourceTree = "<group>"; };
+		1802FE66AE8F291F90ABF7A8 /* UIKit_UISpringLoadedInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISpringLoadedInteraction.h; sourceTree = "<group>"; };
+		183A26AB5055045CDAF682FC /* UIKit_NSText.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSText.h; sourceTree = "<group>"; };
+		191083C62E54D19343A669BE /* Security_SecureTransport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecureTransport.h; sourceTree = "<group>"; };
+		1931E256887EB1B6DB60ABEA /* Foundation_NSPointerArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPointerArray.h; sourceTree = "<group>"; };
+		19751DA7E632530CFAD7EF63 /* UIKit_UISearchTab.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchTab.h; sourceTree = "<group>"; };
+		19C33C34CA9BA43676BAA282 /* Foundation_NSStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSStream.h; sourceTree = "<group>"; };
+		1A1C6E5222271AA828B72B34 /* UIKit_UITimingCurveProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITimingCurveProvider.h; sourceTree = "<group>"; };
+		1A69B3AFD47B607D939F7150 /* UIKit_UIPageViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPageViewController.h; sourceTree = "<group>"; };
+		1B61642F742849D0F9DFE2C7 /* Foundation_NSObjCRuntime.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSObjCRuntime.h; sourceTree = "<group>"; };
+		1B79C01EA13137FF7A0BC205 /* UIKit_UIVideoEditorController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIVideoEditorController.h; sourceTree = "<group>"; };
+		1C047ABF00EA6D90B14AEA8B /* UIKit_UIAccessibilityLocationDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityLocationDescriptor.h; sourceTree = "<group>"; };
+		1CCEF422C6EF086D09899952 /* NFIUtility.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NFIUtility.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CCF8437807E303ADAEC6376 /* UIKit_UITapGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITapGestureRecognizer.h; sourceTree = "<group>"; };
+		1D1386DAB681C1EBC0F90E01 /* UIKit_UITabBarAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabBarAppearance.h; sourceTree = "<group>"; };
+		1D1B4EFBAF9D41E76369C0FB /* UIKit_UITextInputContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextInputContext.h; sourceTree = "<group>"; };
+		1D3183A268ED3D9964B60D91 /* UIKit_UIGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGestureRecognizer.h; sourceTree = "<group>"; };
+		1D957AF4A48C5168EFBF6EAE /* Foundation_NSTimer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTimer.h; sourceTree = "<group>"; };
+		1E1462028CE2C8118DF5B061 /* CoreImage_CIKernel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIKernel.h; sourceTree = "<group>"; };
+		1E3193F91D917AFFC22D8B20 /* CoreFoundation_CFPlugIn.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPlugIn.h; sourceTree = "<group>"; };
+		1ECD02526DAEBDC9F025FB41 /* UIKit_NSTextViewportLayoutController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextViewportLayoutController.h; sourceTree = "<group>"; };
+		1EFFDE89116D0130BF8DB28B /* UIKit_UICanvasFeedbackGenerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICanvasFeedbackGenerator.h; sourceTree = "<group>"; };
+		1F0012926842CC1A585A949C /* Foundation_NSURLSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLSession.h; sourceTree = "<group>"; };
+		1F6DEC1651825E1008BC1262 /* CoreGraphics_CGDataProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGDataProvider.h; sourceTree = "<group>"; };
+		1F7631B212B5F6DEEEDB23BE /* UIKit_UIImageAsset.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImageAsset.h; sourceTree = "<group>"; };
+		20296636322CE51D98119B47 /* CoreFoundation_CFCharacterSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCharacterSet.h; sourceTree = "<group>"; };
+		20EDE5CE4740B3625279CD60 /* UIKit_UIDragInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDragInteraction.h; sourceTree = "<group>"; };
+		211DBC0F6FA22BDD39F9CF3A /* Foundation_NSFileWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileWrapper.h; sourceTree = "<group>"; };
+		22555DCA6190B8E45D789C4F /* Foundation_NSOperation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOperation.h; sourceTree = "<group>"; };
+		22EEAB3547BF0122F2A8341E /* UIKit_UIStandardTextCursorView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStandardTextCursorView.h; sourceTree = "<group>"; };
+		231FD116AFDB04A844B64C7F /* UIKit_UIWindowSceneActivationAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneActivationAction.h; sourceTree = "<group>"; };
+		233410AF7984264315C94DB7 /* UIKit_UIShadowProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIShadowProperties.h; sourceTree = "<group>"; };
+		23747878A88054EBF94E7B55 /* UIKit_UIListContentImageProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIListContentImageProperties.h; sourceTree = "<group>"; };
+		23DE31034D00192D62A88C4E /* UIKit_UITextSearching.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextSearching.h; sourceTree = "<group>"; };
+		2412B8DFAA471E36F2CA7EB8 /* UIKit_UIDragSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDragSession.h; sourceTree = "<group>"; };
+		24DBAE22FE302136533814FC /* Foundation_NSError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSError.h; sourceTree = "<group>"; };
+		252C638468C686A8B1A050A0 /* UIKit_UILayoutGuide.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILayoutGuide.h; sourceTree = "<group>"; };
+		253905D803F922E821134705 /* UIKit_UIPasteControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPasteControl.h; sourceTree = "<group>"; };
+		25D6FE4CACD1CDBB4D02E45A /* Foundation_NSMorphology.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMorphology.h; sourceTree = "<group>"; };
+		26B56FB61F69074C2DBB3676 /* UIKit_UINibLoading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINibLoading.h; sourceTree = "<group>"; };
+		26C1E8006C25719C4C03C134 /* Foundation_FoundationErrors.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_FoundationErrors.h; sourceTree = "<group>"; };
+		26C776FA8B79C8BEA79EB1CB /* UIKit_UICommand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICommand.h; sourceTree = "<group>"; };
+		26CD6F051B0C2D6811061761 /* UIKit_UITextFormattingViewControllerConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewControllerConfiguration.h; sourceTree = "<group>"; };
+		2711BDBAE8810587FBA11D63 /* UIKit_UIContentUnavailableImageProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableImageProperties.h; sourceTree = "<group>"; };
+		27469AB8F2134CBBE0B3E698 /* FileProvider_NSFileProviderItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileProvider_NSFileProviderItem.h; sourceTree = "<group>"; };
+		2793A65CEFE3174B117D2218 /* UIKit_UIActivityItemProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityItemProvider.h; sourceTree = "<group>"; };
+		2857E0CBA57E508358C8FBC9 /* Foundation_NSUserActivity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUserActivity.h; sourceTree = "<group>"; };
+		28DFCD982C37461A4B0D64A3 /* UIKit_UITimingParameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITimingParameters.h; sourceTree = "<group>"; };
+		29232C27D7025C4D34486105 /* UIKit_UIStepper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStepper.h; sourceTree = "<group>"; };
+		295AC1E8CE75DF86F7CC0426 /* UIKit_UIScreenshotService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScreenshotService.h; sourceTree = "<group>"; };
+		29FE4882C7A00FE20EFE3F7F /* UIKit_UICollectionView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionView.h; sourceTree = "<group>"; };
+		2A0F88F8F950C03C313F0D5D /* UIKit_UICalendarSelectionSingleDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarSelectionSingleDate.h; sourceTree = "<group>"; };
+		2A23DF66F3FDB097197CD52D /* UIKit_UISheetPresentationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISheetPresentationController.h; sourceTree = "<group>"; };
+		2A383803AD2F44F007A31F2C /* Foundation_NSPersonNameComponents.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPersonNameComponents.h; sourceTree = "<group>"; };
+		2A9E3DFAA04641AE4B796432 /* UIKit_UIManagedDocument.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIManagedDocument.h; sourceTree = "<group>"; };
+		2AC254E04CAA797BAFAFBF6E /* QuartzCore_CAEmitterCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAEmitterCell.h; sourceTree = "<group>"; };
+		2BBE0D6BB03AC98F43A81A23 /* UIKit_UITabBarControllerSidebar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabBarControllerSidebar.h; sourceTree = "<group>"; };
+		2BD50EE650529368CF36CEC6 /* UIKit_UIScreen.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScreen.h; sourceTree = "<group>"; };
+		2BD9B26CDD745F85BAD0B53E /* classes */ = {isa = PBXFileReference; lastKnownFileType = text; path = classes; sourceTree = "<group>"; };
+		2C165D0BA4AC37B2F7193785 /* UIKit_UIContextMenuConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContextMenuConfiguration.h; sourceTree = "<group>"; };
+		2C30394B373C2161AE690BAC /* UIKit_UISymbolEffectCompletion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISymbolEffectCompletion.h; sourceTree = "<group>"; };
+		2C42344C16D5A783CB1C9599 /* UIKit_NSShadow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSShadow.h; sourceTree = "<group>"; };
+		2C49C96D86D6FD71EB9349B7 /* UIKit_UIKeyConstants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIKeyConstants.h; sourceTree = "<group>"; };
+		2C51E607FC35951F72E8E4F2 /* UIKit_UIButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIButton.h; sourceTree = "<group>"; };
+		2D190E89C815C57CBA472516 /* CoreFoundation_CFStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStream.h; sourceTree = "<group>"; };
+		2E1091F8EF2CD50DB2842230 /* Foundation_NSMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMetadata.h; sourceTree = "<group>"; };
+		2E2BD68C2D2DE4C1EE519FA0 /* CoreFoundation_CFUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUtilities.h; sourceTree = "<group>"; };
+		2E4762BD960A72FE71B69AB6 /* Foundation_NSPointerFunctions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPointerFunctions.h; sourceTree = "<group>"; };
+		2EEB639C305FD408AB19EC2A /* Foundation_NSRelativeDateTimeFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRelativeDateTimeFormatter.h; sourceTree = "<group>"; };
+		2EF56F2EFFD1D39FB2983EF2 /* UIKit_UITextView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextView.h; sourceTree = "<group>"; };
+		2FE68E4E3D5C369C2EFD4D75 /* UIKit_UINavigationBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINavigationBar.h; sourceTree = "<group>"; };
+		30360BABED0FFB9985E094A7 /* UIKit_UINavigationBarAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINavigationBarAppearance.h; sourceTree = "<group>"; };
+		30367D440F11125B32DA317D /* UIKit_UIMenuLeaf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuLeaf.h; sourceTree = "<group>"; };
+		30505AFC9AD4FB4E6BE87D51 /* Security_SecImportExport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecImportExport.h; sourceTree = "<group>"; };
+		30682F02CA678296D6ADD758 /* UIKit_UIDocument.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocument.h; sourceTree = "<group>"; };
+		3085932BF6641841F073A6A7 /* CoreGraphics_CGPDFString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFString.h; sourceTree = "<group>"; };
+		30872DBB6A0850AD92605AD9 /* Foundation_NSRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRange.h; sourceTree = "<group>"; };
+		30C2EF5C217DA0D83BF32F78 /* parts_sr */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sr; sourceTree = "<group>"; };
+		3190559AB7351D0EB95553A6 /* UIKit_UIWindowScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowScene.h; sourceTree = "<group>"; };
+		31BF8D55A151889D476E174E /* UIKit_UIGraphicsRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGraphicsRenderer.h; sourceTree = "<group>"; };
+		31D9300AFC4192494AB1A12A /* UIKit_NSTextSelectionNavigation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextSelectionNavigation.h; sourceTree = "<group>"; };
+		31E50FB387610CDD0042259F /* UIKit_UIAccelerometer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccelerometer.h; sourceTree = "<group>"; };
+		3206B8D49B8A2CD255945BB5 /* Security_SecAccessControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecAccessControl.h; sourceTree = "<group>"; };
+		32C53C8BE4A338B4510E7035 /* UIKit_UIAccessibilityContentSizeCategoryImageAdjusting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityContentSizeCategoryImageAdjusting.h; sourceTree = "<group>"; };
+		33417307C1ECF222872C7BFA /* Foundation_NSProcessInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProcessInfo.h; sourceTree = "<group>"; };
+		3392FA35E433A52232417A78 /* Foundation_NSExtensionContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionContext.h; sourceTree = "<group>"; };
+		33F48A024959E7A760D7E507 /* UIKit_UITextDropping.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextDropping.h; sourceTree = "<group>"; };
+		346A725ED937E3BAFB303837 /* Foundation_NSDateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateFormatter.h; sourceTree = "<group>"; };
+		34F147B0FB6A4C1EBB541629 /* UIKit_UIStringDrawing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStringDrawing.h; sourceTree = "<group>"; };
+		3524D51113628B3EA36F532D /* Foundation_NSValue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSValue.h; sourceTree = "<group>"; };
+		35FE7FB4116B0D2DA805269C /* UIKit_UIWritingToolsCoordinatorAnimationParameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWritingToolsCoordinatorAnimationParameters.h; sourceTree = "<group>"; };
+		35FEB831B5B75C6182FF1905 /* UIKit_UIOpenURLContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIOpenURLContext.h; sourceTree = "<group>"; };
+		3627A17D085E848E70E0F3B1 /* UIKit_UIPanGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPanGestureRecognizer.h; sourceTree = "<group>"; };
+		3646CF02ABD7CB902E99F023 /* UIKit_UIRefreshControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIRefreshControl.h; sourceTree = "<group>"; };
+		364ED884A2664402D73C6F11 /* UIKit_UIFontDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFontDescriptor.h; sourceTree = "<group>"; };
+		370F82203788B9FA34CB2962 /* Security_SecTrust.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecTrust.h; sourceTree = "<group>"; };
+		37FD669EE70ECD1AE1D041BC /* CoreFoundation_CFMessagePort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMessagePort.h; sourceTree = "<group>"; };
+		38593D98ED4B90DF458773B3 /* UIKit_UIContentUnavailableConfigurationState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableConfigurationState.h; sourceTree = "<group>"; };
+		3892C258EE9B9E6773868DB9 /* CoreFoundation_CFStringTokenizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringTokenizer.h; sourceTree = "<group>"; };
+		389A44ADFD36DB0E53206C1F /* Security_SecSharedCredential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecSharedCredential.h; sourceTree = "<group>"; };
+		38D425C26F596D68A697A7DD /* CoreImage_CIRAWFilter_Deprecated.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIRAWFilter_Deprecated.h; sourceTree = "<group>"; };
+		393937386F11D8B98A638288 /* CoreText_CTRunDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreText_CTRunDelegate.h; sourceTree = "<group>"; };
+		394D61D5C4E258F21D3F60D1 /* UIKit_NSParagraphStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSParagraphStyle.h; sourceTree = "<group>"; };
+		3951640DCF95DD9E0BFE36DE /* CoreImage_CIImageAccumulator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIImageAccumulator.h; sourceTree = "<group>"; };
+		399821AFF9307E3DEBDF4953 /* Foundation_NSURLCredential.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCredential.h; sourceTree = "<group>"; };
+		39E88B88707A7787B02E832F /* CoreFoundation_CFDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDictionary.h; sourceTree = "<group>"; };
+		3A9672E49BEB11C9BAB67A3F /* Foundation_NSRegularExpression.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRegularExpression.h; sourceTree = "<group>"; };
+		3AB602131020F758A6F71FDD /* QuartzCore_CAReplicatorLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAReplicatorLayer.h; sourceTree = "<group>"; };
+		3B3F4410F25A557A808A014F /* UIKit_UIMenuBuilder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuBuilder.h; sourceTree = "<group>"; };
+		3B84603D570D0FF87ACF32CD /* Foundation_NSURLCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCache.h; sourceTree = "<group>"; };
+		3BA478D303A8748FCF1828DA /* UIKit_UIPress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPress.h; sourceTree = "<group>"; };
+		3BA6239ED0284E0D67530EC2 /* parts */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts; sourceTree = "<group>"; };
+		3C9D245FA4D7DAA7FF0B5D94 /* CoreFoundation_CFStringEncodingExt.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFStringEncodingExt.h; sourceTree = "<group>"; };
+		3CDDA52197BE6F8AA8967B73 /* UIKit_UIIndirectScribbleInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIIndirectScribbleInteraction.h; sourceTree = "<group>"; };
+		3D3674F9AE736A67FD640384 /* UIKit_UITextItemInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextItemInteraction.h; sourceTree = "<group>"; };
+		3D4534C2C5CE3BC8AA4326D6 /* UIKit_UIEvent.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIEvent.h; sourceTree = "<group>"; };
+		3E09B07A284B2A80A3FEDD5A /* UIKit_UIMenuElement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuElement.h; sourceTree = "<group>"; };
+		3E73A5A43BE8C548DB7DBF8F /* CoreImage_CIFeature.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIFeature.h; sourceTree = "<group>"; };
+		3F0903F873AC0463A0B6E4E1 /* Foundation_NSExtensionRequestHandling.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionRequestHandling.h; sourceTree = "<group>"; };
+		3FAA1720D68CAB27C4BAA93A /* UIKit_UIActivityItemsConfigurationReading_ShareSheet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityItemsConfigurationReading_ShareSheet.h; sourceTree = "<group>"; };
+		40141DCAD0FC18B28DFC0655 /* UIKit_UISplitViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISplitViewController.h; sourceTree = "<group>"; };
+		40310C553A167CED6029C7D4 /* UIKit_UITab.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITab.h; sourceTree = "<group>"; };
+		4080B0DDCAA8ABF9047832C1 /* UIKit_UIContentUnavailableConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableConfiguration.h; sourceTree = "<group>"; };
+		409E9F449CCFFFA7AB744D41 /* Security_SecItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecItem.h; sourceTree = "<group>"; };
+		40B32C2366CBE94942DB5C8E /* UIKit_UIPasteConfigurationSupporting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPasteConfigurationSupporting.h; sourceTree = "<group>"; };
+		40C8BBB87C75EE3C6B61E761 /* UIKit_NSTextLayoutFragment.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextLayoutFragment.h; sourceTree = "<group>"; };
+		41183D1CAFE34FD80C313E26 /* UIKit_UIPopoverController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPopoverController.h; sourceTree = "<group>"; };
+		415ADFF003476A820A89B17D /* UIKit_NSTextListElement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextListElement.h; sourceTree = "<group>"; };
+		4182AFCF85B3768FC45F0C66 /* Foundation_NSFilePresenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFilePresenter.h; sourceTree = "<group>"; };
+		41935B2586FF598D633941EB /* UIKit_UIKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIKey.h; sourceTree = "<group>"; };
+		4219728B65CA271A7235095A /* Foundation_NSNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNotification.h; sourceTree = "<group>"; };
+		4249891F59684F2C020EC138 /* UIKit_UIInputViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIInputViewController.h; sourceTree = "<group>"; };
+		4285D09F35268D153E5D7CCC /* Foundation_NSUbiquitousKeyValueStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUbiquitousKeyValueStore.h; sourceTree = "<group>"; };
+		428880643C0945089B05B01A /* Foundation_NSURLProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLProtocol.h; sourceTree = "<group>"; };
+		42A29BC6B35527C1DCDD116B /* UIKit_UIContentUnavailableView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableView.h; sourceTree = "<group>"; };
+		42AB37FF766650257904F35A /* CoreFoundation_CFData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFData.h; sourceTree = "<group>"; };
+		42BE5F79AE57037BAF9329FA /* CoreImage_CIImageProcessor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIImageProcessor.h; sourceTree = "<group>"; };
+		434AFEF0B7E2720141F6A295 /* CoreFoundation_CFTree.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTree.h; sourceTree = "<group>"; };
+		44045423DCD5B584CFCE685D /* UIKit_UIWindowSceneDragInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneDragInteraction.h; sourceTree = "<group>"; };
+		44D99FA69E2BD7221AE0CC2F /* UIKit_UIImageView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImageView.h; sourceTree = "<group>"; };
+		44D9B0CB0D02C8033597E244 /* UIKit_UISlider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISlider.h; sourceTree = "<group>"; };
+		452FAF6ECC4225771A5230AA /* UIKit_UIPointerAccessory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPointerAccessory.h; sourceTree = "<group>"; };
+		4545C3DA01628F6C218EE948 /* UIKit_UIWindowSceneGeometryPreferencesMac.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneGeometryPreferencesMac.h; sourceTree = "<group>"; };
+		4555A44509A1EE780D15FD6C /* UIKit_UICollectionViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewCell.h; sourceTree = "<group>"; };
+		45A6BCA5637DC0C190C6B994 /* Foundation_NSAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSAttributedString.h; sourceTree = "<group>"; };
+		4633AA123BE16D21F13D20CA /* UIKit_UITextDragURLPreviews.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextDragURLPreviews.h; sourceTree = "<group>"; };
+		466804FCA8132AD5BB1B4AF5 /* ImageIO_CGImageAnimation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageIO_CGImageAnimation.h; sourceTree = "<group>"; };
+		4683ABC36706A810D43A1A1A /* NFICheckoutiOSComponentsLoader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFICheckoutiOSComponentsLoader.h; sourceTree = "<group>"; };
+		46CC53DABB66E738EFDCA414 /* UIKit_UICollectionViewUpdateItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewUpdateItem.h; sourceTree = "<group>"; };
+		46CD12A0E6097F43E9D47E19 /* UIKit_UIStoryboardSegue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStoryboardSegue.h; sourceTree = "<group>"; };
+		46D8E23564C8F3C82ED9E7BC /* UIKit_UIListContentConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIListContentConfiguration.h; sourceTree = "<group>"; };
+		46EDA1B99A63A4837E121831 /* CoreFoundation_CFBitVector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBitVector.h; sourceTree = "<group>"; };
+		46F30F1DDAC70A3657D1809E /* CFNetwork_CFFTPStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFFTPStream.h; sourceTree = "<group>"; };
+		47CBBE7897D1B91774B6340B /* UIKit_UIListContentTextProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIListContentTextProperties.h; sourceTree = "<group>"; };
+		4941915367E0C8A92499A82D /* UIKit_UICollectionViewItemRegistration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewItemRegistration.h; sourceTree = "<group>"; };
+		495F617FA5FE36CC7522BED1 /* UIKit_UIScreenMode.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScreenMode.h; sourceTree = "<group>"; };
+		497EFBE19AC331694BB2074D /* UIKit_UIWindowSceneActivationRequestOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneActivationRequestOptions.h; sourceTree = "<group>"; };
+		499EC30FCFB0E15D0357F403 /* UIKit_UIContentUnavailableTextProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableTextProperties.h; sourceTree = "<group>"; };
+		4A65386E4945C2BD9F35244B /* Foundation_NSMeasurement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMeasurement.h; sourceTree = "<group>"; };
+		4AF7B97ADA05EB52200E8BAC /* QuartzCore_CABase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CABase.h; sourceTree = "<group>"; };
+		4AF8614267C82CA53FC66174 /* UIKit_UIFontMetrics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFontMetrics.h; sourceTree = "<group>"; };
+		4B89AAFB454A6DB495887F84 /* CoreText_CTRun.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreText_CTRun.h; sourceTree = "<group>"; };
+		4CB9F5A18BC38E10D85018DB /* UIKit_UIContextMenuInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContextMenuInteraction.h; sourceTree = "<group>"; };
+		4D08D2F0B3132A87788A299A /* UIKit_UIDataSourceTranslating.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDataSourceTranslating.h; sourceTree = "<group>"; };
+		4D79954A78E9166638392DDE /* Foundation_NSXPCConnection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSXPCConnection.h; sourceTree = "<group>"; };
+		4DD600B12E5CB6A710140A17 /* UIKit_UIActivityIndicatorView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityIndicatorView.h; sourceTree = "<group>"; };
+		4DF28F7FF988EBF90C6CBEE6 /* UIKit_NSUserActivity_NSItemProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSUserActivity_NSItemProvider.h; sourceTree = "<group>"; };
+		4EC756987303087B0C76D0A5 /* UIKit_UIPressesEvent.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPressesEvent.h; sourceTree = "<group>"; };
+		4F64883E894F8B5D6F638611 /* UIKit_UIAccessibilityConstants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityConstants.h; sourceTree = "<group>"; };
+		4F9BB1C47E1F8CE61CAC9191 /* UIKit_UIAttachmentBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAttachmentBehavior.h; sourceTree = "<group>"; };
+		4FC950772A2F7821B5EC4DCF /* Foundation_NSCalendar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCalendar.h; sourceTree = "<group>"; };
+		4FE68C21986B41EB129A98E4 /* Foundation_NSString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSString.h; sourceTree = "<group>"; };
+		4FF2A06AD194D5D6305F8BA1 /* Foundation_NSLengthFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLengthFormatter.h; sourceTree = "<group>"; };
+		504F34C55DE4DCFD59EFC535 /* UIKit_UIHoverGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIHoverGestureRecognizer.h; sourceTree = "<group>"; };
+		51184B96E6A9DDF4EEB6E964 /* Security_SecIdentity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecIdentity.h; sourceTree = "<group>"; };
+		5119ABD3EAC3535BF79C605E /* UIKit_UIWindowSceneProminentPlacement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneProminentPlacement.h; sourceTree = "<group>"; };
+		513C13D1286C2B3048CEBF00 /* CoreFoundation_CFSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSet.h; sourceTree = "<group>"; };
+		515FC617A82DF186E493C533 /* UIKit_NSTextLineFragment.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextLineFragment.h; sourceTree = "<group>"; };
+		51F3CC154D9381979CD464DE /* UIKit_UIDocumentBrowserAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentBrowserAction.h; sourceTree = "<group>"; };
+		5214430586495DF129E40AC3 /* UIKit_UILexicon.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILexicon.h; sourceTree = "<group>"; };
+		529AD8309EC059ECDFFA5403 /* NFICheckoutiOSComponentsLoader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NFICheckoutiOSComponentsLoader.m; sourceTree = "<group>"; };
+		52A79E3AE9D54491333D47A8 /* UIKit_UIDocumentPickerExtensionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentPickerExtensionViewController.h; sourceTree = "<group>"; };
+		52B968D9BFB15A5FDD7A7B1D /* QuartzCore_CAFrameRateRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAFrameRateRange.h; sourceTree = "<group>"; };
+		52F117E6490ABEF6C649EEBA /* UIKit_UIHoverEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIHoverEffect.h; sourceTree = "<group>"; };
+		5320A359C975330F745C6FB8 /* QuartzCore_CATiledLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CATiledLayer.h; sourceTree = "<group>"; };
+		5371F4F0B2A76270399B5AA1 /* UIKit_NSAdaptiveImageGlyph.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSAdaptiveImageGlyph.h; sourceTree = "<group>"; };
+		53CE8190F4D8CF4CE668516A /* UIKit_UITextDropProposal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextDropProposal.h; sourceTree = "<group>"; };
+		543C63B10C531AA54092BBB9 /* UIKit_UIAccessibilityElement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityElement.h; sourceTree = "<group>"; };
+		54A6DC50A6427F655670D5E4 /* UIKit_UITableViewHeaderFooterView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITableViewHeaderFooterView.h; sourceTree = "<group>"; };
+		556DD8190FA2FE2E9D4E316F /* Foundation_NSLock.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLock.h; sourceTree = "<group>"; };
+		55C752355B01E23773484186 /* QuartzCore_CAEDRMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAEDRMetadata.h; sourceTree = "<group>"; };
+		5631DA1D9554F1BBCB91B97D /* Foundation_NSNotificationQueue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNotificationQueue.h; sourceTree = "<group>"; };
+		5697080CEE16CC3AA6CF6887 /* UIKit_UIEventAttributionView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIEventAttributionView.h; sourceTree = "<group>"; };
+		56A0514D55247783664A1AD0 /* UserNotifications_UNNotificationResponse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UserNotifications_UNNotificationResponse.h; sourceTree = "<group>"; };
+		575C84CE98FD5036F190DCCB /* UIKit_UIPopoverBackgroundView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPopoverBackgroundView.h; sourceTree = "<group>"; };
+		577F3FF407D87FBAEFB95F3D /* Foundation_NSRunLoop.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSRunLoop.h; sourceTree = "<group>"; };
+		58B97BE47290F755B7DF32C2 /* UIKit_UITextDragPreviewRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextDragPreviewRenderer.h; sourceTree = "<group>"; };
+		58D32582B157826F8034A233 /* UIKit_UIFontPickerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFontPickerViewController.h; sourceTree = "<group>"; };
+		593553ED96211F6917ECBE62 /* UIKit_UITargetedDragPreview.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITargetedDragPreview.h; sourceTree = "<group>"; };
+		59ADB24DBD1F5735105AE419 /* allincludes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allincludes.h; sourceTree = "<group>"; };
+		59E39528368C162E021D3231 /* Foundation_NSIndexPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSIndexPath.h; sourceTree = "<group>"; };
+		5A6D05023517E89F0183CF17 /* CoreFoundation_CFUserNotification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFUserNotification.h; sourceTree = "<group>"; };
+		5AED66052C4E558F2E66BB71 /* UIKit_UISceneSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneSession.h; sourceTree = "<group>"; };
+		5AF378A2BA6D133840A58988 /* CFNetwork_CFHTTPStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPStream.h; sourceTree = "<group>"; };
+		5C02959908F2D466AAC69615 /* Foundation_NSTextCheckingResult.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTextCheckingResult.h; sourceTree = "<group>"; };
+		5CAE79D6AA002E1A800FD207 /* UIKit_UIPageControlProgress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPageControlProgress.h; sourceTree = "<group>"; };
+		5CD35119A1C0D61AA48F2A9F /* UIKit_UIColorPickerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIColorPickerViewController.h; sourceTree = "<group>"; };
+		5D7094AE7F5892268A2DA843 /* UIKit_UIKeyboardLayoutGuide.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIKeyboardLayoutGuide.h; sourceTree = "<group>"; };
+		5E337322854CCAC75047BBCC /* QuartzCore_CAMetalLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAMetalLayer.h; sourceTree = "<group>"; };
+		5E6B073305802D3FDC99C49B /* CoreFoundation_CFPropertyList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPropertyList.h; sourceTree = "<group>"; };
+		5EACA3DF42B2BAC5AD2C9E7C /* QuartzCore_CAShapeLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAShapeLayer.h; sourceTree = "<group>"; };
+		5EC45D02C73CE58EDD186465 /* UIKit_UISearchDisplayController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchDisplayController.h; sourceTree = "<group>"; };
+		5EED6955D17736A5C455F523 /* UIKit_UITextInputTraits.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextInputTraits.h; sourceTree = "<group>"; };
+		5EFD115BFD7A8D88499985C8 /* UIKit_UITrait.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITrait.h; sourceTree = "<group>"; };
+		5F0C9C08A28704A663D39B37 /* UIKit_UIStoryboardPopoverSegue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStoryboardPopoverSegue.h; sourceTree = "<group>"; };
+		5FA7AB1AD9C731AD40C3E3D4 /* UIKit_UIViewControllerTransition.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewControllerTransition.h; sourceTree = "<group>"; };
+		5FD24C5C19F2BAEEA8337EEE /* Security_SecBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecBase.h; sourceTree = "<group>"; };
+		5FD9DC1007BAB067F3F81527 /* UIKit_UIWritingToolsCoordinatorContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWritingToolsCoordinatorContext.h; sourceTree = "<group>"; };
+		60A0CC869FC125F063726EDE /* Foundation_NSOrderedCollectionDifference.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedCollectionDifference.h; sourceTree = "<group>"; };
+		60CDCB865352F5041510B69D /* UIKit_NSStringDrawing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSStringDrawing.h; sourceTree = "<group>"; };
+		60F4341F71ED256030323409 /* CoreGraphics_CGPDFContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFContext.h; sourceTree = "<group>"; };
+		60F61268837A3AA2317CB4B4 /* CoreFoundation_CFString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFString.h; sourceTree = "<group>"; };
+		6158231016EA8097E1FF8A20 /* UIKit_UIBarItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarItem.h; sourceTree = "<group>"; };
+		618BC9B09157040A7FC70A0A /* Foundation_NSExpression.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExpression.h; sourceTree = "<group>"; };
+		61BE1C25E96BA710155512B9 /* UIKit_UITextInput.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextInput.h; sourceTree = "<group>"; };
+		61D5182EE3500F9B142B8D1F /* Foundation_NSScanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSScanner.h; sourceTree = "<group>"; };
+		61F4C0919E9381627C0BD21F /* Foundation_NSOrthography.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrthography.h; sourceTree = "<group>"; };
+		6295892C0ADA2F427FC46109 /* CoreFoundation_CFSocket.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFSocket.h; sourceTree = "<group>"; };
+		62BFCCFA28BD47828B96CF3A /* Security_SecProtocolObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolObject.h; sourceTree = "<group>"; };
+		63CA2F3AE348C1760E7F0565 /* UIKit_UIApplicationShortcutItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIApplicationShortcutItem.h; sourceTree = "<group>"; };
+		645559486CEE69A2871D69D9 /* UIKit_UITabBarItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabBarItem.h; sourceTree = "<group>"; };
+		646A5758D39428599D3C3763 /* UIKit_NSTextAttachment.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextAttachment.h; sourceTree = "<group>"; };
+		64F11492993DE93C20C42455 /* UIKit_UIAccessibilityZoom.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityZoom.h; sourceTree = "<group>"; };
+		651E85D1FC66C0D2E99C73E2 /* UIKit_UIFontPickerViewControllerConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFontPickerViewControllerConfiguration.h; sourceTree = "<group>"; };
+		653298780058EEC1346B5456 /* UIKit_UIImageReader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImageReader.h; sourceTree = "<group>"; };
+		65B901CE42B3E8714A6BB5DF /* UIKit_UIFocusEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusEffect.h; sourceTree = "<group>"; };
+		669B4F64B33ED74E7FAA628E /* UIKit_UIDeferredMenuElement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDeferredMenuElement.h; sourceTree = "<group>"; };
+		66AB0988DE1F7A86417D548C /* UIKit_UIDynamicItemBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDynamicItemBehavior.h; sourceTree = "<group>"; };
+		679D76D958CF6EC75446A1FD /* Foundation_NSData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSData.h; sourceTree = "<group>"; };
+		67ED61DA57A768E3BA1B443F /* UIKit_UIListSeparatorConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIListSeparatorConfiguration.h; sourceTree = "<group>"; };
+		6977A156D7D4B4C757F328C4 /* UIKit_UIVisualEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIVisualEffect.h; sourceTree = "<group>"; };
+		6A19FC3E5AD5AAC2021C9056 /* UIKit_UITextDragging.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextDragging.h; sourceTree = "<group>"; };
+		6A223F0A917A0E730CBD4371 /* UIKit_UIPrintServiceExtension.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintServiceExtension.h; sourceTree = "<group>"; };
+		6AB2D9C33C76FA176B531BB5 /* CoreFoundation_CFNumberFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumberFormatter.h; sourceTree = "<group>"; };
+		6AED71613ED9559DE26B4410 /* UIKit_UNNotificationResponse_UIKitAdditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UNNotificationResponse_UIKitAdditions.h; sourceTree = "<group>"; };
+		6B16AC114F157465A5CE7859 /* CoreFoundation_CFNotificationCenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNotificationCenter.h; sourceTree = "<group>"; };
+		6B9F367740AE3D1F6601827A /* Foundation_NSThread.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSThread.h; sourceTree = "<group>"; };
+		6BED2144610DAFCF30983893 /* allheaders.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allheaders.h; sourceTree = "<group>"; };
+		6C550440908C0A1E379B6F03 /* Foundation_NSMassFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMassFormatter.h; sourceTree = "<group>"; };
+		6E0CD7F8188A417ABB3CB50C /* UIKit_UISearchController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchController.h; sourceTree = "<group>"; };
+		6E1E0110B9BFD209E220D522 /* UIKit_UITextInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextInteraction.h; sourceTree = "<group>"; };
+		6F68F1A7B5B28376B579E612 /* UIKit_UIProgressView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIProgressView.h; sourceTree = "<group>"; };
+		6FF2397494D9B245FD124887 /* Foundation_NSPropertyList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPropertyList.h; sourceTree = "<group>"; };
+		704FB09AB63B91D8CE01CDCC /* UIKit_UIShape.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIShape.h; sourceTree = "<group>"; };
+		7093B58F32BC94B9A8D4A1CF /* UIKit_UIBandSelectionInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBandSelectionInteraction.h; sourceTree = "<group>"; };
+		709D082673BD80C429AFB1B7 /* Foundation_NSURLRequest.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLRequest.h; sourceTree = "<group>"; };
+		7166205DCD9AF0ECB30383FA /* UIKit_UIPointerRegion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPointerRegion.h; sourceTree = "<group>"; };
+		71B44285057A6B77CD90811E /* CoreVideo_CVMetalBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVMetalBuffer.h; sourceTree = "<group>"; };
+		734CCB9B2B038A14140CC55B /* UIKit_UIAccessibilityIdentification.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityIdentification.h; sourceTree = "<group>"; };
+		736279FC0356C921D00C08FD /* Foundation_NSAutoreleasePool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSAutoreleasePool.h; sourceTree = "<group>"; };
+		736E7317CF424378FC83AC5A /* QuartzCore_CAAnimation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAAnimation.h; sourceTree = "<group>"; };
+		74DAF1B92CDC79473AD88072 /* CoreGraphics_CGToneMapping.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGToneMapping.h; sourceTree = "<group>"; };
+		7548EDAE64D355112F8E9FF4 /* UIKit_UIDatePicker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDatePicker.h; sourceTree = "<group>"; };
+		758075852E2F90BCA4161699 /* UIKit_UITextItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextItem.h; sourceTree = "<group>"; };
+		75BF919971D061966488E865 /* UIKit_UIZoomTransitionOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIZoomTransitionOptions.h; sourceTree = "<group>"; };
+		7605AD68D8AF54ECC8EE614B /* Foundation_NSPathUtilities.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPathUtilities.h; sourceTree = "<group>"; };
+		76C69F8639C576B7E6E4BD74 /* Foundation_NSPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSPredicate.h; sourceTree = "<group>"; };
+		76E95D48B35D28F11DC6EA77 /* UIKit_UISearchSuggestion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchSuggestion.h; sourceTree = "<group>"; };
+		76FCB90A827B2CD05D630B78 /* Foundation_NSURL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURL.h; sourceTree = "<group>"; };
+		770B409A545B4E3E7CE4163A /* UIKit_UIFindInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFindInteraction.h; sourceTree = "<group>"; };
+		770D7DA8EEAF86C5F4D89CFA /* CoreFoundation_CFAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFAttributedString.h; sourceTree = "<group>"; };
+		7777B8ED2E39FA2CA299BF43 /* UIKit_UIInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIInteraction.h; sourceTree = "<group>"; };
+		786D46C8B7EB9687216BB780 /* UIKit_UIWindowSceneStandardPlacement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneStandardPlacement.h; sourceTree = "<group>"; };
+		78A19CECE678BC7F5BEB2186 /* UIKit_UISnapBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISnapBehavior.h; sourceTree = "<group>"; };
+		78A6C3A0579C889ED23081E3 /* UIKit_UICloudSharingController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICloudSharingController.h; sourceTree = "<group>"; };
+		78CF7266C6AF01E305C9E157 /* UIKit_UILabel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILabel.h; sourceTree = "<group>"; };
+		79113E2E20AA36387183D8C8 /* Security_SecPolicy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecPolicy.h; sourceTree = "<group>"; };
+		7941FEAD84B85AFFEE00C717 /* UIKit_UIResponder_UIActivityItemsConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIResponder_UIActivityItemsConfiguration.h; sourceTree = "<group>"; };
+		79C481F2DBC415E89C8799E5 /* Security_SecProtocolOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolOptions.h; sourceTree = "<group>"; };
+		79EDAD88B049212A09E0F896 /* UIKit_UIColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIColor.h; sourceTree = "<group>"; };
+		7A321D075F470315426DFD2F /* UIKit_UIContentSizeCategoryAdjusting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentSizeCategoryAdjusting.h; sourceTree = "<group>"; };
+		7AACC535B0DF0BB4136B13F8 /* Foundation_NSUnit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUnit.h; sourceTree = "<group>"; };
+		7ACE1C2BCDC72CB2A8848995 /* UIKit_UIPasteboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPasteboard.h; sourceTree = "<group>"; };
+		7AD150479286E615F91B15AC /* CoreVideo_CVMetalTexture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVMetalTexture.h; sourceTree = "<group>"; };
+		7BABACF9EE75D2AE388B8B32 /* UIKit_UIBezierPath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBezierPath.h; sourceTree = "<group>"; };
+		7BF2D6F6FA635B1D47F6FD1B /* UIKit_UIAccessibilityContainer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityContainer.h; sourceTree = "<group>"; };
+		7C1FB26555E35CF9E11CD19F /* CoreGraphics_CGPDFArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFArray.h; sourceTree = "<group>"; };
+		7C418E23126FC82505F26D50 /* UIKit_UIButtonConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIButtonConfiguration.h; sourceTree = "<group>"; };
+		7C4895D7BCDE3B831A66E306 /* UIKit_NSLayoutAnchor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSLayoutAnchor.h; sourceTree = "<group>"; };
+		7D24C68B4E2B417E103A5D11 /* Foundation_NSComparisonPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSComparisonPredicate.h; sourceTree = "<group>"; };
+		7DC999FC06E0EC97D15B83C4 /* UIKit_UIViewConfigurationState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewConfigurationState.h; sourceTree = "<group>"; };
+		7DF479A6D83FBFAB9EDFE272 /* UIKit_UISearchBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchBar.h; sourceTree = "<group>"; };
+		7E5B3B391DB420188734D169 /* UIKit_UIAlertController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAlertController.h; sourceTree = "<group>"; };
+		7E959882436D81959387303C /* UIKit_UIDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDevice.h; sourceTree = "<group>"; };
+		7E9C50058D28BCB3334839C9 /* UIKit_UIPopoverPresentationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPopoverPresentationController.h; sourceTree = "<group>"; };
+		7EB3D436A485C859FD1A5F70 /* Foundation_NSMethodSignature.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMethodSignature.h; sourceTree = "<group>"; };
+		7EE72D3A741831564279B54F /* UIKit_UIScreenEdgePanGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScreenEdgePanGestureRecognizer.h; sourceTree = "<group>"; };
+		7F09E9687566E8ACC6AE3F97 /* QuartzCore_CAValueFunction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAValueFunction.h; sourceTree = "<group>"; };
+		7F2B515A0A4E3B40619E2EB0 /* Foundation_NSItemProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSItemProvider.h; sourceTree = "<group>"; };
+		7F778E80F283A59D0DA73D58 /* Foundation_NSOrderedCollectionChange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedCollectionChange.h; sourceTree = "<group>"; };
+		802CF2617F573AECB072B0B3 /* CoreFoundation_CFArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFArray.h; sourceTree = "<group>"; };
+		8040ED1A3DB7C007A8D57D30 /* Metal_MTLDrawable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Metal_MTLDrawable.h; sourceTree = "<group>"; };
+		805362A95F25DC42321DA63C /* UIKit_UICollectionViewLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewLayout.h; sourceTree = "<group>"; };
+		816ACCC55E283656ED701B74 /* CoreGraphics_CGLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGLayer.h; sourceTree = "<group>"; };
+		818649C2F2212B8F5E0F8515 /* Foundation_NSCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCache.h; sourceTree = "<group>"; };
+		81B2670DF93EAA2A6514225D /* UIKit_UIFocusGuide.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusGuide.h; sourceTree = "<group>"; };
+		81B6FB84FF5AC6FBC56A82FC /* UIKit_UIInputView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIInputView.h; sourceTree = "<group>"; };
+		81CC55624048A9C44BDAC90E /* CoreFoundation_CFURL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURL.h; sourceTree = "<group>"; };
+		82DA8717A7BC567ECDF05FE8 /* UIKit_UITextFormattingViewControllerFormattingDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewControllerFormattingDescriptor.h; sourceTree = "<group>"; };
+		82E0FF301EA1477A68D1AB04 /* UIKit_UILargeContentViewer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILargeContentViewer.h; sourceTree = "<group>"; };
+		8326B9ED9C0E259B6A6A3F9D /* CoreGraphics_CGEXRToneMappingGamma.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGEXRToneMappingGamma.h; sourceTree = "<group>"; };
+		833885B3C5CC6DA867213830 /* Foundation_NSInflectionRule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSInflectionRule.h; sourceTree = "<group>"; };
+		83931DDAD45DBA96E63EB83E /* Foundation_NSOrderedSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSOrderedSet.h; sourceTree = "<group>"; };
+		849D41DA91888781EBF559CB /* UIKit_UIToolbar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIToolbar.h; sourceTree = "<group>"; };
+		84DDD3C5583C42D7A3DB70DC /* QuartzCore_CALayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CALayer.h; sourceTree = "<group>"; };
+		8514106B93373730C18BA31C /* UIKit_UIStatusBarManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStatusBarManager.h; sourceTree = "<group>"; };
+		8524D9A73E0CBA184482A0F1 /* Foundation_NSDateIntervalFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateIntervalFormatter.h; sourceTree = "<group>"; };
+		8548F10E75459FE2133D1153 /* Foundation_NSDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDate.h; sourceTree = "<group>"; };
+		85769FD130F0B78310530436 /* UIKit_UIGraphics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGraphics.h; sourceTree = "<group>"; };
+		85CB0EAA10E7DD81798FE0F3 /* QuartzCore_CAEAGLLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAEAGLLayer.h; sourceTree = "<group>"; };
+		862D16F6890FC8D391C87DE1 /* Foundation_NSUUID.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUUID.h; sourceTree = "<group>"; };
+		8690DCE189FBFAF16EADD73B /* UIKit_UIWindowSceneGeometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneGeometry.h; sourceTree = "<group>"; };
+		869A441A3CC0BBC55E91A1F2 /* CoreImage_CIRenderDestination.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIRenderDestination.h; sourceTree = "<group>"; };
+		8701C89C7D8A1A12CBD60BAD /* UIKit_UIPushBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPushBehavior.h; sourceTree = "<group>"; };
+		87A7790A5ED15E8BB1B8DA19 /* UIKit_UINotificationFeedbackGenerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINotificationFeedbackGenerator.h; sourceTree = "<group>"; };
+		88BCEB0D6A4182DCAD0614BE /* QuartzCore_CARenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CARenderer.h; sourceTree = "<group>"; };
+		8A2EA67543137C59D6CD98DF /* CoreImage_CIImage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIImage.h; sourceTree = "<group>"; };
+		8A6C189D236F8D842490C796 /* ImageIO_CGImageMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageIO_CGImageMetadata.h; sourceTree = "<group>"; };
+		8A90943D969109F3F212BFCF /* CoreGraphics_CGImage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGImage.h; sourceTree = "<group>"; };
+		8AD0C8F0E1E6FDD4CA7D0F56 /* Security_SecProtocolTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolTypes.h; sourceTree = "<group>"; };
+		8B878DB99AA8E7679977FFF3 /* UIKit_UIDocumentViewControllerLaunchOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentViewControllerLaunchOptions.h; sourceTree = "<group>"; };
+		8C0C61DDF32F546A807D565B /* Foundation_NSNull.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNull.h; sourceTree = "<group>"; };
+		8C5B60EDB10B3EB9CB34C072 /* Foundation_NSExtensionItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSExtensionItem.h; sourceTree = "<group>"; };
+		8C652D4225981349447AD04C /* CoreGraphics_CGPDFStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFStream.h; sourceTree = "<group>"; };
+		8CED21047AF666C2582D66BD /* UIKit_UICalendarSelectionWeekOfYear.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarSelectionWeekOfYear.h; sourceTree = "<group>"; };
+		8D2CBEFDA110DF24F60AD0C4 /* QuartzCore_CAMediaTimingFunction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAMediaTimingFunction.h; sourceTree = "<group>"; };
+		8D7F3D7AE3C7BA60EDB126E0 /* CFNetwork_CFNetServices.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetServices.h; sourceTree = "<group>"; };
+		8D849B239B87A7FE7DE79CEA /* UIKit_UIGestureRecognizerSubclass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGestureRecognizerSubclass.h; sourceTree = "<group>"; };
+		8DD11217DADFC991AF9D4328 /* UIKit_NSAttributedString.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSAttributedString.h; sourceTree = "<group>"; };
+		8E648995C6741C778472C75C /* UIKit_UISceneDefinitions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneDefinitions.h; sourceTree = "<group>"; };
+		8E9CA9D7138078454B705599 /* UIKit_UISwipeActionsConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISwipeActionsConfiguration.h; sourceTree = "<group>"; };
+		8EBFDF9969BCA42BBFE9D202 /* CheckoutiOSComponents_CheckoutiOSComponents.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CheckoutiOSComponents_CheckoutiOSComponents.h; sourceTree = "<group>"; };
+		8FB300F3D290ADE3866DBCD1 /* Foundation_NSDecimalNumber.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDecimalNumber.h; sourceTree = "<group>"; };
+		8FC286565B0222E792A0BF7F /* UIKit_UISpringLoadedInteractionSupporting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISpringLoadedInteractionSupporting.h; sourceTree = "<group>"; };
+		8FC7600B64577E90147B7F90 /* CFNetwork_CFHost.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHost.h; sourceTree = "<group>"; };
+		9008053C5B7FB2D831897808 /* UIKit_UIPrintPageRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintPageRenderer.h; sourceTree = "<group>"; };
+		905CA47B112A8613AEF2A431 /* CoreVideo_CVMetalBufferCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVMetalBufferCache.h; sourceTree = "<group>"; };
+		91D24D914827E87DDDAA8B75 /* CoreFoundation_CFFileDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFFileDescriptor.h; sourceTree = "<group>"; };
+		922C9A898948728F3397BED1 /* CoreGraphics_CGPDFScanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFScanner.h; sourceTree = "<group>"; };
+		92AFE4FEF4F91CBA3A877531 /* Foundation_NSZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSZone.h; sourceTree = "<group>"; };
+		937D9CFBAD1A80E6484C53C2 /* UIKit_UITableViewCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITableViewCell.h; sourceTree = "<group>"; };
+		9383B70A717B19759030091C /* UIKit_UIApplication.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIApplication.h; sourceTree = "<group>"; };
+		9407E971AA869F474F863EAC /* UIKit_NSIndexPath_UIKitAdditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSIndexPath_UIKitAdditions.h; sourceTree = "<group>"; };
+		941278789DEFDBFE4E294834 /* QuartzCore_CAScrollLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAScrollLayer.h; sourceTree = "<group>"; };
+		943FFCA69EC638A0EE5B3F53 /* UIKit_UILetterformAwareAdjusting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILetterformAwareAdjusting.h; sourceTree = "<group>"; };
+		94AC65EF9EC75E753D0523E9 /* QuartzCore_CAMetalDisplayLink.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAMetalDisplayLink.h; sourceTree = "<group>"; };
+		95709F4D5BB188714666A76C /* CFNetwork_CFProxySupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFProxySupport.h; sourceTree = "<group>"; };
+		958BAEED5501215AC7467608 /* QuartzCore_CATransformLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CATransformLayer.h; sourceTree = "<group>"; };
+		96BB1CD145B8D940D837D19B /* UIKit_UITextPasteConfigurationSupporting.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextPasteConfigurationSupporting.h; sourceTree = "<group>"; };
+		97946BA2B8EB307EFB7E5AAB /* UIKit_UITabGroup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabGroup.h; sourceTree = "<group>"; };
+		983D44A70A4A837E632D4B19 /* CoreGraphics_CGFont.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGFont.h; sourceTree = "<group>"; };
+		9894AA9BE6D9B088F166E7C3 /* Foundation_NSProgress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSProgress.h; sourceTree = "<group>"; };
+		98DC75C192774ABED88967DF /* UIKit_UIFont.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFont.h; sourceTree = "<group>"; };
+		995F47F54FACD91CD16D4521 /* UIKit_UIFocusMovementHint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusMovementHint.h; sourceTree = "<group>"; };
+		996A69F66559B3EE2D354878 /* CoreImage_CIVector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIVector.h; sourceTree = "<group>"; };
+		9A17DC1C2C2279250CE37FC7 /* Security_CipherSuite.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_CipherSuite.h; sourceTree = "<group>"; };
+		9B4C7881BB06B192D0E735BD /* CoreFoundation_CFURLAccess.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLAccess.h; sourceTree = "<group>"; };
+		9B820FB1192BE2003C318243 /* Foundation_NSISO8601DateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSISO8601DateFormatter.h; sourceTree = "<group>"; };
+		9BB1B3DB9BAF66778026E310 /* UIKit_UIPreviewInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPreviewInteraction.h; sourceTree = "<group>"; };
+		9C432CB960879441A2531770 /* CFNetwork_CFHTTPMessage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPMessage.h; sourceTree = "<group>"; };
+		9C50D5CD2CDD4B0D4B2F9D53 /* UIKit_UIMenu.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenu.h; sourceTree = "<group>"; };
+		9C5C238303768D8A2817C1C7 /* UIKit_UISceneSystemProtectionManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneSystemProtectionManager.h; sourceTree = "<group>"; };
+		9C8624A4BDD710805A528C43 /* Foundation_NSMapTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMapTable.h; sourceTree = "<group>"; };
+		9C93940D824D9FDF284BF55F /* Metal_MTLPixelFormat.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Metal_MTLPixelFormat.h; sourceTree = "<group>"; };
+		9CAC2CDC478E5C695B7FE49F /* Foundation_NSListFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSListFormatter.h; sourceTree = "<group>"; };
+		9CF9E82E99AF500E54D4973F /* UIKit_UIDataDetectors.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDataDetectors.h; sourceTree = "<group>"; };
+		9CFE53CF72176097642F0CB4 /* CoreVideo_CVOpenGLESTexture.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVOpenGLESTexture.h; sourceTree = "<group>"; };
+		9DF113CC89E2F1E183C55051 /* CoreImage_CIRAWFilter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIRAWFilter.h; sourceTree = "<group>"; };
+		9E48E50642AE8C82EF615FA8 /* CFNetwork_CFNetDiagnostics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFNetDiagnostics.h; sourceTree = "<group>"; };
+		9E91FBED51B6A8F898DA5640 /* UIKit_UIDocumentPickerViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentPickerViewController.h; sourceTree = "<group>"; };
+		9F518986DD08606119265777 /* Foundation_NSKeyedArchiver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyedArchiver.h; sourceTree = "<group>"; };
+		9F6D0C74187DAC0C1E78E150 /* protocols */ = {isa = PBXFileReference; lastKnownFileType = text; path = protocols; sourceTree = "<group>"; };
+		9F7BD2B64B774F404F5DD3FD /* UIKit_UIMenuDisplayPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMenuDisplayPreferences.h; sourceTree = "<group>"; };
+		A09E492DEBA5C8647BDBB005 /* UIKit_UIImageConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImageConfiguration.h; sourceTree = "<group>"; };
+		A0C7AD0C758175F0E2DE9602 /* CoreImage_CIBarcodeDescriptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIBarcodeDescriptor.h; sourceTree = "<group>"; };
+		A0E6DD6A658F22FFA5998396 /* UIKit_UIFieldBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFieldBehavior.h; sourceTree = "<group>"; };
+		A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PointerSupport.h; sourceTree = "<group>"; };
+		A141C2506B842D0407B82774 /* UIKit_UIView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIView.h; sourceTree = "<group>"; };
+		A1B4E7DF8AA4C88F94D3B0E9 /* UIKit_UITextFormattingViewControllerComponent.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewControllerComponent.h; sourceTree = "<group>"; };
+		A1DF85BAA3AFFB3722AF43C7 /* CoreGraphics_CGBitmapContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGBitmapContext.h; sourceTree = "<group>"; };
+		A20F5A402AF9224962B43A42 /* CoreFoundation_CFNumber.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFNumber.h; sourceTree = "<group>"; };
+		A225126FD81E52B544280991 /* UIKit_UITargetedPreview.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITargetedPreview.h; sourceTree = "<group>"; };
+		A2849B75C17E2AAEBE9753CC /* UIKit_UIWindowSceneActivationInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneActivationInteraction.h; sourceTree = "<group>"; };
+		A38D4AA285A8594F99E4DC40 /* CoreGraphics_CGColorSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColorSpace.h; sourceTree = "<group>"; };
+		A3F4DCBF188E79ADE30DD917 /* CoreFoundation_CFBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBase.h; sourceTree = "<group>"; };
+		A4076F8D522C93C669ED8D39 /* UIKit_UISceneActivationConditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneActivationConditions.h; sourceTree = "<group>"; };
+		A42277245BE0348144DFFFA1 /* Foundation_NSInvocation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSInvocation.h; sourceTree = "<group>"; };
+		A4660CA9D75B01E911AE7BB3 /* UIKit_UIPopoverSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPopoverSupport.h; sourceTree = "<group>"; };
+		A46CCCBBC4131100463C45D8 /* UIKit_NSTextLayoutManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextLayoutManager.h; sourceTree = "<group>"; };
+		A4FC88EC4B3D369EAC54C1FC /* UIKit_UIPinchGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPinchGestureRecognizer.h; sourceTree = "<group>"; };
+		A500952A20693543B7E8115B /* CoreGraphics_CGContext.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGContext.h; sourceTree = "<group>"; };
+		A59552BE7FB1E4023B29AED2 /* UIKit_UIBarCommon.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarCommon.h; sourceTree = "<group>"; };
+		A5E1606C9FB693929176A570 /* UIKit_UIVisualEffectView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIVisualEffectView.h; sourceTree = "<group>"; };
+		A5FC59719FEE7000C7EB7751 /* UIKit_UIAccessibility.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibility.h; sourceTree = "<group>"; };
+		A68C66A1DA5315EA326DEEE4 /* UIKit_UITableViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITableViewController.h; sourceTree = "<group>"; };
+		A71A67332EA6251DA9BDEFCA /* UIKit_UIResponder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIResponder.h; sourceTree = "<group>"; };
+		A760068C9F6388DB04786BC8 /* QuartzCore_CADisplayLink.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CADisplayLink.h; sourceTree = "<group>"; };
+		A761855A8FC3C6BADED07EEA /* PointerSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PointerSupport.m; sourceTree = "<group>"; };
+		A801BD55002A75C35EC7F56C /* UIKit_UIWritingToolsCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWritingToolsCoordinator.h; sourceTree = "<group>"; };
+		A80F609C16B87EFB3626670E /* Foundation_NSHTTPCookie.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHTTPCookie.h; sourceTree = "<group>"; };
+		A8668094B47548A53A7DC68C /* Foundation_NSKeyValueObserving.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueObserving.h; sourceTree = "<group>"; };
+		A8C2B5EFB874AB9585FE4608 /* CoreFoundation_CFError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFError.h; sourceTree = "<group>"; };
+		A8E6B6D9EBE50006EA9D6691 /* UIKit_UIFocusSystem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocusSystem.h; sourceTree = "<group>"; };
+		A929B5A14E536ACB4BD4E64F /* UIKit_UIPencilInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPencilInteraction.h; sourceTree = "<group>"; };
+		A9393E226381FFEC81FF62D5 /* UIKit_NSDataAsset.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSDataAsset.h; sourceTree = "<group>"; };
+		AA2AED282029F6F4C42C2AC4 /* UIKit_UICellConfigurationState.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICellConfigurationState.h; sourceTree = "<group>"; };
+		AA30B72C6A2EB98C849B4FED /* CoreGraphics_CGITUToneMapping.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGITUToneMapping.h; sourceTree = "<group>"; };
+		AA444807405A19F861174A49 /* UIKit_UISegmentedControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISegmentedControl.h; sourceTree = "<group>"; };
+		AAE4B3A8F8BC618E397244BB /* UIKit_UITextFormattingViewControllerChangeValue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingViewControllerChangeValue.h; sourceTree = "<group>"; };
+		AB12D7A0C23C0061A92121B6 /* Foundation_NSSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSSet.h; sourceTree = "<group>"; };
+		AB1FA0BBC504AE0E7B43073D /* UIKit_NSTextSelection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextSelection.h; sourceTree = "<group>"; };
+		ABB236985685A3CB73AE7425 /* CoreVideo_CVReturn.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVReturn.h; sourceTree = "<group>"; };
+		ABD72CAD86FD4258BDE2FA43 /* Foundation_NSXMLParser.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSXMLParser.h; sourceTree = "<group>"; };
+		AD780CA10F543AA74EEC210D /* CoreGraphics_CGGradient.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGGradient.h; sourceTree = "<group>"; };
+		AD7BC5269EB65A8DB170AC79 /* CoreFoundation_CFBag.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFBag.h; sourceTree = "<group>"; };
+		AEB51AAF400C904D18BF4923 /* UIKit_NSTextContentManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextContentManager.h; sourceTree = "<group>"; };
+		AEE02A1859DE13F6589908F4 /* Foundation_NSLocalizedNumberFormatRule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLocalizedNumberFormatRule.h; sourceTree = "<group>"; };
+		B058B3647B10EA13F457A4C9 /* UIKit_NSLayoutConstraint.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSLayoutConstraint.h; sourceTree = "<group>"; };
+		B06D9120C2914D0350F3D726 /* QuartzCore_CATransaction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CATransaction.h; sourceTree = "<group>"; };
+		B0754DDE3168E215191D52AB /* UIKit_UIDropInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDropInteraction.h; sourceTree = "<group>"; };
+		B1382C321A471C886E40CD75 /* UIKit_UIGeometry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGeometry.h; sourceTree = "<group>"; };
+		B1A186365E59BB7FAFE4FA91 /* UIKit_UITabSidebarItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabSidebarItem.h; sourceTree = "<group>"; };
+		B213393CB618DDB05524275F /* UIKit_UITrackingLayoutGuide.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITrackingLayoutGuide.h; sourceTree = "<group>"; };
+		B263C8823AEB40E42481E27A /* CoreGraphics_CGError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGError.h; sourceTree = "<group>"; };
+		B33D46518ED5F289AEC9F59F /* Foundation_NSKeyValueSharedObservers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueSharedObservers.h; sourceTree = "<group>"; };
+		B449B94A449512BA9CDC1709 /* UIKit_UITextCursorView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextCursorView.h; sourceTree = "<group>"; };
+		B482F9CDD1415405C4BFD63B /* UIKit_UISwipeGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISwipeGestureRecognizer.h; sourceTree = "<group>"; };
+		B4BA5D0AF508510943B66917 /* Symbols_NSSymbolEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Symbols_NSSymbolEffect.h; sourceTree = "<group>"; };
+		B4BA7D830C791DF70284A0EC /* Foundation_NSFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFormatter.h; sourceTree = "<group>"; };
+		B50A903B92735E0C49EDF6ED /* UIKit_UIActionSheet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActionSheet.h; sourceTree = "<group>"; };
+		B57B08A0DDFC62312C130375 /* UIKit_UIPrintPaper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintPaper.h; sourceTree = "<group>"; };
+		B585903AEA57D64B752E02EA /* CoreGraphics_CGPDFDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFDictionary.h; sourceTree = "<group>"; };
+		B59C3A44060F1162EF99F842 /* UIKit_UIOrientation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIOrientation.h; sourceTree = "<group>"; };
+		B5D8A0D70BA5ED3C386E6284 /* CoreFoundation_CFByteOrder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFByteOrder.h; sourceTree = "<group>"; };
+		B6A3A2C40615D48F7C405716 /* Foundation_NSCharacterSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCharacterSet.h; sourceTree = "<group>"; };
+		B7B1EDC6B747367835719F74 /* Foundation_NSLinguisticTagger.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLinguisticTagger.h; sourceTree = "<group>"; };
+		B89AA070DD7F03D1206EE4CB /* UIKit_UIDocumentBrowserViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentBrowserViewController.h; sourceTree = "<group>"; };
+		B8B9C828CEEF297F32AA20E5 /* Security_SecProtocolMetadata.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecProtocolMetadata.h; sourceTree = "<group>"; };
+		B8E6B1E7A1966BE21FA29FBD /* UIKit_UIPresentationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPresentationController.h; sourceTree = "<group>"; };
+		B946CBBEFCAFA7A413B48BC4 /* UIKit_UIContextualAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContextualAction.h; sourceTree = "<group>"; };
+		B949C91A723431D90F4AB824 /* CoreGraphics_CGShading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGShading.h; sourceTree = "<group>"; };
+		B958E8EEEB38624FB834B9A9 /* Foundation_NSDateInterval.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDateInterval.h; sourceTree = "<group>"; };
+		B9CD1A4BFB7308090BC813F4 /* UIKit_UIPasteConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPasteConfiguration.h; sourceTree = "<group>"; };
+		B9CE9C4539A3C6F299DBD02C /* UIKit_UIUserNotificationSettings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIUserNotificationSettings.h; sourceTree = "<group>"; };
+		B9CF7C18AE4534618E2FDB5C /* CoreVideo_CVOpenGLESTextureCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVOpenGLESTextureCache.h; sourceTree = "<group>"; };
+		BAB71210368047397F0D2F53 /* UIKit_UIPrintInteractionController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintInteractionController.h; sourceTree = "<group>"; };
+		BB159DDFC579028E4CE7AC67 /* CoreVideo_CVMetalTextureCache.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVMetalTextureCache.h; sourceTree = "<group>"; };
+		BB35FBF397A4E6D12841E605 /* UIKit_UIBarButtonItemAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarButtonItemAppearance.h; sourceTree = "<group>"; };
+		BB3CDE9D1AE59550C43C439C /* Foundation_NSNetServices.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSNetServices.h; sourceTree = "<group>"; };
+		BBB053AD67AC188F708C57AF /* UIKit_UISceneSessionActivationRequest.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneSessionActivationRequest.h; sourceTree = "<group>"; };
+		BBC1E4E769F3A96A5B481AEB /* UIKit_UINib.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINib.h; sourceTree = "<group>"; };
+		BBD1D42CC7E9A1AAEC04102D /* Foundation_NSDictionary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDictionary.h; sourceTree = "<group>"; };
+		BC2AA7B7FE5948276284020F /* CoreFoundation_CFMachPort.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFMachPort.h; sourceTree = "<group>"; };
+		BC5F6161550308742DC366A9 /* UIKit_UISearchTextField.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISearchTextField.h; sourceTree = "<group>"; };
+		BE2E5D9237C2DF558175D080 /* CoreImage_CIFilter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIFilter.h; sourceTree = "<group>"; };
+		BE710514F8A1C6EFDF34D15E /* CoreGraphics_CGColorConversionInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColorConversionInfo.h; sourceTree = "<group>"; };
+		C13B63317A4088C098184E09 /* CoreGraphics_CGPDFPage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFPage.h; sourceTree = "<group>"; };
+		C21A03CA76C24F2BA0502C2F /* UIKit_UIViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewController.h; sourceTree = "<group>"; };
+		C25928F5595399921EDEC1B5 /* CFNetwork_CFSocketStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFSocketStream.h; sourceTree = "<group>"; };
+		C2851538F015CE93B2141B41 /* CoreGraphics_CGPDFOperatorTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFOperatorTable.h; sourceTree = "<group>"; };
+		C2A2409ABD1C5ABFED56A03C /* allprotos.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = allprotos.h; sourceTree = "<group>"; };
+		C2B0DEB4BE4C13A855B08528 /* UIKit_UIScribbleInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScribbleInteraction.h; sourceTree = "<group>"; };
+		C2E5F34A4A378953C198AA00 /* CoreGraphics_CGConvertColorDataWithFormat.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGConvertColorDataWithFormat.h; sourceTree = "<group>"; };
+		C366829052DFDA4A597BB507 /* CoreFoundation_CFRunLoop.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFRunLoop.h; sourceTree = "<group>"; };
+		C42C408E9841DDA6BF8FCA6B /* Foundation_NSByteCountFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSByteCountFormatter.h; sourceTree = "<group>"; };
+		C4B9F13B73803FCFF9691E74 /* CheckoutiOSComponents_CKOBridgeFacade.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CheckoutiOSComponents_CKOBridgeFacade.h; sourceTree = "<group>"; };
+		C4BA3A7F5F3124FF5D9822F4 /* UIKit_UIDragItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDragItem.h; sourceTree = "<group>"; };
+		C4E476D3AB2E9150DE083F3C /* CoreVideo_CVBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVBuffer.h; sourceTree = "<group>"; };
+		C59A1BD1D0BDE5F2C2AE60BE /* UIKit_UIContentConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentConfiguration.h; sourceTree = "<group>"; };
+		C5DE2D988A87FA1089968043 /* UIKit_UIFocus.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFocus.h; sourceTree = "<group>"; };
+		C64ED2756D1694321D674A6D /* UIKit_NSDiffableDataSourceSectionSnapshot.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSDiffableDataSourceSectionSnapshot.h; sourceTree = "<group>"; };
+		C6B9F451DFC33FC54E8EC2C1 /* UIKit_UICollectionViewCompositionalLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewCompositionalLayout.h; sourceTree = "<group>"; };
+		C6F8C90D48D1C5EA3C44E059 /* UIKit_UICollectionLayoutList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionLayoutList.h; sourceTree = "<group>"; };
+		C71FF58BCC038D54176E60B8 /* CoreGraphics_CGAffineTransform.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGAffineTransform.h; sourceTree = "<group>"; };
+		C77FF2B9072D6223BC0C0399 /* UIKit_UIWindowScenePlacement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowScenePlacement.h; sourceTree = "<group>"; };
+		C78E6E8323E4A5DD84E75492 /* UIKit_UIVibrancyEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIVibrancyEffect.h; sourceTree = "<group>"; };
+		C812CAE52F6E44816BAB7BF6 /* UIKit_NSTextStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextStorage.h; sourceTree = "<group>"; };
+		C82012DBEBD000D38673F59C /* Foundation_NSCoder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCoder.h; sourceTree = "<group>"; };
+		C83E10ED28F253661F372E2C /* UIKit_UIGraphicsPDFRenderer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGraphicsPDFRenderer.h; sourceTree = "<group>"; };
+		C844454DF2ED04BE087E552F /* UIKit_UIDragPreview.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDragPreview.h; sourceTree = "<group>"; };
+		C86EC0FD4361BBA2B7918F27 /* UIKit_UIGuidedAccess.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGuidedAccess.h; sourceTree = "<group>"; };
+		C8FD3DEAD93DC5063069ED9A /* UIKit_UIAction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAction.h; sourceTree = "<group>"; };
+		C98DC9D5B948F3CC0F6672A7 /* CoreImage_CIImageProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIImageProvider.h; sourceTree = "<group>"; };
+		CA17A39E77F46BA9DA964D2C /* UIKit_UIScrollView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScrollView.h; sourceTree = "<group>"; };
+		CA79273D08B889CE24BBAD53 /* UIKit_UIViewControllerTransitioning.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewControllerTransitioning.h; sourceTree = "<group>"; };
+		CA8AB41A6D2C59CEE1BC12ED /* UIKit_UIEventAttribution.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIEventAttribution.h; sourceTree = "<group>"; };
+		CA9D7B1A2AE896A8AA693C57 /* UIKit_UIBarAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarAppearance.h; sourceTree = "<group>"; };
+		CB2D3A97AB9BC9F50FFACE89 /* Foundation_NSMetadataAttributes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMetadataAttributes.h; sourceTree = "<group>"; };
+		CB570A60658776D3D7EDDC7C /* Foundation_NSUndoManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUndoManager.h; sourceTree = "<group>"; };
+		CB5B18ABD34AD62B191E1DBA /* Foundation_NSFileVersion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileVersion.h; sourceTree = "<group>"; };
+		CC573B03A55A91A8EEDC37E5 /* UIKit_UICollisionBehavior.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollisionBehavior.h; sourceTree = "<group>"; };
+		CC8EDDBC94CCD9D29D3572C5 /* CoreGraphics_CGPDFContentStream.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFContentStream.h; sourceTree = "<group>"; };
+		CDCA6529E75895A62C4F47F4 /* CoreVideo_CVImageBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVImageBuffer.h; sourceTree = "<group>"; };
+		CE265E6ED6E6D314FA08670C /* Foundation_NSFileHandle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileHandle.h; sourceTree = "<group>"; };
+		CE5F4E997A9C8149C5E1D9E9 /* Foundation_NSMeasurementFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSMeasurementFormatter.h; sourceTree = "<group>"; };
+		CF5E00C8AD6786A3E410205A /* UIKit_NSTextList.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextList.h; sourceTree = "<group>"; };
+		CF9E671C4FF8B0135F1884C5 /* UIKit_UIDocumentMenuViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentMenuViewController.h; sourceTree = "<group>"; };
+		D091E314C233C17DB4AF7FEF /* UIKit_UICalendarSelection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarSelection.h; sourceTree = "<group>"; };
+		D1339F2D06E96E1C5E6D2606 /* Foundation_NSCompoundPredicate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSCompoundPredicate.h; sourceTree = "<group>"; };
+		D15CC89AA12F0AA7247F18A9 /* UIKit_UISceneEnhancedStateRestoration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneEnhancedStateRestoration.h; sourceTree = "<group>"; };
+		D22A4106E7DD902FC03A42D4 /* Foundation_NSTermOfAddress.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSTermOfAddress.h; sourceTree = "<group>"; };
+		D26AA97EEB0F5AE4E2620EA3 /* UIKit_UIFindSession.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIFindSession.h; sourceTree = "<group>"; };
+		D38E72D5CD5E946FDBFB1324 /* UIKit_UIUpdateActionPhase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIUpdateActionPhase.h; sourceTree = "<group>"; };
+		D3C0015D1E766F9D99741151 /* UIKit_UITextField.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextField.h; sourceTree = "<group>"; };
+		D3FF099E7A5EB8A092D434EF /* UIKit_UIBackgroundConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBackgroundConfiguration.h; sourceTree = "<group>"; };
+		D45F334D05B412C5AAC0992C /* CoreImage_CIDetector.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIDetector.h; sourceTree = "<group>"; };
+		D4F92DEB15873A598722F57E /* UIKit_UIPrinter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrinter.h; sourceTree = "<group>"; };
+		D50A9C2BB9DB244ED52CA4EA /* UIKit_UITabBar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabBar.h; sourceTree = "<group>"; };
+		D52CD2EF06712ACC3A4D8E8C /* Foundation_NSFileCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileCoordinator.h; sourceTree = "<group>"; };
+		D5346DD644517F93154CEA2B /* UIKit_UIPointerStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPointerStyle.h; sourceTree = "<group>"; };
+		D5D73FFD5A35142814ECBF00 /* UIKit_UIRotationGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIRotationGestureRecognizer.h; sourceTree = "<group>"; };
+		D635B835A8D86B36F3717EAA /* UIKit_UIStateRestoration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStateRestoration.h; sourceTree = "<group>"; };
+		D6D5F443CEA30B0EE819E06B /* UIKit_UISwitch.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISwitch.h; sourceTree = "<group>"; };
+		D75D005E8078F4921B417701 /* UIKit_UIDocumentInteractionController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentInteractionController.h; sourceTree = "<group>"; };
+		D773A8B7CECE9FD072703C1C /* UIKit_UICollectionViewFlowLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewFlowLayout.h; sourceTree = "<group>"; };
+		D781E5FF722E619C3781B132 /* UIKit_UIPopoverPresentationControllerSourceItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPopoverPresentationControllerSourceItem.h; sourceTree = "<group>"; };
+		D8D6646B8C4F9C17B1C5934E /* UIKit_UICollectionViewListCell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewListCell.h; sourceTree = "<group>"; };
+		D9AB6976FBF19D8E452B0D0C /* UIKit_UIImagePickerController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImagePickerController.h; sourceTree = "<group>"; };
+		D9FEC845DF898031433C701B /* Foundation_NSDecimal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSDecimal.h; sourceTree = "<group>"; };
+		DAB04760DC84424CB5B9ADC4 /* Foundation_NSURLCredentialStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLCredentialStorage.h; sourceTree = "<group>"; };
+		DAC5EEA8E01F2E148ADEF46C /* UIKit_UIPrinterPickerController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrinterPickerController.h; sourceTree = "<group>"; };
+		DAFA84F7F83AD4C088B6F6C1 /* CheckoutiOSComponents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CheckoutiOSComponents.framework; path = "../gen-src/CheckoutiOSComponents/thirdparty/CheckoutiOSComponents.xcframework/ios-arm64/CheckoutiOSComponents.framework"; sourceTree = "<group>"; };
+		DB56B1BB4FE917C75A13B55F /* UIKit_UIScene.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIScene.h; sourceTree = "<group>"; };
+		DB6FB4D3215ECB1928D81DCE /* parts_sa */ = {isa = PBXFileReference; lastKnownFileType = text; path = parts_sa; sourceTree = "<group>"; };
+		DC0D9A460BD662D428E69F74 /* UIKit_UITextChecker.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextChecker.h; sourceTree = "<group>"; };
+		DCBDBB268ACC3E8900B130B1 /* CoreImage_CIColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CIColor.h; sourceTree = "<group>"; };
+		DCC351B804BA802E92977096 /* CFNetwork_CFHTTPAuthentication.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CFNetwork_CFHTTPAuthentication.h; sourceTree = "<group>"; };
+		DD38EE19D017573B64A586D7 /* UIKit_UILongPressGestureRecognizer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILongPressGestureRecognizer.h; sourceTree = "<group>"; };
+		DD825D5017CA31DF35882763 /* UIKit_UIAppearance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAppearance.h; sourceTree = "<group>"; };
+		DDC4DB9179B2F3E96C2F8C19 /* UIKit_UITabBarController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITabBarController.h; sourceTree = "<group>"; };
+		DE4D49AFCF0E2BBA9F0CA3F2 /* Foundation_NSURLConnection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLConnection.h; sourceTree = "<group>"; };
+		DE66FBC52F9D2AD5444D156B /* Security_SecCertificate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecCertificate.h; sourceTree = "<group>"; };
+		DFB084FA0AC6BC876A2A47F5 /* CoreGraphics_CGFunction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGFunction.h; sourceTree = "<group>"; };
+		E03FC2939EBFEE8521282CAA /* OpenGLES_EAGL.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenGLES_EAGL.h; sourceTree = "<group>"; };
+		E072C7DD1A667BC8AB3A26BF /* CoreFoundation_CFURLEnumerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFURLEnumerator.h; sourceTree = "<group>"; };
+		E0EE90DA5BB882D024594EB9 /* UIKit_UIWindowSceneGeometryPreferencesIOS.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneGeometryPreferencesIOS.h; sourceTree = "<group>"; };
+		E145D9C310BE65DC1FB6C57B /* Security_SecRandom.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecRandom.h; sourceTree = "<group>"; };
+		E150A6A511222CCD36BBEE0F /* UIKit_UIBehavioralStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBehavioralStyle.h; sourceTree = "<group>"; };
+		E20B5F85EEAC3E854D5CE0F1 /* Foundation_NSEnumerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSEnumerator.h; sourceTree = "<group>"; };
+		E20BBB6CCD2EDD76BB4AB670 /* UIKit_UISelectionFeedbackGenerator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISelectionFeedbackGenerator.h; sourceTree = "<group>"; };
+		E2AB9E78260D46A32259D5E3 /* UIKit_UIBlurEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBlurEffect.h; sourceTree = "<group>"; };
+		E30B8FC83904C44ECB43F137 /* ImageIO_CGImageDestination.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageIO_CGImageDestination.h; sourceTree = "<group>"; };
+		E32E2D18D595DF8C4765CE08 /* UIKit_UIAccessibilityCustomRotor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityCustomRotor.h; sourceTree = "<group>"; };
+		E3656F1AF1891DC9C42AF33C /* UIKit_UILocalizedIndexedCollation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UILocalizedIndexedCollation.h; sourceTree = "<group>"; };
+		E4517F591E3FC5953EC83ED0 /* UIKit_UIDiffableDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDiffableDataSource.h; sourceTree = "<group>"; };
+		E4899B4598F52CCFAE1F281C /* UIKit_UIWindowSceneActivationConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneActivationConfiguration.h; sourceTree = "<group>"; };
+		E4926C2F5DF9F0FD1C542E15 /* UIKit_NSItemProvider_UIKitAdditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSItemProvider_UIKitAdditions.h; sourceTree = "<group>"; };
+		E4ADD0CC2D035C4BDB3DA6B6 /* UIKit_UIUserActivity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIUserActivity.h; sourceTree = "<group>"; };
+		E4B70A232BAA43EBEC1697EB /* NFIDevice.gyp */ = {isa = PBXFileReference; explicitFileType = sourcecode; path = NFIDevice.gyp; sourceTree = "<group>"; };
+		E4E148487813208A1AC42024 /* UIKit_UITableView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITableView.h; sourceTree = "<group>"; };
+		E5C4B8979785FD4D64EB3D87 /* CoreFoundation_CFCalendar.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCalendar.h; sourceTree = "<group>"; };
+		E656B23FDBAD09799ADB5C4B /* QuartzCore_CAMediaTiming.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAMediaTiming.h; sourceTree = "<group>"; };
+		E65C4EDB5ACF2EA9884F13CA /* UIKit_NSLayoutManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSLayoutManager.h; sourceTree = "<group>"; };
+		E68ABDA246ACFFC4DFA07144 /* ImageIO_CGImageProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ImageIO_CGImageProperties.h; sourceTree = "<group>"; };
+		E69CD1DF8C2CAF40B43B3649 /* UIKit_UICalendarSelectionMultiDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarSelectionMultiDate.h; sourceTree = "<group>"; };
+		E6AA063AFAC25896710DE2FF /* CoreFoundation_CFCGTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFCGTypes.h; sourceTree = "<group>"; };
+		E76E531D145E8DA07DF96377 /* UIKit_UIPrintInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintInfo.h; sourceTree = "<group>"; };
+		E78C07CF8712F845DA9014A8 /* UIKit_UIBarButtonItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarButtonItem.h; sourceTree = "<group>"; };
+		E7F6447C8591997EF30B66E0 /* CoreGraphics_CGPattern.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPattern.h; sourceTree = "<group>"; };
+		E7FEFFBEDC04C82FC3C33641 /* UIKit_UITextCursorDropPositionAnimator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextCursorDropPositionAnimator.h; sourceTree = "<group>"; };
+		E85EC72C3CC3B7B759B24E45 /* UIKit_UINavigationItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINavigationItem.h; sourceTree = "<group>"; };
+		E8DFB312B0FB17A1F205858F /* Foundation_NSIndexSet.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSIndexSet.h; sourceTree = "<group>"; };
+		E910631BF57BC83D00094E7A /* Foundation_NSFileManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSFileManager.h; sourceTree = "<group>"; };
+		E926ADB18CA9776712212D8F /* CoreFoundation_CFTimeZone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFTimeZone.h; sourceTree = "<group>"; };
+		E9482ED2CD61D4F2BA33C9E0 /* UIKit_NSTextContainer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextContainer.h; sourceTree = "<group>"; };
+		EA2D2211A0BCAEA96A8CD8B6 /* Foundation_NSByteOrder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSByteOrder.h; sourceTree = "<group>"; };
+		EAA6CBCFFE4CEC38452E049B /* UIKit_UITextSelectionHighlightView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextSelectionHighlightView.h; sourceTree = "<group>"; };
+		EAC07BDF06B15C85EEEA8C02 /* UIKit_UIRegion.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIRegion.h; sourceTree = "<group>"; };
+		EADF60334292369EEA7479D0 /* UIKit_UITextSelectionHandleView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextSelectionHandleView.h; sourceTree = "<group>"; };
+		EBD5CE6AB0835609FE9B0C77 /* Foundation_NSArray.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSArray.h; sourceTree = "<group>"; };
+		ECCA02CCD4CB6B1500AC2696 /* CoreFoundation_CFDateFormatter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDateFormatter.h; sourceTree = "<group>"; };
+		ECD2A0793A9DDD8941169678 /* UIKit_UIDocumentViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentViewController.h; sourceTree = "<group>"; };
+		ED195B0E26581E4056DC1120 /* CallbackSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CallbackSupport.m; sourceTree = "<group>"; };
+		ED4CD20CCFCFE7096918210F /* UIKit_UIHoverStyle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIHoverStyle.h; sourceTree = "<group>"; };
+		EDA355CBC2C81F1C30195C35 /* FileProvider_NSFileProviderExtension.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileProvider_NSFileProviderExtension.h; sourceTree = "<group>"; };
+		EE2D71058CAFFD4D73856E19 /* UIKit_UIGraphicsRendererSubclass.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIGraphicsRendererSubclass.h; sourceTree = "<group>"; };
+		EE4148412F7B3AA096A5FE5F /* UIKit_UIAlertView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAlertView.h; sourceTree = "<group>"; };
+		EEFF327D25228155241B7985 /* UIKit_NSTextElement.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextElement.h; sourceTree = "<group>"; };
+		EF5C8902C6D90B56A2BDB0C2 /* UIKit_UIStoryboard.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStoryboard.h; sourceTree = "<group>"; };
+		EF5D645C3A6FB53B6134FF9F /* UIKit_UISceneOptions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UISceneOptions.h; sourceTree = "<group>"; };
+		EF7D5F8020035E6F55C21344 /* CheckoutiOSComponents_CheckoutiOSComponents.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CheckoutiOSComponents_CheckoutiOSComponents.m; sourceTree = "<group>"; };
+		EFCA83E7F586CB0284FC3BCC /* UIKit_UICalendarViewDecoration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICalendarViewDecoration.h; sourceTree = "<group>"; };
+		F2897AAA5125B715874A65F4 /* CoreGraphics_CGPDFObject.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFObject.h; sourceTree = "<group>"; };
+		F2A3DE41F691225459DE50BE /* CoreGraphics_CGColor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGColor.h; sourceTree = "<group>"; };
+		F2DB61260D8FCBD1C756F37C /* Foundation_NSKeyValueCoding.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSKeyValueCoding.h; sourceTree = "<group>"; };
+		F336B9D35056A8B2E73B3A30 /* UIKit_UINavigationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UINavigationController.h; sourceTree = "<group>"; };
+		F3A75710B79D96B9D5053F8B /* UIKit_UITextFormattingCoordinator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextFormattingCoordinator.h; sourceTree = "<group>"; };
+		F3EE92A85FE50648DF43DB6A /* UIKit_NSTextRange.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_NSTextRange.h; sourceTree = "<group>"; };
+		F46F2BC035ACE48170ADE549 /* UIKit_UIActivityItemsConfigurationReading.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityItemsConfigurationReading.h; sourceTree = "<group>"; };
+		F484FB961672464686623EE7 /* UIKit_UIWindow.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindow.h; sourceTree = "<group>"; };
+		F4BB374C5EA6C5B06980F9BD /* UIKit_UIActivityItemsConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityItemsConfiguration.h; sourceTree = "<group>"; };
+		F521779BCC30C3DCD43129EE /* CoreFoundation_CFPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFPreferences.h; sourceTree = "<group>"; };
+		F559F93AEE67610D4A3608FC /* UIKit_UIMotionEffect.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIMotionEffect.h; sourceTree = "<group>"; };
+		F586C9AAC7451A8A25765EC6 /* UIKit_UIStackView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIStackView.h; sourceTree = "<group>"; };
+		F5A93C9D4B86725076CF638A /* UIKit_UIViewPropertyAnimator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIViewPropertyAnimator.h; sourceTree = "<group>"; };
+		F6280EF12B447C043D0C394D /* NFICheckoutiOSComponents.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NFICheckoutiOSComponents.h; sourceTree = "<group>"; };
+		F6336895D4C9A3BAAC0C1785 /* Foundation_NSBundle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSBundle.h; sourceTree = "<group>"; };
+		F6782278DDEC0E53959A3080 /* UIKit_UIPointerInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPointerInteraction.h; sourceTree = "<group>"; };
+		F702A80630E4DFEBB91DBCAF /* UIKit_UIAccessibilityAdditions.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIAccessibilityAdditions.h; sourceTree = "<group>"; };
+		F718B6E6E9D7C50660E0ADEC /* UIKit_UIWindowSceneGeometryPreferences.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIWindowSceneGeometryPreferences.h; sourceTree = "<group>"; };
+		F894728B7B4F107E13CDF030 /* CoreGraphics_CGPDFDocument.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreGraphics_CGPDFDocument.h; sourceTree = "<group>"; };
+		F9133B4930A0ED62A6C48CBD /* UIKit_UIContentUnavailableButtonProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIContentUnavailableButtonProperties.h; sourceTree = "<group>"; };
+		F92B50C0F021D58F9D790571 /* UIKit_UIActivityCollaborationModeRestriction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIActivityCollaborationModeRestriction.h; sourceTree = "<group>"; };
+		F951D34C814AAD5DAAC962E9 /* CoreVideo_CVPixelBuffer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreVideo_CVPixelBuffer.h; sourceTree = "<group>"; };
+		F95EF4D484A8D6E0AEC2071D /* CoreFoundation_CFLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFLocale.h; sourceTree = "<group>"; };
+		F9DF500D925D11AC23996B33 /* UIKit_UITextPasteDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITextPasteDelegate.h; sourceTree = "<group>"; };
+		FA1266E6FA916F06802C1792 /* Foundation_NSURLResponse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLResponse.h; sourceTree = "<group>"; };
+		FA2A31E249DCD773343C179E /* UIKit_UIBarButtonItemGroup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIBarButtonItemGroup.h; sourceTree = "<group>"; };
+		FA2D86D600F45346049792E7 /* UIKit_UIPrintError.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPrintError.h; sourceTree = "<group>"; };
+		FA7E88CF9ADE736E54BB23EA /* Foundation_NSJSONSerialization.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSJSONSerialization.h; sourceTree = "<group>"; };
+		FAD072974FBF903049B216A1 /* QuartzCore_CAEmitterLayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuartzCore_CAEmitterLayer.h; sourceTree = "<group>"; };
+		FADCB838DC81F06E6018F07C /* UIKit_UIDocumentProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIDocumentProperties.h; sourceTree = "<group>"; };
+		FB558A807AA146A4777ABFC0 /* UIKit_UIToolTipInteraction.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIToolTipInteraction.h; sourceTree = "<group>"; };
+		FC088928A3601EE2621D9A86 /* UIKit_UIPickerView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIPickerView.h; sourceTree = "<group>"; };
+		FC6DE6FE48C5C8582CBFAB32 /* UIKit_UIInterface.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIInterface.h; sourceTree = "<group>"; };
+		FD5FF1D1E08EC405DF321887 /* Foundation_NSHTTPCookieStorage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSHTTPCookieStorage.h; sourceTree = "<group>"; };
+		FD9B83B199DB1C54A12460A5 /* Security_SecKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Security_SecKey.h; sourceTree = "<group>"; };
+		FDAF6EA5068BC13C3B525460 /* UIKit_UICollectionViewTransitionLayout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UICollectionViewTransitionLayout.h; sourceTree = "<group>"; };
+		FDE51A1D7D5E6686555A3462 /* UIKit_UITraitListEnvironment.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITraitListEnvironment.h; sourceTree = "<group>"; };
+		FDFFBE1F79B42ACE6EE6A372 /* CoreFoundation_CFDate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreFoundation_CFDate.h; sourceTree = "<group>"; };
+		FE4E86D0995C1E1CCB2CD924 /* UIKit_UIImage.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImage.h; sourceTree = "<group>"; };
+		FE9CB75C3AACAEC220DCA776 /* UIKit_UIImageSymbolConfiguration.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIImageSymbolConfiguration.h; sourceTree = "<group>"; };
+		FF06B5B2A2BF087FFEBD7B8F /* Foundation_NSURLProtectionSpace.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSURLProtectionSpace.h; sourceTree = "<group>"; };
+		FF2BF685AA1274F46FD778C3 /* Foundation_NSUserDefaults.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSUserDefaults.h; sourceTree = "<group>"; };
+		FF446DC1F79B096AFCD71DB1 /* Foundation_NSLocale.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Foundation_NSLocale.h; sourceTree = "<group>"; };
+		FF7A82927651794E5836A741 /* CoreImage_CISampler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CoreImage_CISampler.h; sourceTree = "<group>"; };
+		FFADF0B55AF68319C7D6C91E /* UIKit_UIColorWell.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIColorWell.h; sourceTree = "<group>"; };
+		FFD5B86EE0D294FA5629A293 /* UIKit_UITouch.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UITouch.h; sourceTree = "<group>"; };
+		FFE82FFF180A488ED3FF1379 /* UIKit_UIUpdateInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UIKit_UIUpdateInfo.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		889F3D01629FBA3868708A1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B9677433B6CC99787C16BDE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40BA349449DE95707ED52BE9 /* NFIUtility.framework in Frameworks */,
+				6388C32064864475BECD5624 /* CheckoutiOSComponents.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B46C276DD85B0ED1C17C77E /* ../src/NFIUtility */ = {
+			isa = PBXGroup;
+			children = (
+				00332D41D163AA58D64A5AD6 /* CallbackSupport.h */,
+				ED195B0E26581E4056DC1120 /* CallbackSupport.m */,
+				0E9842BE6505547806A3F5C6 /* NFIUtility.h */,
+				A12E11D19AC4AD480C8FAD75 /* PointerSupport.h */,
+				A761855A8FC3C6BADED07EEA /* PointerSupport.m */,
+			);
+			path = ../src/NFIUtility;
+			sourceTree = "<group>";
+		};
+		420E4108158F6B50F0058685 /* Build */ = {
+			isa = PBXGroup;
+			children = (
+				E4B70A232BAA43EBEC1697EB /* NFIDevice.gyp */,
+			);
+			name = Build;
+			sourceTree = "<group>";
+		};
+		4E8A2CABE59103D0B223386A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DAFA84F7F83AD4C088B6F6C1 /* CheckoutiOSComponents.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5F58B92825E59FBCAC743687 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1CCEF422C6EF086D09899952 /* NFIUtility.framework */,
+				02CF474C8440F687A18643AB /* NFICheckoutiOSComponents.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8173914DB48426992940100E /* CheckoutiOSComponents/device */ = {
+			isa = PBXGroup;
+			children = (
+				46F30F1DDAC70A3657D1809E /* CFNetwork_CFFTPStream.h */,
+				DCC351B804BA802E92977096 /* CFNetwork_CFHTTPAuthentication.h */,
+				9C432CB960879441A2531770 /* CFNetwork_CFHTTPMessage.h */,
+				5AF378A2BA6D133840A58988 /* CFNetwork_CFHTTPStream.h */,
+				8FC7600B64577E90147B7F90 /* CFNetwork_CFHost.h */,
+				9E48E50642AE8C82EF615FA8 /* CFNetwork_CFNetDiagnostics.h */,
+				8D7F3D7AE3C7BA60EDB126E0 /* CFNetwork_CFNetServices.h */,
+				0CFC2BFCA8E8C80133AA7451 /* CFNetwork_CFNetworkErrors.h */,
+				95709F4D5BB188714666A76C /* CFNetwork_CFProxySupport.h */,
+				C25928F5595399921EDEC1B5 /* CFNetwork_CFSocketStream.h */,
+				C4B9F13B73803FCFF9691E74 /* CheckoutiOSComponents_CKOBridgeFacade.h */,
+				0C6815C4ECC857A34893F47D /* CheckoutiOSComponents_CKOBridgeFacade.m */,
+				8EBFDF9969BCA42BBFE9D202 /* CheckoutiOSComponents_CheckoutiOSComponents.h */,
+				EF7D5F8020035E6F55C21344 /* CheckoutiOSComponents_CheckoutiOSComponents.m */,
+				802CF2617F573AECB072B0B3 /* CoreFoundation_CFArray.h */,
+				770D7DA8EEAF86C5F4D89CFA /* CoreFoundation_CFAttributedString.h */,
+				AD7BC5269EB65A8DB170AC79 /* CoreFoundation_CFBag.h */,
+				A3F4DCBF188E79ADE30DD917 /* CoreFoundation_CFBase.h */,
+				0AF86B625C247124F9AAB1CB /* CoreFoundation_CFBinaryHeap.h */,
+				46EDA1B99A63A4837E121831 /* CoreFoundation_CFBitVector.h */,
+				0A456917FAF23A1CC7DC2BCE /* CoreFoundation_CFBundle.h */,
+				B5D8A0D70BA5ED3C386E6284 /* CoreFoundation_CFByteOrder.h */,
+				E6AA063AFAC25896710DE2FF /* CoreFoundation_CFCGTypes.h */,
+				E5C4B8979785FD4D64EB3D87 /* CoreFoundation_CFCalendar.h */,
+				20296636322CE51D98119B47 /* CoreFoundation_CFCharacterSet.h */,
+				42AB37FF766650257904F35A /* CoreFoundation_CFData.h */,
+				FDFFBE1F79B42ACE6EE6A372 /* CoreFoundation_CFDate.h */,
+				ECCA02CCD4CB6B1500AC2696 /* CoreFoundation_CFDateFormatter.h */,
+				39E88B88707A7787B02E832F /* CoreFoundation_CFDictionary.h */,
+				A8C2B5EFB874AB9585FE4608 /* CoreFoundation_CFError.h */,
+				91D24D914827E87DDDAA8B75 /* CoreFoundation_CFFileDescriptor.h */,
+				160DA6E960EADA4140232A79 /* CoreFoundation_CFFileSecurity.h */,
+				F95EF4D484A8D6E0AEC2071D /* CoreFoundation_CFLocale.h */,
+				BC2AA7B7FE5948276284020F /* CoreFoundation_CFMachPort.h */,
+				37FD669EE70ECD1AE1D041BC /* CoreFoundation_CFMessagePort.h */,
+				6B16AC114F157465A5CE7859 /* CoreFoundation_CFNotificationCenter.h */,
+				A20F5A402AF9224962B43A42 /* CoreFoundation_CFNumber.h */,
+				6AB2D9C33C76FA176B531BB5 /* CoreFoundation_CFNumberFormatter.h */,
+				1E3193F91D917AFFC22D8B20 /* CoreFoundation_CFPlugIn.h */,
+				F521779BCC30C3DCD43129EE /* CoreFoundation_CFPreferences.h */,
+				5E6B073305802D3FDC99C49B /* CoreFoundation_CFPropertyList.h */,
+				C366829052DFDA4A597BB507 /* CoreFoundation_CFRunLoop.h */,
+				513C13D1286C2B3048CEBF00 /* CoreFoundation_CFSet.h */,
+				6295892C0ADA2F427FC46109 /* CoreFoundation_CFSocket.h */,
+				2D190E89C815C57CBA472516 /* CoreFoundation_CFStream.h */,
+				60F61268837A3AA2317CB4B4 /* CoreFoundation_CFString.h */,
+				3C9D245FA4D7DAA7FF0B5D94 /* CoreFoundation_CFStringEncodingExt.h */,
+				3892C258EE9B9E6773868DB9 /* CoreFoundation_CFStringTokenizer.h */,
+				E926ADB18CA9776712212D8F /* CoreFoundation_CFTimeZone.h */,
+				434AFEF0B7E2720141F6A295 /* CoreFoundation_CFTree.h */,
+				81CC55624048A9C44BDAC90E /* CoreFoundation_CFURL.h */,
+				9B4C7881BB06B192D0E735BD /* CoreFoundation_CFURLAccess.h */,
+				E072C7DD1A667BC8AB3A26BF /* CoreFoundation_CFURLEnumerator.h */,
+				0BC27D618BB1B49FE7FA10C1 /* CoreFoundation_CFUUID.h */,
+				5A6D05023517E89F0183CF17 /* CoreFoundation_CFUserNotification.h */,
+				2E2BD68C2D2DE4C1EE519FA0 /* CoreFoundation_CFUtilities.h */,
+				C71FF58BCC038D54176E60B8 /* CoreGraphics_CGAffineTransform.h */,
+				A1DF85BAA3AFFB3722AF43C7 /* CoreGraphics_CGBitmapContext.h */,
+				F2A3DE41F691225459DE50BE /* CoreGraphics_CGColor.h */,
+				BE710514F8A1C6EFDF34D15E /* CoreGraphics_CGColorConversionInfo.h */,
+				A38D4AA285A8594F99E4DC40 /* CoreGraphics_CGColorSpace.h */,
+				A500952A20693543B7E8115B /* CoreGraphics_CGContext.h */,
+				C2E5F34A4A378953C198AA00 /* CoreGraphics_CGConvertColorDataWithFormat.h */,
+				0FC4F4424F21C63B7D92EC6A /* CoreGraphics_CGDataConsumer.h */,
+				1F6DEC1651825E1008BC1262 /* CoreGraphics_CGDataProvider.h */,
+				8326B9ED9C0E259B6A6A3F9D /* CoreGraphics_CGEXRToneMappingGamma.h */,
+				B263C8823AEB40E42481E27A /* CoreGraphics_CGError.h */,
+				983D44A70A4A837E632D4B19 /* CoreGraphics_CGFont.h */,
+				DFB084FA0AC6BC876A2A47F5 /* CoreGraphics_CGFunction.h */,
+				0AB767104A9B5A1B0CD931AC /* CoreGraphics_CGGeometry.h */,
+				AD780CA10F543AA74EEC210D /* CoreGraphics_CGGradient.h */,
+				AA30B72C6A2EB98C849B4FED /* CoreGraphics_CGITUToneMapping.h */,
+				8A90943D969109F3F212BFCF /* CoreGraphics_CGImage.h */,
+				816ACCC55E283656ED701B74 /* CoreGraphics_CGLayer.h */,
+				7C1FB26555E35CF9E11CD19F /* CoreGraphics_CGPDFArray.h */,
+				CC8EDDBC94CCD9D29D3572C5 /* CoreGraphics_CGPDFContentStream.h */,
+				60F4341F71ED256030323409 /* CoreGraphics_CGPDFContext.h */,
+				B585903AEA57D64B752E02EA /* CoreGraphics_CGPDFDictionary.h */,
+				F894728B7B4F107E13CDF030 /* CoreGraphics_CGPDFDocument.h */,
+				F2897AAA5125B715874A65F4 /* CoreGraphics_CGPDFObject.h */,
+				C2851538F015CE93B2141B41 /* CoreGraphics_CGPDFOperatorTable.h */,
+				C13B63317A4088C098184E09 /* CoreGraphics_CGPDFPage.h */,
+				922C9A898948728F3397BED1 /* CoreGraphics_CGPDFScanner.h */,
+				8C652D4225981349447AD04C /* CoreGraphics_CGPDFStream.h */,
+				3085932BF6641841F073A6A7 /* CoreGraphics_CGPDFString.h */,
+				06555F79FDED5B165FDF366F /* CoreGraphics_CGPath.h */,
+				E7F6447C8591997EF30B66E0 /* CoreGraphics_CGPattern.h */,
+				B949C91A723431D90F4AB824 /* CoreGraphics_CGShading.h */,
+				74DAF1B92CDC79473AD88072 /* CoreGraphics_CGToneMapping.h */,
+				A0C7AD0C758175F0E2DE9602 /* CoreImage_CIBarcodeDescriptor.h */,
+				DCBDBB268ACC3E8900B130B1 /* CoreImage_CIColor.h */,
+				080A48FA65D88C82215216CE /* CoreImage_CIContext.h */,
+				D45F334D05B412C5AAC0992C /* CoreImage_CIDetector.h */,
+				3E73A5A43BE8C548DB7DBF8F /* CoreImage_CIFeature.h */,
+				BE2E5D9237C2DF558175D080 /* CoreImage_CIFilter.h */,
+				0182F568587DAFDFB494CD82 /* CoreImage_CIFilterConstructor.h */,
+				086F15B29DF7A6B03AF92A74 /* CoreImage_CIFilterShape.h */,
+				8A2EA67543137C59D6CD98DF /* CoreImage_CIImage.h */,
+				3951640DCF95DD9E0BFE36DE /* CoreImage_CIImageAccumulator.h */,
+				42BE5F79AE57037BAF9329FA /* CoreImage_CIImageProcessor.h */,
+				C98DC9D5B948F3CC0F6672A7 /* CoreImage_CIImageProvider.h */,
+				1E1462028CE2C8118DF5B061 /* CoreImage_CIKernel.h */,
+				9DF113CC89E2F1E183C55051 /* CoreImage_CIRAWFilter.h */,
+				38D425C26F596D68A697A7DD /* CoreImage_CIRAWFilter_Deprecated.h */,
+				869A441A3CC0BBC55E91A1F2 /* CoreImage_CIRenderDestination.h */,
+				FF7A82927651794E5836A741 /* CoreImage_CISampler.h */,
+				996A69F66559B3EE2D354878 /* CoreImage_CIVector.h */,
+				0E8E5A8FCC439B61AAFF9B0A /* CoreText_CTParagraphStyle.h */,
+				4B89AAFB454A6DB495887F84 /* CoreText_CTRun.h */,
+				393937386F11D8B98A638288 /* CoreText_CTRunDelegate.h */,
+				12B4733E23043B08D3E3E38C /* CoreVideo_CVBase.h */,
+				C4E476D3AB2E9150DE083F3C /* CoreVideo_CVBuffer.h */,
+				CDCA6529E75895A62C4F47F4 /* CoreVideo_CVImageBuffer.h */,
+				71B44285057A6B77CD90811E /* CoreVideo_CVMetalBuffer.h */,
+				905CA47B112A8613AEF2A431 /* CoreVideo_CVMetalBufferCache.h */,
+				7AD150479286E615F91B15AC /* CoreVideo_CVMetalTexture.h */,
+				BB159DDFC579028E4CE7AC67 /* CoreVideo_CVMetalTextureCache.h */,
+				9CFE53CF72176097642F0CB4 /* CoreVideo_CVOpenGLESTexture.h */,
+				B9CF7C18AE4534618E2FDB5C /* CoreVideo_CVOpenGLESTextureCache.h */,
+				F951D34C814AAD5DAAC962E9 /* CoreVideo_CVPixelBuffer.h */,
+				117F4780EB813BDE07E7F945 /* CoreVideo_CVPixelBufferIOSurface.h */,
+				06093460AD9A1C271F0F6881 /* CoreVideo_CVPixelBufferPool.h */,
+				0F85E5B8424BFD4613BE68E6 /* CoreVideo_CVPixelFormatDescription.h */,
+				ABB236985685A3CB73AE7425 /* CoreVideo_CVReturn.h */,
+				EDA355CBC2C81F1C30195C35 /* FileProvider_NSFileProviderExtension.h */,
+				27469AB8F2134CBBE0B3E698 /* FileProvider_NSFileProviderItem.h */,
+				26C1E8006C25719C4C03C134 /* Foundation_FoundationErrors.h */,
+				EBD5CE6AB0835609FE9B0C77 /* Foundation_NSArray.h */,
+				45A6BCA5637DC0C190C6B994 /* Foundation_NSAttributedString.h */,
+				736279FC0356C921D00C08FD /* Foundation_NSAutoreleasePool.h */,
+				F6336895D4C9A3BAAC0C1785 /* Foundation_NSBundle.h */,
+				C42C408E9841DDA6BF8FCA6B /* Foundation_NSByteCountFormatter.h */,
+				EA2D2211A0BCAEA96A8CD8B6 /* Foundation_NSByteOrder.h */,
+				818649C2F2212B8F5E0F8515 /* Foundation_NSCache.h */,
+				4FC950772A2F7821B5EC4DCF /* Foundation_NSCalendar.h */,
+				B6A3A2C40615D48F7C405716 /* Foundation_NSCharacterSet.h */,
+				C82012DBEBD000D38673F59C /* Foundation_NSCoder.h */,
+				7D24C68B4E2B417E103A5D11 /* Foundation_NSComparisonPredicate.h */,
+				D1339F2D06E96E1C5E6D2606 /* Foundation_NSCompoundPredicate.h */,
+				679D76D958CF6EC75446A1FD /* Foundation_NSData.h */,
+				8548F10E75459FE2133D1153 /* Foundation_NSDate.h */,
+				1530732CC2C7AE3370174691 /* Foundation_NSDateComponentsFormatter.h */,
+				346A725ED937E3BAFB303837 /* Foundation_NSDateFormatter.h */,
+				B958E8EEEB38624FB834B9A9 /* Foundation_NSDateInterval.h */,
+				8524D9A73E0CBA184482A0F1 /* Foundation_NSDateIntervalFormatter.h */,
+				D9FEC845DF898031433C701B /* Foundation_NSDecimal.h */,
+				8FB300F3D290ADE3866DBCD1 /* Foundation_NSDecimalNumber.h */,
+				BBD1D42CC7E9A1AAEC04102D /* Foundation_NSDictionary.h */,
+				00C00A0F27554BBE9A7D71B5 /* Foundation_NSEnergyFormatter.h */,
+				E20B5F85EEAC3E854D5CE0F1 /* Foundation_NSEnumerator.h */,
+				24DBAE22FE302136533814FC /* Foundation_NSError.h */,
+				04F27497B54F89C2A8B4A9CE /* Foundation_NSException.h */,
+				618BC9B09157040A7FC70A0A /* Foundation_NSExpression.h */,
+				3392FA35E433A52232417A78 /* Foundation_NSExtensionContext.h */,
+				8C5B60EDB10B3EB9CB34C072 /* Foundation_NSExtensionItem.h */,
+				3F0903F873AC0463A0B6E4E1 /* Foundation_NSExtensionRequestHandling.h */,
+				D52CD2EF06712ACC3A4D8E8C /* Foundation_NSFileCoordinator.h */,
+				CE265E6ED6E6D314FA08670C /* Foundation_NSFileHandle.h */,
+				E910631BF57BC83D00094E7A /* Foundation_NSFileManager.h */,
+				4182AFCF85B3768FC45F0C66 /* Foundation_NSFilePresenter.h */,
+				CB5B18ABD34AD62B191E1DBA /* Foundation_NSFileVersion.h */,
+				211DBC0F6FA22BDD39F9CF3A /* Foundation_NSFileWrapper.h */,
+				B4BA7D830C791DF70284A0EC /* Foundation_NSFormatter.h */,
+				A80F609C16B87EFB3626670E /* Foundation_NSHTTPCookie.h */,
+				FD5FF1D1E08EC405DF321887 /* Foundation_NSHTTPCookieStorage.h */,
+				15C308757860AD7107FCA9E3 /* Foundation_NSHashTable.h */,
+				9B820FB1192BE2003C318243 /* Foundation_NSISO8601DateFormatter.h */,
+				59E39528368C162E021D3231 /* Foundation_NSIndexPath.h */,
+				E8DFB312B0FB17A1F205858F /* Foundation_NSIndexSet.h */,
+				833885B3C5CC6DA867213830 /* Foundation_NSInflectionRule.h */,
+				A42277245BE0348144DFFFA1 /* Foundation_NSInvocation.h */,
+				7F2B515A0A4E3B40619E2EB0 /* Foundation_NSItemProvider.h */,
+				FA7E88CF9ADE736E54BB23EA /* Foundation_NSJSONSerialization.h */,
+				F2DB61260D8FCBD1C756F37C /* Foundation_NSKeyValueCoding.h */,
+				A8668094B47548A53A7DC68C /* Foundation_NSKeyValueObserving.h */,
+				B33D46518ED5F289AEC9F59F /* Foundation_NSKeyValueSharedObservers.h */,
+				9F518986DD08606119265777 /* Foundation_NSKeyedArchiver.h */,
+				4FF2A06AD194D5D6305F8BA1 /* Foundation_NSLengthFormatter.h */,
+				B7B1EDC6B747367835719F74 /* Foundation_NSLinguisticTagger.h */,
+				9CAC2CDC478E5C695B7FE49F /* Foundation_NSListFormatter.h */,
+				FF446DC1F79B096AFCD71DB1 /* Foundation_NSLocale.h */,
+				AEE02A1859DE13F6589908F4 /* Foundation_NSLocalizedNumberFormatRule.h */,
+				556DD8190FA2FE2E9D4E316F /* Foundation_NSLock.h */,
+				9C8624A4BDD710805A528C43 /* Foundation_NSMapTable.h */,
+				6C550440908C0A1E379B6F03 /* Foundation_NSMassFormatter.h */,
+				4A65386E4945C2BD9F35244B /* Foundation_NSMeasurement.h */,
+				CE5F4E997A9C8149C5E1D9E9 /* Foundation_NSMeasurementFormatter.h */,
+				2E1091F8EF2CD50DB2842230 /* Foundation_NSMetadata.h */,
+				CB2D3A97AB9BC9F50FFACE89 /* Foundation_NSMetadataAttributes.h */,
+				7EB3D436A485C859FD1A5F70 /* Foundation_NSMethodSignature.h */,
+				25D6FE4CACD1CDBB4D02E45A /* Foundation_NSMorphology.h */,
+				BB3CDE9D1AE59550C43C439C /* Foundation_NSNetServices.h */,
+				4219728B65CA271A7235095A /* Foundation_NSNotification.h */,
+				5631DA1D9554F1BBCB91B97D /* Foundation_NSNotificationQueue.h */,
+				8C0C61DDF32F546A807D565B /* Foundation_NSNull.h */,
+				0D0BF203F7C291FD3F78DF84 /* Foundation_NSNumberFormatter.h */,
+				1B61642F742849D0F9DFE2C7 /* Foundation_NSObjCRuntime.h */,
+				0E270F6646D07F93F5D74A71 /* Foundation_NSObject.h */,
+				22555DCA6190B8E45D789C4F /* Foundation_NSOperation.h */,
+				7F778E80F283A59D0DA73D58 /* Foundation_NSOrderedCollectionChange.h */,
+				60A0CC869FC125F063726EDE /* Foundation_NSOrderedCollectionDifference.h */,
+				83931DDAD45DBA96E63EB83E /* Foundation_NSOrderedSet.h */,
+				61F4C0919E9381627C0BD21F /* Foundation_NSOrthography.h */,
+				7605AD68D8AF54ECC8EE614B /* Foundation_NSPathUtilities.h */,
+				2A383803AD2F44F007A31F2C /* Foundation_NSPersonNameComponents.h */,
+				0AC8537F31582086B82F78E1 /* Foundation_NSPersonNameComponentsFormatter.h */,
+				1931E256887EB1B6DB60ABEA /* Foundation_NSPointerArray.h */,
+				2E4762BD960A72FE71B69AB6 /* Foundation_NSPointerFunctions.h */,
+				09BD8577520F4AAADE181C9A /* Foundation_NSPort.h */,
+				76C69F8639C576B7E6E4BD74 /* Foundation_NSPredicate.h */,
+				33417307C1ECF222872C7BFA /* Foundation_NSProcessInfo.h */,
+				9894AA9BE6D9B088F166E7C3 /* Foundation_NSProgress.h */,
+				6FF2397494D9B245FD124887 /* Foundation_NSPropertyList.h */,
+				08B95C35AD98FD32F9EB7FE5 /* Foundation_NSProxy.h */,
+				30872DBB6A0850AD92605AD9 /* Foundation_NSRange.h */,
+				3A9672E49BEB11C9BAB67A3F /* Foundation_NSRegularExpression.h */,
+				2EEB639C305FD408AB19EC2A /* Foundation_NSRelativeDateTimeFormatter.h */,
+				577F3FF407D87FBAEFB95F3D /* Foundation_NSRunLoop.h */,
+				61D5182EE3500F9B142B8D1F /* Foundation_NSScanner.h */,
+				AB12D7A0C23C0061A92121B6 /* Foundation_NSSet.h */,
+				0F52B8DFDC485C048AEA9F82 /* Foundation_NSSortDescriptor.h */,
+				19C33C34CA9BA43676BAA282 /* Foundation_NSStream.h */,
+				4FE68C21986B41EB129A98E4 /* Foundation_NSString.h */,
+				D22A4106E7DD902FC03A42D4 /* Foundation_NSTermOfAddress.h */,
+				5C02959908F2D466AAC69615 /* Foundation_NSTextCheckingResult.h */,
+				6B9F367740AE3D1F6601827A /* Foundation_NSThread.h */,
+				0D41170A2495FBCF523F1A7E /* Foundation_NSTimeZone.h */,
+				1D957AF4A48C5168EFBF6EAE /* Foundation_NSTimer.h */,
+				76FCB90A827B2CD05D630B78 /* Foundation_NSURL.h */,
+				0B5A5C9FA87459580057D410 /* Foundation_NSURLAuthenticationChallenge.h */,
+				3B84603D570D0FF87ACF32CD /* Foundation_NSURLCache.h */,
+				DE4D49AFCF0E2BBA9F0CA3F2 /* Foundation_NSURLConnection.h */,
+				399821AFF9307E3DEBDF4953 /* Foundation_NSURLCredential.h */,
+				DAB04760DC84424CB5B9ADC4 /* Foundation_NSURLCredentialStorage.h */,
+				17B07A395C8DCEBF0D92FA2B /* Foundation_NSURLError.h */,
+				FF06B5B2A2BF087FFEBD7B8F /* Foundation_NSURLProtectionSpace.h */,
+				428880643C0945089B05B01A /* Foundation_NSURLProtocol.h */,
+				709D082673BD80C429AFB1B7 /* Foundation_NSURLRequest.h */,
+				FA1266E6FA916F06802C1792 /* Foundation_NSURLResponse.h */,
+				1F0012926842CC1A585A949C /* Foundation_NSURLSession.h */,
+				862D16F6890FC8D391C87DE1 /* Foundation_NSUUID.h */,
+				4285D09F35268D153E5D7CCC /* Foundation_NSUbiquitousKeyValueStore.h */,
+				CB570A60658776D3D7EDDC7C /* Foundation_NSUndoManager.h */,
+				7AACC535B0DF0BB4136B13F8 /* Foundation_NSUnit.h */,
+				2857E0CBA57E508358C8FBC9 /* Foundation_NSUserActivity.h */,
+				FF2BF685AA1274F46FD778C3 /* Foundation_NSUserDefaults.h */,
+				3524D51113628B3EA36F532D /* Foundation_NSValue.h */,
+				0A7436D049BC34031A3D1DAF /* Foundation_NSValueTransformer.h */,
+				ABD72CAD86FD4258BDE2FA43 /* Foundation_NSXMLParser.h */,
+				4D79954A78E9166638392DDE /* Foundation_NSXPCConnection.h */,
+				92AFE4FEF4F91CBA3A877531 /* Foundation_NSZone.h */,
+				466804FCA8132AD5BB1B4AF5 /* ImageIO_CGImageAnimation.h */,
+				E30B8FC83904C44ECB43F137 /* ImageIO_CGImageDestination.h */,
+				8A6C189D236F8D842490C796 /* ImageIO_CGImageMetadata.h */,
+				E68ABDA246ACFFC4DFA07144 /* ImageIO_CGImageProperties.h */,
+				114227FA7AF784C2CD61A2E5 /* ImageIO_CGImageSource.h */,
+				8040ED1A3DB7C007A8D57D30 /* Metal_MTLDrawable.h */,
+				9C93940D824D9FDF284BF55F /* Metal_MTLPixelFormat.h */,
+				F6280EF12B447C043D0C394D /* NFICheckoutiOSComponents.h */,
+				4683ABC36706A810D43A1A1A /* NFICheckoutiOSComponentsLoader.h */,
+				529AD8309EC059ECDFFA5403 /* NFICheckoutiOSComponentsLoader.m */,
+				E03FC2939EBFEE8521282CAA /* OpenGLES_EAGL.h */,
+				03438E1752E5EB60CF9B28AA /* OpenGLES_EAGLDrawable.h */,
+				736E7317CF424378FC83AC5A /* QuartzCore_CAAnimation.h */,
+				4AF7B97ADA05EB52200E8BAC /* QuartzCore_CABase.h */,
+				A760068C9F6388DB04786BC8 /* QuartzCore_CADisplayLink.h */,
+				85CB0EAA10E7DD81798FE0F3 /* QuartzCore_CAEAGLLayer.h */,
+				55C752355B01E23773484186 /* QuartzCore_CAEDRMetadata.h */,
+				2AC254E04CAA797BAFAFBF6E /* QuartzCore_CAEmitterCell.h */,
+				FAD072974FBF903049B216A1 /* QuartzCore_CAEmitterLayer.h */,
+				52B968D9BFB15A5FDD7A7B1D /* QuartzCore_CAFrameRateRange.h */,
+				0F76CAD9F75B4DB8B2591068 /* QuartzCore_CAGradientLayer.h */,
+				84DDD3C5583C42D7A3DB70DC /* QuartzCore_CALayer.h */,
+				E656B23FDBAD09799ADB5C4B /* QuartzCore_CAMediaTiming.h */,
+				8D2CBEFDA110DF24F60AD0C4 /* QuartzCore_CAMediaTimingFunction.h */,
+				94AC65EF9EC75E753D0523E9 /* QuartzCore_CAMetalDisplayLink.h */,
+				5E337322854CCAC75047BBCC /* QuartzCore_CAMetalLayer.h */,
+				88BCEB0D6A4182DCAD0614BE /* QuartzCore_CARenderer.h */,
+				3AB602131020F758A6F71FDD /* QuartzCore_CAReplicatorLayer.h */,
+				941278789DEFDBFE4E294834 /* QuartzCore_CAScrollLayer.h */,
+				5EACA3DF42B2BAC5AD2C9E7C /* QuartzCore_CAShapeLayer.h */,
+				0FB53A5806634C5495A38E52 /* QuartzCore_CATextLayer.h */,
+				5320A359C975330F745C6FB8 /* QuartzCore_CATiledLayer.h */,
+				B06D9120C2914D0350F3D726 /* QuartzCore_CATransaction.h */,
+				0EA4831FA4D6B50957CE21E7 /* QuartzCore_CATransform3D.h */,
+				958BAEED5501215AC7467608 /* QuartzCore_CATransformLayer.h */,
+				7F09E9687566E8ACC6AE3F97 /* QuartzCore_CAValueFunction.h */,
+				9A17DC1C2C2279250CE37FC7 /* Security_CipherSuite.h */,
+				3206B8D49B8A2CD255945BB5 /* Security_SecAccessControl.h */,
+				5FD24C5C19F2BAEEA8337EEE /* Security_SecBase.h */,
+				DE66FBC52F9D2AD5444D156B /* Security_SecCertificate.h */,
+				51184B96E6A9DDF4EEB6E964 /* Security_SecIdentity.h */,
+				30505AFC9AD4FB4E6BE87D51 /* Security_SecImportExport.h */,
+				409E9F449CCFFFA7AB744D41 /* Security_SecItem.h */,
+				FD9B83B199DB1C54A12460A5 /* Security_SecKey.h */,
+				79113E2E20AA36387183D8C8 /* Security_SecPolicy.h */,
+				B8B9C828CEEF297F32AA20E5 /* Security_SecProtocolMetadata.h */,
+				62BFCCFA28BD47828B96CF3A /* Security_SecProtocolObject.h */,
+				79C481F2DBC415E89C8799E5 /* Security_SecProtocolOptions.h */,
+				8AD0C8F0E1E6FDD4CA7D0F56 /* Security_SecProtocolTypes.h */,
+				E145D9C310BE65DC1FB6C57B /* Security_SecRandom.h */,
+				389A44ADFD36DB0E53206C1F /* Security_SecSharedCredential.h */,
+				370F82203788B9FA34CB2962 /* Security_SecTrust.h */,
+				191083C62E54D19343A669BE /* Security_SecureTransport.h */,
+				B4BA5D0AF508510943B66917 /* Symbols_NSSymbolEffect.h */,
+				5371F4F0B2A76270399B5AA1 /* UIKit_NSAdaptiveImageGlyph.h */,
+				8DD11217DADFC991AF9D4328 /* UIKit_NSAttributedString.h */,
+				A9393E226381FFEC81FF62D5 /* UIKit_NSDataAsset.h */,
+				C64ED2756D1694321D674A6D /* UIKit_NSDiffableDataSourceSectionSnapshot.h */,
+				9407E971AA869F474F863EAC /* UIKit_NSIndexPath_UIKitAdditions.h */,
+				E4926C2F5DF9F0FD1C542E15 /* UIKit_NSItemProvider_UIKitAdditions.h */,
+				7C4895D7BCDE3B831A66E306 /* UIKit_NSLayoutAnchor.h */,
+				B058B3647B10EA13F457A4C9 /* UIKit_NSLayoutConstraint.h */,
+				E65C4EDB5ACF2EA9884F13CA /* UIKit_NSLayoutManager.h */,
+				394D61D5C4E258F21D3F60D1 /* UIKit_NSParagraphStyle.h */,
+				2C42344C16D5A783CB1C9599 /* UIKit_NSShadow.h */,
+				60CDCB865352F5041510B69D /* UIKit_NSStringDrawing.h */,
+				183A26AB5055045CDAF682FC /* UIKit_NSText.h */,
+				646A5758D39428599D3C3763 /* UIKit_NSTextAttachment.h */,
+				E9482ED2CD61D4F2BA33C9E0 /* UIKit_NSTextContainer.h */,
+				AEB51AAF400C904D18BF4923 /* UIKit_NSTextContentManager.h */,
+				EEFF327D25228155241B7985 /* UIKit_NSTextElement.h */,
+				40C8BBB87C75EE3C6B61E761 /* UIKit_NSTextLayoutFragment.h */,
+				A46CCCBBC4131100463C45D8 /* UIKit_NSTextLayoutManager.h */,
+				515FC617A82DF186E493C533 /* UIKit_NSTextLineFragment.h */,
+				CF5E00C8AD6786A3E410205A /* UIKit_NSTextList.h */,
+				415ADFF003476A820A89B17D /* UIKit_NSTextListElement.h */,
+				F3EE92A85FE50648DF43DB6A /* UIKit_NSTextRange.h */,
+				AB1FA0BBC504AE0E7B43073D /* UIKit_NSTextSelection.h */,
+				31D9300AFC4192494AB1A12A /* UIKit_NSTextSelectionNavigation.h */,
+				C812CAE52F6E44816BAB7BF6 /* UIKit_NSTextStorage.h */,
+				1ECD02526DAEBDC9F025FB41 /* UIKit_NSTextViewportLayoutController.h */,
+				4DF28F7FF988EBF90C6CBEE6 /* UIKit_NSUserActivity_NSItemProvider.h */,
+				31E50FB387610CDD0042259F /* UIKit_UIAccelerometer.h */,
+				A5FC59719FEE7000C7EB7751 /* UIKit_UIAccessibility.h */,
+				F702A80630E4DFEBB91DBCAF /* UIKit_UIAccessibilityAdditions.h */,
+				4F64883E894F8B5D6F638611 /* UIKit_UIAccessibilityConstants.h */,
+				7BF2D6F6FA635B1D47F6FD1B /* UIKit_UIAccessibilityContainer.h */,
+				32C53C8BE4A338B4510E7035 /* UIKit_UIAccessibilityContentSizeCategoryImageAdjusting.h */,
+				04ED7F7E7C45E0392372FC71 /* UIKit_UIAccessibilityCustomAction.h */,
+				E32E2D18D595DF8C4765CE08 /* UIKit_UIAccessibilityCustomRotor.h */,
+				543C63B10C531AA54092BBB9 /* UIKit_UIAccessibilityElement.h */,
+				734CCB9B2B038A14140CC55B /* UIKit_UIAccessibilityIdentification.h */,
+				1C047ABF00EA6D90B14AEA8B /* UIKit_UIAccessibilityLocationDescriptor.h */,
+				64F11492993DE93C20C42455 /* UIKit_UIAccessibilityZoom.h */,
+				C8FD3DEAD93DC5063069ED9A /* UIKit_UIAction.h */,
+				B50A903B92735E0C49EDF6ED /* UIKit_UIActionSheet.h */,
+				132B54827FB17011978369E0 /* UIKit_UIActivity.h */,
+				F92B50C0F021D58F9D790571 /* UIKit_UIActivityCollaborationModeRestriction.h */,
+				4DD600B12E5CB6A710140A17 /* UIKit_UIActivityIndicatorView.h */,
+				2793A65CEFE3174B117D2218 /* UIKit_UIActivityItemProvider.h */,
+				F4BB374C5EA6C5B06980F9BD /* UIKit_UIActivityItemsConfiguration.h */,
+				F46F2BC035ACE48170ADE549 /* UIKit_UIActivityItemsConfigurationReading.h */,
+				3FAA1720D68CAB27C4BAA93A /* UIKit_UIActivityItemsConfigurationReading_ShareSheet.h */,
+				00BEF80F48B90EB517CF340A /* UIKit_UIActivityViewController.h */,
+				7E5B3B391DB420188734D169 /* UIKit_UIAlertController.h */,
+				EE4148412F7B3AA096A5FE5F /* UIKit_UIAlertView.h */,
+				DD825D5017CA31DF35882763 /* UIKit_UIAppearance.h */,
+				9383B70A717B19759030091C /* UIKit_UIApplication.h */,
+				63CA2F3AE348C1760E7F0565 /* UIKit_UIApplicationShortcutItem.h */,
+				4F9BB1C47E1F8CE61CAC9191 /* UIKit_UIAttachmentBehavior.h */,
+				D3FF099E7A5EB8A092D434EF /* UIKit_UIBackgroundConfiguration.h */,
+				7093B58F32BC94B9A8D4A1CF /* UIKit_UIBandSelectionInteraction.h */,
+				CA9D7B1A2AE896A8AA693C57 /* UIKit_UIBarAppearance.h */,
+				E78C07CF8712F845DA9014A8 /* UIKit_UIBarButtonItem.h */,
+				BB35FBF397A4E6D12841E605 /* UIKit_UIBarButtonItemAppearance.h */,
+				FA2A31E249DCD773343C179E /* UIKit_UIBarButtonItemGroup.h */,
+				A59552BE7FB1E4023B29AED2 /* UIKit_UIBarCommon.h */,
+				6158231016EA8097E1FF8A20 /* UIKit_UIBarItem.h */,
+				E150A6A511222CCD36BBEE0F /* UIKit_UIBehavioralStyle.h */,
+				7BABACF9EE75D2AE388B8B32 /* UIKit_UIBezierPath.h */,
+				E2AB9E78260D46A32259D5E3 /* UIKit_UIBlurEffect.h */,
+				2C51E607FC35951F72E8E4F2 /* UIKit_UIButton.h */,
+				7C418E23126FC82505F26D50 /* UIKit_UIButtonConfiguration.h */,
+				D091E314C233C17DB4AF7FEF /* UIKit_UICalendarSelection.h */,
+				E69CD1DF8C2CAF40B43B3649 /* UIKit_UICalendarSelectionMultiDate.h */,
+				2A0F88F8F950C03C313F0D5D /* UIKit_UICalendarSelectionSingleDate.h */,
+				8CED21047AF666C2582D66BD /* UIKit_UICalendarSelectionWeekOfYear.h */,
+				0EC37AAF8A3268FD8D691464 /* UIKit_UICalendarView.h */,
+				EFCA83E7F586CB0284FC3BCC /* UIKit_UICalendarViewDecoration.h */,
+				1EFFDE89116D0130BF8DB28B /* UIKit_UICanvasFeedbackGenerator.h */,
+				10D84B3BAD27A597922FBA49 /* UIKit_UICellAccessory.h */,
+				AA2AED282029F6F4C42C2AC4 /* UIKit_UICellConfigurationState.h */,
+				78A6C3A0579C889ED23081E3 /* UIKit_UICloudSharingController.h */,
+				C6F8C90D48D1C5EA3C44E059 /* UIKit_UICollectionLayoutList.h */,
+				29FE4882C7A00FE20EFE3F7F /* UIKit_UICollectionView.h */,
+				4555A44509A1EE780D15FD6C /* UIKit_UICollectionViewCell.h */,
+				C6B9F451DFC33FC54E8EC2C1 /* UIKit_UICollectionViewCompositionalLayout.h */,
+				0E888379067853201E754B2C /* UIKit_UICollectionViewController.h */,
+				D773A8B7CECE9FD072703C1C /* UIKit_UICollectionViewFlowLayout.h */,
+				4941915367E0C8A92499A82D /* UIKit_UICollectionViewItemRegistration.h */,
+				805362A95F25DC42321DA63C /* UIKit_UICollectionViewLayout.h */,
+				D8D6646B8C4F9C17B1C5934E /* UIKit_UICollectionViewListCell.h */,
+				FDAF6EA5068BC13C3B525460 /* UIKit_UICollectionViewTransitionLayout.h */,
+				46CC53DABB66E738EFDCA414 /* UIKit_UICollectionViewUpdateItem.h */,
+				CC573B03A55A91A8EEDC37E5 /* UIKit_UICollisionBehavior.h */,
+				79EDAD88B049212A09E0F896 /* UIKit_UIColor.h */,
+				5CD35119A1C0D61AA48F2A9F /* UIKit_UIColorPickerViewController.h */,
+				FFADF0B55AF68319C7D6C91E /* UIKit_UIColorWell.h */,
+				26C776FA8B79C8BEA79EB1CB /* UIKit_UICommand.h */,
+				0A82BC0EB46639770A97A910 /* UIKit_UIConfigurationColorTransformer.h */,
+				11DF7E5D65B71635CCC8AB3C /* UIKit_UIConfigurationState.h */,
+				C59A1BD1D0BDE5F2C2AE60BE /* UIKit_UIContentConfiguration.h */,
+				0C88FEDAB96073277FACBF95 /* UIKit_UIContentSizeCategory.h */,
+				7A321D075F470315426DFD2F /* UIKit_UIContentSizeCategoryAdjusting.h */,
+				F9133B4930A0ED62A6C48CBD /* UIKit_UIContentUnavailableButtonProperties.h */,
+				4080B0DDCAA8ABF9047832C1 /* UIKit_UIContentUnavailableConfiguration.h */,
+				38593D98ED4B90DF458773B3 /* UIKit_UIContentUnavailableConfigurationState.h */,
+				2711BDBAE8810587FBA11D63 /* UIKit_UIContentUnavailableImageProperties.h */,
+				499EC30FCFB0E15D0357F403 /* UIKit_UIContentUnavailableTextProperties.h */,
+				42A29BC6B35527C1DCDD116B /* UIKit_UIContentUnavailableView.h */,
+				2C165D0BA4AC37B2F7193785 /* UIKit_UIContextMenuConfiguration.h */,
+				4CB9F5A18BC38E10D85018DB /* UIKit_UIContextMenuInteraction.h */,
+				B946CBBEFCAFA7A413B48BC4 /* UIKit_UIContextualAction.h */,
+				12E6321C466E76BE05B3E79F /* UIKit_UIControl.h */,
+				9CF9E82E99AF500E54D4973F /* UIKit_UIDataDetectors.h */,
+				4D08D2F0B3132A87788A299A /* UIKit_UIDataSourceTranslating.h */,
+				7548EDAE64D355112F8E9FF4 /* UIKit_UIDatePicker.h */,
+				669B4F64B33ED74E7FAA628E /* UIKit_UIDeferredMenuElement.h */,
+				7E959882436D81959387303C /* UIKit_UIDevice.h */,
+				E4517F591E3FC5953EC83ED0 /* UIKit_UIDiffableDataSource.h */,
+				30682F02CA678296D6ADD758 /* UIKit_UIDocument.h */,
+				51F3CC154D9381979CD464DE /* UIKit_UIDocumentBrowserAction.h */,
+				B89AA070DD7F03D1206EE4CB /* UIKit_UIDocumentBrowserViewController.h */,
+				D75D005E8078F4921B417701 /* UIKit_UIDocumentInteractionController.h */,
+				CF9E671C4FF8B0135F1884C5 /* UIKit_UIDocumentMenuViewController.h */,
+				52A79E3AE9D54491333D47A8 /* UIKit_UIDocumentPickerExtensionViewController.h */,
+				9E91FBED51B6A8F898DA5640 /* UIKit_UIDocumentPickerViewController.h */,
+				FADCB838DC81F06E6018F07C /* UIKit_UIDocumentProperties.h */,
+				ECD2A0793A9DDD8941169678 /* UIKit_UIDocumentViewController.h */,
+				8B878DB99AA8E7679977FFF3 /* UIKit_UIDocumentViewControllerLaunchOptions.h */,
+				20EDE5CE4740B3625279CD60 /* UIKit_UIDragInteraction.h */,
+				C4BA3A7F5F3124FF5D9822F4 /* UIKit_UIDragItem.h */,
+				C844454DF2ED04BE087E552F /* UIKit_UIDragPreview.h */,
+				1466E57A49A00BF8A1F88701 /* UIKit_UIDragPreviewParameters.h */,
+				2412B8DFAA471E36F2CA7EB8 /* UIKit_UIDragSession.h */,
+				B0754DDE3168E215191D52AB /* UIKit_UIDropInteraction.h */,
+				06BF2DD4F10BD5056CBC7C71 /* UIKit_UIDynamicAnimator.h */,
+				09C7C184186699D6ED9AAA31 /* UIKit_UIDynamicBehavior.h */,
+				66AB0988DE1F7A86417D548C /* UIKit_UIDynamicItemBehavior.h */,
+				0E00691E0E6DF98246A26D16 /* UIKit_UIEditMenuInteraction.h */,
+				3D4534C2C5CE3BC8AA4326D6 /* UIKit_UIEvent.h */,
+				CA8AB41A6D2C59CEE1BC12ED /* UIKit_UIEventAttribution.h */,
+				5697080CEE16CC3AA6CF6887 /* UIKit_UIEventAttributionView.h */,
+				0DC9AB7F4E5343BFDE453F03 /* UIKit_UIFeedbackGenerator.h */,
+				A0E6DD6A658F22FFA5998396 /* UIKit_UIFieldBehavior.h */,
+				770B409A545B4E3E7CE4163A /* UIKit_UIFindInteraction.h */,
+				D26AA97EEB0F5AE4E2620EA3 /* UIKit_UIFindSession.h */,
+				C5DE2D988A87FA1089968043 /* UIKit_UIFocus.h */,
+				017C63558F78D93BC4459FF8 /* UIKit_UIFocusAnimationCoordinator.h */,
+				0170C7493EE11A8C39EBF0CD /* UIKit_UIFocusDebugger.h */,
+				65B901CE42B3E8714A6BB5DF /* UIKit_UIFocusEffect.h */,
+				81B2670DF93EAA2A6514225D /* UIKit_UIFocusGuide.h */,
+				995F47F54FACD91CD16D4521 /* UIKit_UIFocusMovementHint.h */,
+				A8E6B6D9EBE50006EA9D6691 /* UIKit_UIFocusSystem.h */,
+				98DC75C192774ABED88967DF /* UIKit_UIFont.h */,
+				364ED884A2664402D73C6F11 /* UIKit_UIFontDescriptor.h */,
+				4AF8614267C82CA53FC66174 /* UIKit_UIFontMetrics.h */,
+				58D32582B157826F8034A233 /* UIKit_UIFontPickerViewController.h */,
+				651E85D1FC66C0D2E99C73E2 /* UIKit_UIFontPickerViewControllerConfiguration.h */,
+				B1382C321A471C886E40CD75 /* UIKit_UIGeometry.h */,
+				1D3183A268ED3D9964B60D91 /* UIKit_UIGestureRecognizer.h */,
+				8D849B239B87A7FE7DE79CEA /* UIKit_UIGestureRecognizerSubclass.h */,
+				85769FD130F0B78310530436 /* UIKit_UIGraphics.h */,
+				048FD428E11940B5B0E20BD8 /* UIKit_UIGraphicsImageRenderer.h */,
+				C83E10ED28F253661F372E2C /* UIKit_UIGraphicsPDFRenderer.h */,
+				31BF8D55A151889D476E174E /* UIKit_UIGraphicsRenderer.h */,
+				EE2D71058CAFFD4D73856E19 /* UIKit_UIGraphicsRendererSubclass.h */,
+				128037BCFEA911FD7FB6CF4A /* UIKit_UIGravityBehavior.h */,
+				C86EC0FD4361BBA2B7918F27 /* UIKit_UIGuidedAccess.h */,
+				52F117E6490ABEF6C649EEBA /* UIKit_UIHoverEffect.h */,
+				504F34C55DE4DCFD59EFC535 /* UIKit_UIHoverGestureRecognizer.h */,
+				ED4CD20CCFCFE7096918210F /* UIKit_UIHoverStyle.h */,
+				FE4E86D0995C1E1CCB2CD924 /* UIKit_UIImage.h */,
+				1F7631B212B5F6DEEEDB23BE /* UIKit_UIImageAsset.h */,
+				A09E492DEBA5C8647BDBB005 /* UIKit_UIImageConfiguration.h */,
+				D9AB6976FBF19D8E452B0D0C /* UIKit_UIImagePickerController.h */,
+				653298780058EEC1346B5456 /* UIKit_UIImageReader.h */,
+				FE9CB75C3AACAEC220DCA776 /* UIKit_UIImageSymbolConfiguration.h */,
+				44D99FA69E2BD7221AE0CC2F /* UIKit_UIImageView.h */,
+				0FECEB85DD21E1B6E3EAE73F /* UIKit_UIImpactFeedbackGenerator.h */,
+				3CDDA52197BE6F8AA8967B73 /* UIKit_UIIndirectScribbleInteraction.h */,
+				81B6FB84FF5AC6FBC56A82FC /* UIKit_UIInputView.h */,
+				4249891F59684F2C020EC138 /* UIKit_UIInputViewController.h */,
+				7777B8ED2E39FA2CA299BF43 /* UIKit_UIInteraction.h */,
+				FC6DE6FE48C5C8582CBFAB32 /* UIKit_UIInterface.h */,
+				41935B2586FF598D633941EB /* UIKit_UIKey.h */,
+				053E26C1F69DEDEA6AD50949 /* UIKit_UIKeyCommand.h */,
+				2C49C96D86D6FD71EB9349B7 /* UIKit_UIKeyConstants.h */,
+				5D7094AE7F5892268A2DA843 /* UIKit_UIKeyboardLayoutGuide.h */,
+				78CF7266C6AF01E305C9E157 /* UIKit_UILabel.h */,
+				82E0FF301EA1477A68D1AB04 /* UIKit_UILargeContentViewer.h */,
+				252C638468C686A8B1A050A0 /* UIKit_UILayoutGuide.h */,
+				943FFCA69EC638A0EE5B3F53 /* UIKit_UILetterformAwareAdjusting.h */,
+				5214430586495DF129E40AC3 /* UIKit_UILexicon.h */,
+				46D8E23564C8F3C82ED9E7BC /* UIKit_UIListContentConfiguration.h */,
+				23747878A88054EBF94E7B55 /* UIKit_UIListContentImageProperties.h */,
+				47CBBE7897D1B91774B6340B /* UIKit_UIListContentTextProperties.h */,
+				67ED61DA57A768E3BA1B443F /* UIKit_UIListSeparatorConfiguration.h */,
+				0C8763A77C9BB135CE5A15DD /* UIKit_UILocalNotification.h */,
+				E3656F1AF1891DC9C42AF33C /* UIKit_UILocalizedIndexedCollation.h */,
+				DD38EE19D017573B64A586D7 /* UIKit_UILongPressGestureRecognizer.h */,
+				2A9E3DFAA04641AE4B796432 /* UIKit_UIManagedDocument.h */,
+				9C50D5CD2CDD4B0D4B2F9D53 /* UIKit_UIMenu.h */,
+				3B3F4410F25A557A808A014F /* UIKit_UIMenuBuilder.h */,
+				12765205C816EC9E8A3D5545 /* UIKit_UIMenuController.h */,
+				9F7BD2B64B774F404F5DD3FD /* UIKit_UIMenuDisplayPreferences.h */,
+				3E09B07A284B2A80A3FEDD5A /* UIKit_UIMenuElement.h */,
+				30367D440F11125B32DA317D /* UIKit_UIMenuLeaf.h */,
+				0B5A5A5A471392AA0DCA5D66 /* UIKit_UIMenuSystem.h */,
+				F559F93AEE67610D4A3608FC /* UIKit_UIMotionEffect.h */,
+				2FE68E4E3D5C369C2EFD4D75 /* UIKit_UINavigationBar.h */,
+				30360BABED0FFB9985E094A7 /* UIKit_UINavigationBarAppearance.h */,
+				F336B9D35056A8B2E73B3A30 /* UIKit_UINavigationController.h */,
+				E85EC72C3CC3B7B759B24E45 /* UIKit_UINavigationItem.h */,
+				BBC1E4E769F3A96A5B481AEB /* UIKit_UINib.h */,
+				26B56FB61F69074C2DBB3676 /* UIKit_UINibLoading.h */,
+				87A7790A5ED15E8BB1B8DA19 /* UIKit_UINotificationFeedbackGenerator.h */,
+				35FEB831B5B75C6182FF1905 /* UIKit_UIOpenURLContext.h */,
+				B59C3A44060F1162EF99F842 /* UIKit_UIOrientation.h */,
+				05F0059516E098C90A7808B0 /* UIKit_UIPageControl.h */,
+				5CAE79D6AA002E1A800FD207 /* UIKit_UIPageControlProgress.h */,
+				1A69B3AFD47B607D939F7150 /* UIKit_UIPageViewController.h */,
+				3627A17D085E848E70E0F3B1 /* UIKit_UIPanGestureRecognizer.h */,
+				B9CD1A4BFB7308090BC813F4 /* UIKit_UIPasteConfiguration.h */,
+				40B32C2366CBE94942DB5C8E /* UIKit_UIPasteConfigurationSupporting.h */,
+				253905D803F922E821134705 /* UIKit_UIPasteControl.h */,
+				7ACE1C2BCDC72CB2A8848995 /* UIKit_UIPasteboard.h */,
+				A929B5A14E536ACB4BD4E64F /* UIKit_UIPencilInteraction.h */,
+				FC088928A3601EE2621D9A86 /* UIKit_UIPickerView.h */,
+				A4FC88EC4B3D369EAC54C1FC /* UIKit_UIPinchGestureRecognizer.h */,
+				452FAF6ECC4225771A5230AA /* UIKit_UIPointerAccessory.h */,
+				F6782278DDEC0E53959A3080 /* UIKit_UIPointerInteraction.h */,
+				0AC56B1D8F3EE2C04BD94B01 /* UIKit_UIPointerLockState.h */,
+				7166205DCD9AF0ECB30383FA /* UIKit_UIPointerRegion.h */,
+				D5346DD644517F93154CEA2B /* UIKit_UIPointerStyle.h */,
+				575C84CE98FD5036F190DCCB /* UIKit_UIPopoverBackgroundView.h */,
+				41183D1CAFE34FD80C313E26 /* UIKit_UIPopoverController.h */,
+				7E9C50058D28BCB3334839C9 /* UIKit_UIPopoverPresentationController.h */,
+				D781E5FF722E619C3781B132 /* UIKit_UIPopoverPresentationControllerSourceItem.h */,
+				A4660CA9D75B01E911AE7BB3 /* UIKit_UIPopoverSupport.h */,
+				B8E6B1E7A1966BE21FA29FBD /* UIKit_UIPresentationController.h */,
+				3BA478D303A8748FCF1828DA /* UIKit_UIPress.h */,
+				4EC756987303087B0C76D0A5 /* UIKit_UIPressesEvent.h */,
+				9BB1B3DB9BAF66778026E310 /* UIKit_UIPreviewInteraction.h */,
+				038FF850DB024F70D9978190 /* UIKit_UIPreviewParameters.h */,
+				FA2D86D600F45346049792E7 /* UIKit_UIPrintError.h */,
+				1300EEC4278A748470EC9D3E /* UIKit_UIPrintFormatter.h */,
+				E76E531D145E8DA07DF96377 /* UIKit_UIPrintInfo.h */,
+				BAB71210368047397F0D2F53 /* UIKit_UIPrintInteractionController.h */,
+				9008053C5B7FB2D831897808 /* UIKit_UIPrintPageRenderer.h */,
+				B57B08A0DDFC62312C130375 /* UIKit_UIPrintPaper.h */,
+				6A223F0A917A0E730CBD4371 /* UIKit_UIPrintServiceExtension.h */,
+				D4F92DEB15873A598722F57E /* UIKit_UIPrinter.h */,
+				DAC5EEA8E01F2E148ADEF46C /* UIKit_UIPrinterPickerController.h */,
+				6F68F1A7B5B28376B579E612 /* UIKit_UIProgressView.h */,
+				8701C89C7D8A1A12CBD60BAD /* UIKit_UIPushBehavior.h */,
+				0A236AD6A684D864EE6BEEAF /* UIKit_UIReferenceLibraryViewController.h */,
+				3646CF02ABD7CB902E99F023 /* UIKit_UIRefreshControl.h */,
+				EAC07BDF06B15C85EEEA8C02 /* UIKit_UIRegion.h */,
+				A71A67332EA6251DA9BDEFCA /* UIKit_UIResponder.h */,
+				7941FEAD84B85AFFEE00C717 /* UIKit_UIResponder_UIActivityItemsConfiguration.h */,
+				D5D73FFD5A35142814ECBF00 /* UIKit_UIRotationGestureRecognizer.h */,
+				DB56B1BB4FE917C75A13B55F /* UIKit_UIScene.h */,
+				A4076F8D522C93C669ED8D39 /* UIKit_UISceneActivationConditions.h */,
+				8E648995C6741C778472C75C /* UIKit_UISceneDefinitions.h */,
+				D15CC89AA12F0AA7247F18A9 /* UIKit_UISceneEnhancedStateRestoration.h */,
+				EF5D645C3A6FB53B6134FF9F /* UIKit_UISceneOptions.h */,
+				5AED66052C4E558F2E66BB71 /* UIKit_UISceneSession.h */,
+				BBB053AD67AC188F708C57AF /* UIKit_UISceneSessionActivationRequest.h */,
+				9C5C238303768D8A2817C1C7 /* UIKit_UISceneSystemProtectionManager.h */,
+				2BD50EE650529368CF36CEC6 /* UIKit_UIScreen.h */,
+				7EE72D3A741831564279B54F /* UIKit_UIScreenEdgePanGestureRecognizer.h */,
+				495F617FA5FE36CC7522BED1 /* UIKit_UIScreenMode.h */,
+				295AC1E8CE75DF86F7CC0426 /* UIKit_UIScreenshotService.h */,
+				C2B0DEB4BE4C13A855B08528 /* UIKit_UIScribbleInteraction.h */,
+				CA17A39E77F46BA9DA964D2C /* UIKit_UIScrollView.h */,
+				7DF479A6D83FBFAB9EDFE272 /* UIKit_UISearchBar.h */,
+				08C580282A918643BB795CD1 /* UIKit_UISearchContainerViewController.h */,
+				6E0CD7F8188A417ABB3CB50C /* UIKit_UISearchController.h */,
+				5EC45D02C73CE58EDD186465 /* UIKit_UISearchDisplayController.h */,
+				76E95D48B35D28F11DC6EA77 /* UIKit_UISearchSuggestion.h */,
+				19751DA7E632530CFAD7EF63 /* UIKit_UISearchTab.h */,
+				BC5F6161550308742DC366A9 /* UIKit_UISearchTextField.h */,
+				AA444807405A19F861174A49 /* UIKit_UISegmentedControl.h */,
+				E20BBB6CCD2EDD76BB4AB670 /* UIKit_UISelectionFeedbackGenerator.h */,
+				233410AF7984264315C94DB7 /* UIKit_UIShadowProperties.h */,
+				704FB09AB63B91D8CE01CDCC /* UIKit_UIShape.h */,
+				2A23DF66F3FDB097197CD52D /* UIKit_UISheetPresentationController.h */,
+				44D9B0CB0D02C8033597E244 /* UIKit_UISlider.h */,
+				78A19CECE678BC7F5BEB2186 /* UIKit_UISnapBehavior.h */,
+				40141DCAD0FC18B28DFC0655 /* UIKit_UISplitViewController.h */,
+				1802FE66AE8F291F90ABF7A8 /* UIKit_UISpringLoadedInteraction.h */,
+				8FC286565B0222E792A0BF7F /* UIKit_UISpringLoadedInteractionSupporting.h */,
+				F586C9AAC7451A8A25765EC6 /* UIKit_UIStackView.h */,
+				22EEAB3547BF0122F2A8341E /* UIKit_UIStandardTextCursorView.h */,
+				D635B835A8D86B36F3717EAA /* UIKit_UIStateRestoration.h */,
+				8514106B93373730C18BA31C /* UIKit_UIStatusBarManager.h */,
+				29232C27D7025C4D34486105 /* UIKit_UIStepper.h */,
+				EF5C8902C6D90B56A2BDB0C2 /* UIKit_UIStoryboard.h */,
+				5F0C9C08A28704A663D39B37 /* UIKit_UIStoryboardPopoverSegue.h */,
+				46CD12A0E6097F43E9D47E19 /* UIKit_UIStoryboardSegue.h */,
+				34F147B0FB6A4C1EBB541629 /* UIKit_UIStringDrawing.h */,
+				8E9CA9D7138078454B705599 /* UIKit_UISwipeActionsConfiguration.h */,
+				B482F9CDD1415405C4BFD63B /* UIKit_UISwipeGestureRecognizer.h */,
+				D6D5F443CEA30B0EE819E06B /* UIKit_UISwitch.h */,
+				2C30394B373C2161AE690BAC /* UIKit_UISymbolEffectCompletion.h */,
+				40310C553A167CED6029C7D4 /* UIKit_UITab.h */,
+				D50A9C2BB9DB244ED52CA4EA /* UIKit_UITabBar.h */,
+				1D1386DAB681C1EBC0F90E01 /* UIKit_UITabBarAppearance.h */,
+				DDC4DB9179B2F3E96C2F8C19 /* UIKit_UITabBarController.h */,
+				2BBE0D6BB03AC98F43A81A23 /* UIKit_UITabBarControllerSidebar.h */,
+				645559486CEE69A2871D69D9 /* UIKit_UITabBarItem.h */,
+				97946BA2B8EB307EFB7E5AAB /* UIKit_UITabGroup.h */,
+				B1A186365E59BB7FAFE4FA91 /* UIKit_UITabSidebarItem.h */,
+				E4E148487813208A1AC42024 /* UIKit_UITableView.h */,
+				937D9CFBAD1A80E6484C53C2 /* UIKit_UITableViewCell.h */,
+				A68C66A1DA5315EA326DEEE4 /* UIKit_UITableViewController.h */,
+				54A6DC50A6427F655670D5E4 /* UIKit_UITableViewHeaderFooterView.h */,
+				1CCF8437807E303ADAEC6376 /* UIKit_UITapGestureRecognizer.h */,
+				593553ED96211F6917ECBE62 /* UIKit_UITargetedDragPreview.h */,
+				A225126FD81E52B544280991 /* UIKit_UITargetedPreview.h */,
+				DC0D9A460BD662D428E69F74 /* UIKit_UITextChecker.h */,
+				E7FEFFBEDC04C82FC3C33641 /* UIKit_UITextCursorDropPositionAnimator.h */,
+				B449B94A449512BA9CDC1709 /* UIKit_UITextCursorView.h */,
+				58B97BE47290F755B7DF32C2 /* UIKit_UITextDragPreviewRenderer.h */,
+				4633AA123BE16D21F13D20CA /* UIKit_UITextDragURLPreviews.h */,
+				6A19FC3E5AD5AAC2021C9056 /* UIKit_UITextDragging.h */,
+				53CE8190F4D8CF4CE668516A /* UIKit_UITextDropProposal.h */,
+				33F48A024959E7A760D7E507 /* UIKit_UITextDropping.h */,
+				D3C0015D1E766F9D99741151 /* UIKit_UITextField.h */,
+				F3A75710B79D96B9D5053F8B /* UIKit_UITextFormattingCoordinator.h */,
+				143B68055FF201F372F580A3 /* UIKit_UITextFormattingViewController.h */,
+				AAE4B3A8F8BC618E397244BB /* UIKit_UITextFormattingViewControllerChangeValue.h */,
+				A1B4E7DF8AA4C88F94D3B0E9 /* UIKit_UITextFormattingViewControllerComponent.h */,
+				26CD6F051B0C2D6811061761 /* UIKit_UITextFormattingViewControllerConfiguration.h */,
+				82DA8717A7BC567ECDF05FE8 /* UIKit_UITextFormattingViewControllerFormattingDescriptor.h */,
+				0A5751C94C33E8FBF854B923 /* UIKit_UITextFormattingViewControllerFormattingStyle.h */,
+				61BE1C25E96BA710155512B9 /* UIKit_UITextInput.h */,
+				1D1B4EFBAF9D41E76369C0FB /* UIKit_UITextInputContext.h */,
+				5EED6955D17736A5C455F523 /* UIKit_UITextInputTraits.h */,
+				6E1E0110B9BFD209E220D522 /* UIKit_UITextInteraction.h */,
+				758075852E2F90BCA4161699 /* UIKit_UITextItem.h */,
+				3D3674F9AE736A67FD640384 /* UIKit_UITextItemInteraction.h */,
+				0CC4F5F70453246F9A5C4E77 /* UIKit_UITextLoupeSession.h */,
+				96BB1CD145B8D940D837D19B /* UIKit_UITextPasteConfigurationSupporting.h */,
+				F9DF500D925D11AC23996B33 /* UIKit_UITextPasteDelegate.h */,
+				23DE31034D00192D62A88C4E /* UIKit_UITextSearching.h */,
+				0298EA353305B3E3EE1615BD /* UIKit_UITextSelectionDisplayInteraction.h */,
+				EADF60334292369EEA7479D0 /* UIKit_UITextSelectionHandleView.h */,
+				EAA6CBCFFE4CEC38452E049B /* UIKit_UITextSelectionHighlightView.h */,
+				2EF56F2EFFD1D39FB2983EF2 /* UIKit_UITextView.h */,
+				1A1C6E5222271AA828B72B34 /* UIKit_UITimingCurveProvider.h */,
+				28DFCD982C37461A4B0D64A3 /* UIKit_UITimingParameters.h */,
+				FB558A807AA146A4777ABFC0 /* UIKit_UIToolTipInteraction.h */,
+				849D41DA91888781EBF559CB /* UIKit_UIToolbar.h */,
+				001C9537495DC24945D45EF0 /* UIKit_UIToolbarAppearance.h */,
+				FFD5B86EE0D294FA5629A293 /* UIKit_UITouch.h */,
+				B213393CB618DDB05524275F /* UIKit_UITrackingLayoutGuide.h */,
+				5EFD115BFD7A8D88499985C8 /* UIKit_UITrait.h */,
+				0938C3543AB94914591437AD /* UIKit_UITraitCollection.h */,
+				FDE51A1D7D5E6686555A3462 /* UIKit_UITraitListEnvironment.h */,
+				D38E72D5CD5E946FDBFB1324 /* UIKit_UIUpdateActionPhase.h */,
+				FFE82FFF180A488ED3FF1379 /* UIKit_UIUpdateInfo.h */,
+				1503D8068ED2C76B98CF6978 /* UIKit_UIUpdateLink.h */,
+				E4ADD0CC2D035C4BDB3DA6B6 /* UIKit_UIUserActivity.h */,
+				B9CE9C4539A3C6F299DBD02C /* UIKit_UIUserNotificationSettings.h */,
+				C78E6E8323E4A5DD84E75492 /* UIKit_UIVibrancyEffect.h */,
+				1B79C01EA13137FF7A0BC205 /* UIKit_UIVideoEditorController.h */,
+				A141C2506B842D0407B82774 /* UIKit_UIView.h */,
+				014E0B082B8ED7A559C18B1F /* UIKit_UIViewAnimating.h */,
+				7DC999FC06E0EC97D15B83C4 /* UIKit_UIViewConfigurationState.h */,
+				C21A03CA76C24F2BA0502C2F /* UIKit_UIViewController.h */,
+				5FA7AB1AD9C731AD40C3E3D4 /* UIKit_UIViewControllerTransition.h */,
+				0E01B093B03A4BFD58B16B06 /* UIKit_UIViewControllerTransitionCoordinator.h */,
+				CA79273D08B889CE24BBAD53 /* UIKit_UIViewControllerTransitioning.h */,
+				F5A93C9D4B86725076CF638A /* UIKit_UIViewPropertyAnimator.h */,
+				6977A156D7D4B4C757F328C4 /* UIKit_UIVisualEffect.h */,
+				A5E1606C9FB693929176A570 /* UIKit_UIVisualEffectView.h */,
+				F484FB961672464686623EE7 /* UIKit_UIWindow.h */,
+				3190559AB7351D0EB95553A6 /* UIKit_UIWindowScene.h */,
+				231FD116AFDB04A844B64C7F /* UIKit_UIWindowSceneActivationAction.h */,
+				E4899B4598F52CCFAE1F281C /* UIKit_UIWindowSceneActivationConfiguration.h */,
+				A2849B75C17E2AAEBE9753CC /* UIKit_UIWindowSceneActivationInteraction.h */,
+				497EFBE19AC331694BB2074D /* UIKit_UIWindowSceneActivationRequestOptions.h */,
+				44045423DCD5B584CFCE685D /* UIKit_UIWindowSceneDragInteraction.h */,
+				8690DCE189FBFAF16EADD73B /* UIKit_UIWindowSceneGeometry.h */,
+				F718B6E6E9D7C50660E0ADEC /* UIKit_UIWindowSceneGeometryPreferences.h */,
+				E0EE90DA5BB882D024594EB9 /* UIKit_UIWindowSceneGeometryPreferencesIOS.h */,
+				4545C3DA01628F6C218EE948 /* UIKit_UIWindowSceneGeometryPreferencesMac.h */,
+				C77FF2B9072D6223BC0C0399 /* UIKit_UIWindowScenePlacement.h */,
+				5119ABD3EAC3535BF79C605E /* UIKit_UIWindowSceneProminentPlacement.h */,
+				786D46C8B7EB9687216BB780 /* UIKit_UIWindowSceneStandardPlacement.h */,
+				A801BD55002A75C35EC7F56C /* UIKit_UIWritingToolsCoordinator.h */,
+				35FE7FB4116B0D2DA805269C /* UIKit_UIWritingToolsCoordinatorAnimationParameters.h */,
+				5FD9DC1007BAB067F3F81527 /* UIKit_UIWritingToolsCoordinatorContext.h */,
+				75BF919971D061966488E865 /* UIKit_UIZoomTransitionOptions.h */,
+				6AED71613ED9559DE26B4410 /* UIKit_UNNotificationResponse_UIKitAdditions.h */,
+				56A0514D55247783664A1AD0 /* UserNotifications_UNNotificationResponse.h */,
+				6BED2144610DAFCF30983893 /* allheaders.h */,
+				59ADB24DBD1F5735105AE419 /* allincludes.h */,
+				C2A2409ABD1C5ABFED56A03C /* allprotos.h */,
+				2BD9B26CDD745F85BAD0B53E /* classes */,
+				3BA6239ED0284E0D67530EC2 /* parts */,
+				DB6FB4D3215ECB1928D81DCE /* parts_sa */,
+				30C2EF5C217DA0D83BF32F78 /* parts_sr */,
+				9F6D0C74187DAC0C1E78E150 /* protocols */,
+			);
+			path = CheckoutiOSComponents/device;
+			sourceTree = "<group>";
+		};
+		912A34A87F3211364A19435A /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				0B46C276DD85B0ED1C17C77E /* ../src/NFIUtility */,
+				8173914DB48426992940100E /* CheckoutiOSComponents/device */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		C14E5A254A69FBC372ADFE46 = {
+			isa = PBXGroup;
+			children = (
+				912A34A87F3211364A19435A /* Source */,
+				4E8A2CABE59103D0B223386A /* Frameworks */,
+				5F58B92825E59FBCAC743687 /* Products */,
+				420E4108158F6B50F0058685 /* Build */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		9F5C3A8869280F4374EE5E4B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E97D6B1D64DABB453964FFBF /* NFICheckoutiOSComponentsLoader.h in Headers */,
+				2F6790314D335FE598F493AE /* NFICheckoutiOSComponents.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1F7D03F0B387FF39A730411 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9D9B9D2E66F8B88CDA6EC02 /* CallbackSupport.h in Headers */,
+				0DE2283C4439D1F20090AA55 /* NFIUtility.h in Headers */,
+				D8AC7DDCBEE9A3FC89A8803D /* PointerSupport.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		88860AB5F62AF1D84A62E99E /* NFICheckoutiOSComponents */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE1C3FE5662F0C9A6689E91B /* Build configuration list for PBXNativeTarget "NFICheckoutiOSComponents" */;
+			buildPhases = (
+				9F5C3A8869280F4374EE5E4B /* Headers */,
+				25E6366DC75D40B054402C91 /* Sources */,
+				9B9677433B6CC99787C16BDE /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				77A3BE37F6C52433BFFE1163 /* PBXTargetDependency */,
+			);
+			name = NFICheckoutiOSComponents;
+			productName = NFICheckoutiOSComponents;
+			productReference = 02CF474C8440F687A18643AB /* NFICheckoutiOSComponents.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		CE806A700A0157FA9952D415 /* NFIUtility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD6A72A4307AB7D23D3F5691 /* Build configuration list for PBXNativeTarget "NFIUtility" */;
+			buildPhases = (
+				F1F7D03F0B387FF39A730411 /* Headers */,
+				FA333A036DFC20DE9F5D03ED /* Sources */,
+				889F3D01629FBA3868708A1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NFIUtility;
+			productName = NFIUtility;
+			productReference = 1CCEF422C6EF086D09899952 /* NFIUtility.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C8BCA38932B16ACDBB00B655 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = 26E19333D590B828614467CB /* Build configuration list for PBXProject "NFIDevice" */;
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 1;
+			mainGroup = C14E5A254A69FBC372ADFE46;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BFE125855F5E3D4B09923B95 /* All */,
+				CE806A700A0157FA9952D415 /* NFIUtility */,
+				88860AB5F62AF1D84A62E99E /* NFICheckoutiOSComponents */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25E6366DC75D40B054402C91 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BF5DDCE21EFD7D178191210 /* CheckoutiOSComponents_CheckoutiOSComponents.m in Sources */,
+				85211CB23CA101E15F9FA26A /* CheckoutiOSComponents_CKOBridgeFacade.m in Sources */,
+				C8843D6774FF160A97E8A9DF /* NFICheckoutiOSComponentsLoader.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA333A036DFC20DE9F5D03ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F420D8C6DFE1C998DC3C01E /* CallbackSupport.m in Sources */,
+				3BFBEECE1A434FBB937AFB44 /* PointerSupport.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		77A3BE37F6C52433BFFE1163 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE806A700A0157FA9952D415 /* NFIUtility */;
+			targetProxy = 232679AAE5950E577AB99B14 /* PBXContainerItemProxy */;
+		};
+		7E13621736B1C8ADDAF10706 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CE806A700A0157FA9952D415 /* NFIUtility */;
+			targetProxy = 9517C95CDC073A97B506E0E9 /* PBXContainerItemProxy */;
+		};
+		BD62A10C5C0B732986F23577 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 88860AB5F62AF1D84A62E99E /* NFICheckoutiOSComponents */;
+			targetProxy = 0F342A44B35E078D47D847AD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		33C0C418E4CF2EE83BB75CEE /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INTERMEDIATE_DIR = "$(PROJECT_DERIVED_FILE_DIR)/$(CONFIGURATION)";
+				SHARED_INTERMEDIATE_DIR = "$(SYMROOT)/DerivedSources/$(CONFIGURATION)";
+			};
+			name = Default;
+		};
+		555A98CBC0536E3EF96C0524 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				INFOPLIST_FILE = ../src/NFIUtility/Info.plist;
+				OTHER_LDFLAGS = "-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFIUtility;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+		9C02411E4091FC63AEDA2DDB /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1.0.0;
+				DYLIB_CURRENT_VERSION = 1.0.0;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = "../gen-src/CheckoutiOSComponents/thirdparty/CheckoutiOSComponents.xcframework/ios-arm64";
+				GCC_OPTIMIZATION_LEVEL = 0;
+				HEADER_SEARCH_PATHS = "../gen-src/CheckoutiOSComponents/thirdparty/CheckoutiOSComponents.xcframework/ios-arm64/CheckoutiOSComponents.framework/Headers";
+				INFOPLIST_FILE = CheckoutiOSComponents/Info.plist;
+				LIBRARY_SEARCH_PATHS = "../gen-src/CheckoutiOSComponents/thirdparty/CheckoutiOSComponents.xcframework/ios-arm64";
+				OTHER_LDFLAGS = "-weak_framework Foundation -weak_framework CoreFoundation -weak_framework CFNetwork";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.kony.$(PRODUCT_NAME)";
+				PRODUCT_NAME = NFICheckoutiOSComponents;
+				SDKROOT = iphoneos;
+				WRAPPER_PREFIX = "";
+			};
+			name = Default;
+		};
+		BAB0CC95DF8F6A3106F36518 /* Default */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = All;
+			};
+			name = Default;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		26E19333D590B828614467CB /* Build configuration list for PBXProject "NFIDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33C0C418E4CF2EE83BB75CEE /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		C1E33EE0CE69CE2A1E7BF85A /* Build configuration list for PBXAggregateTarget "All" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BAB0CC95DF8F6A3106F36518 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		EE1C3FE5662F0C9A6689E91B /* Build configuration list for PBXNativeTarget "NFICheckoutiOSComponents" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C02411E4091FC63AEDA2DDB /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+		FD6A72A4307AB7D23D3F5691 /* Build configuration list for PBXNativeTarget "NFIUtility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				555A98CBC0536E3EF96C0524 /* Default */,
+			);
+			defaultConfigurationIsVisible = 1;
+			defaultConfigurationName = Default;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C8BCA38932B16ACDBB00B655 /* Project object */;
+}

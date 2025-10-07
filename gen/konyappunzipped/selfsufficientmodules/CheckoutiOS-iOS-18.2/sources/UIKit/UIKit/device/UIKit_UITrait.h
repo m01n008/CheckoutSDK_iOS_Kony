@@ -1,0 +1,99 @@
+#import <JavaScriptCore/JavaScriptCore.h>
+#import "allheaders.h"
+#import "allprotos.h"
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+#pragma clang diagnostic ignored "-Wobjc-property-no-attribute"
+#pragma clang diagnostic ignored "-Wnullability-completeness"
+void load_UIKit_UITrait_symbols(JSContext*);
+@protocol UITraitUserInterfaceIdiomInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitUserInterfaceIdiomClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitUserInterfaceStyleInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitUserInterfaceStyleClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitLayoutDirectionInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitLayoutDirectionClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitDisplayScaleInstanceExports<JSExport, UICGFloatTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitDisplayScaleClassExports<JSExport, UICGFloatTraitDefinitionClassExports_>
+@end
+@protocol UITraitHorizontalSizeClassInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitHorizontalSizeClassClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitVerticalSizeClassInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitVerticalSizeClassClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitForceTouchCapabilityInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitForceTouchCapabilityClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitPreferredContentSizeCategoryInstanceExports<JSExport, UIObjectTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitPreferredContentSizeCategoryClassExports<JSExport, UIObjectTraitDefinitionClassExports_>
+@end
+@protocol UITraitDisplayGamutInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitDisplayGamutClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitAccessibilityContrastInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitAccessibilityContrastClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitUserInterfaceLevelInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitUserInterfaceLevelClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitLegibilityWeightInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitLegibilityWeightClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitActiveAppearanceInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitActiveAppearanceClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitToolbarItemPresentationSizeInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitToolbarItemPresentationSizeClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitImageDynamicRangeInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitImageDynamicRangeClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitTypesettingLanguageInstanceExports<JSExport, UIObjectTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitTypesettingLanguageClassExports<JSExport, UIObjectTraitDefinitionClassExports_>
+@end
+@protocol UITraitSceneCaptureStateInstanceExports<JSExport, UINSIntegerTraitDefinitionInstanceExports_>
+@end
+@protocol UITraitSceneCaptureStateClassExports<JSExport, UINSIntegerTraitDefinitionClassExports_>
+@end
+@protocol UITraitDefinitionInstanceExports_<JSExport>
+@end
+@protocol UITraitDefinitionClassExports_<JSExport>
++(NSString *) identifier;
++(NSString *) name;
++(BOOL) affectsColorAppearance;
+@end
+@protocol UICGFloatTraitDefinitionInstanceExports_<JSExport, UITraitDefinitionInstanceExports_>
+@end
+@protocol UICGFloatTraitDefinitionClassExports_<JSExport, UITraitDefinitionClassExports_>
++(CGFloat) defaultValue;
+@end
+@protocol UINSIntegerTraitDefinitionInstanceExports_<JSExport, UITraitDefinitionInstanceExports_>
+@end
+@protocol UINSIntegerTraitDefinitionClassExports_<JSExport, UITraitDefinitionClassExports_>
++(NSInteger) defaultValue;
+@end
+@protocol UIObjectTraitDefinitionInstanceExports_<JSExport, UITraitDefinitionInstanceExports_>
+@end
+@protocol UIObjectTraitDefinitionClassExports_<JSExport, UITraitDefinitionClassExports_>
++(__kindof id) defaultValue;
+@end
+#pragma clang diagnostic pop

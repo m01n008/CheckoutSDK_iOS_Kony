@@ -1,0 +1,5 @@
+if (strcmp(type, @encode(UIPointerAccessoryPosition)) == 0) {
+		UIPointerAccessoryPosition returnValue = value.toUIPointerAccessoryPosition;
+		[invocation setReturnValue: &returnValue];
+		return YES;
+	}
